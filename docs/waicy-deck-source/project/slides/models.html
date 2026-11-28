@@ -1,0 +1,16 @@
+<section id="models" data-transition="fade">
+<div class="track"><div class="ph m done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Problem</p></div></div><div class="ph b done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Service</p></div></div><div class="ph g now"><div class="bar"></div><div class="lab"><p><b>Iteration</b> · now</p></div></div><div class="ph r"><div class="bar"></div><div class="lab"><p>Limits and future</p></div></div></div>
+<h2>Choosing the model and effort</h2>
+<table style="width:1664px;font-size:34px">
+<tr style="background:#e4edfc"><th style="width:28%">Model / effort</th><th style="width:20%">Displayable</th><th style="width:26%">Median latency</th><th style="width:26%">Est. cost, 7 runs</th></tr>
+<tr><td>Luna / medium</td><td>7 of 7</td><td>6.08 s</td><td>US$0.00248</td></tr>
+<tr><td>Luna / high</td><td>6 of 7</td><td>7.48 s</td><td>US$0.00344</td></tr>
+<tr><td><b>Terra / medium (chosen)</b></td><td>7 of 7</td><td>5.69 s</td><td>US$0.01597</td></tr>
+</table>
+<div class="row h" style="margin-top:32px;height:340px;gap:32px">
+<div class="card r grow"><h3>Why not Luna / high</h3><p class="sm" style="font-size:34px">On the long handover case it hit the 2,000-token output cap and the JSON was cut off, so the app would reject it.</p></div>
+<div class="card g grow"><h3>Why Terra / medium</h3><p class="sm" style="font-size:34px">Clearer event versus action separation, a role-aware family answer, and a ten-turn browser session with 10 of 10 HTTP 200.</p></div>
+</div>
+<p class="src">Seven fixed V5 cases per setting, one run each (C08, C13, C15, C23, R03, U01, H01). Cost is estimated from recorded token usage and list prices (OpenAI, n.d.-a, n.d.-b), not an invoice. A small batch, not a benchmark.</p>
+<p class="foot">CareBridge · Empathy Weavers · WAICY 2026 · LLM &amp; AI Agent</p><p class="pg">Slide </p>
+</section>

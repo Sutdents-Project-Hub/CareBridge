@@ -38,7 +38,7 @@ The submission form requests a description of at most 200 words and an accessibl
 - [ ] Record the team conversation, include its link and the companion AI-use statement, and recheck the brief before submitting.
 - [ ] Verify the Google Drive folder and PDF permissions in a signed-out browser, and keep the form confirmation.
 
-The [39-slide public PDF](LLM_High_CareBridge.pdf) retains the team’s roles and omits the student names, grades and portraits on slide 36. The team keeps the submission copy and editable deck privately. Use the [rubric map](waicy-rubric-map.md), [checklist](waicy-submission-todo.md) and [research notes](waicy-research-notes.md) for the remaining checks.
+The [39-slide public PDF](LLM_High_CareBridge.pdf) retains the team’s roles and omits the student names, grades and portraits on slide 36. The [public editable slides and assets](waicy-deck-source/) use anonymous role labels. The submission copy with member details is kept privately. Use the [rubric map](waicy-rubric-map.md), [checklist](waicy-submission-todo.md) and [research notes](waicy-research-notes.md) for the remaining checks.
 
 ## Likely judging questions
 

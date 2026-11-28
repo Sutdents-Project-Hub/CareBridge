@@ -1,0 +1,19 @@
+<section id="errors-b" data-transition="fade">
+<div class="track"><div class="ph m done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Problem</p></div></div><div class="ph b done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Service</p></div></div><div class="ph g now"><div class="bar"></div><div class="lab"><p><b>Iteration</b> · now</p></div></div><div class="ph r"><div class="bar"></div><div class="lab"><p>Limits and future</p></div></div></div>
+<h2>Error analysis: consent and who did what</h2>
+<div class="row h" style="gap:32px;height:636px">
+<div class="card white grow" style="justify-content:flex-start"><h3>“Later” read as consent</h3>
+<p class="sm" style="margin-top:8px;font-size:32px"><b class="ink-r">Problem.</b> In multi-turn browser runs, V3 and V4 said the older adult wanted to bathe later.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-b">Fix.</b> V5 keeps the exact words, lists willingness as unknown, and always offers to skip.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-g">Retest.</b> V5 and the final model kept willingness unknown on turn one.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-m">Still open.</b> Indonesian “berhenti dulu” could sound as if bathing had started.</p></div>
+<div class="card white grow" style="justify-content:flex-start"><h3>Invented action in a handover (H01)</h3>
+<p class="sm" style="margin-top:8px;font-size:32px"><b class="ink-r">Problem.</b> V4 wrote that the caregiver offered a blanket, but they had said they had not.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-b">Fix.</b> V5 adds examples separating quote, reported action and inference. The human check stays.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-g">Retest.</b> The final model keeps who picked up the blanket apart from the caregiver’s proposal.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-m">Still open.</b> It omitted whether tea was drunk, and a fixed-history V5 run still added an unreported question.</p></div>
+</div>
+<p class="src">From the iteration record and evidence log. Fixes were retested on the same inputs; they do not prove the errors cannot return.</p>
+<p class="foot">CareBridge · Empathy Weavers · WAICY 2026 · LLM &amp; AI Agent</p><p class="pg">Slide </p>
+<aside>The pattern across both error slides: what looks fluent can still be wrong about who did what. That is why the family summary keeps a mandatory human confirmation step.</aside>
+</section>

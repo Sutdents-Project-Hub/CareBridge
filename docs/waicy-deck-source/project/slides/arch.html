@@ -1,0 +1,22 @@
+<section id="arch" data-transition="fade">
+<div class="track"><div class="ph m done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Problem</p></div></div><div class="ph b now"><div class="bar"></div><div class="lab"><p><b>Service</b> · now</p></div></div><div class="ph g"><div class="bar"></div><div class="lab"><p>Iteration</p></div></div><div class="ph r"><div class="bar"></div><div class="lab"><p>Limits and future</p></div></div></div>
+<h2>How the service is built</h2>
+<div style="position:relative;width:1664px;height:360px">
+<div class="card white" style="position:absolute;left:0;top:0;width:288px;height:340px;box-sizing:border-box;padding:20px 22px"><h3 style="font-size:32px;margin-bottom:8px">Browser</h3><p class="sm" style="font-size:28px">Next.js app. Role, language and situation.</p></div>
+<div class="card white" style="position:absolute;left:344px;top:0;width:288px;height:340px;box-sizing:border-box;padding:20px 22px"><h3 style="font-size:32px;margin-bottom:8px">Server route</h3><p class="sm" style="font-size:28px">Checks input, same origin, time limit and rate limit.</p></div>
+<div class="card r" style="position:absolute;left:688px;top:0;width:288px;height:340px;box-sizing:border-box;padding:20px 22px"><h3 style="font-size:32px;margin-bottom:8px">Safety rules</h3><p class="sm" style="font-size:28px">Urgent and medication questions get a fixed notice.</p></div>
+<div class="card b" style="position:absolute;left:1032px;top:0;width:288px;height:340px;box-sizing:border-box;padding:20px 22px"><h3 style="font-size:32px;margin-bottom:8px">OpenAI model</h3><p class="sm" style="font-size:28px">Prompt V5, structured output. Key stays on the server.</p></div>
+<div class="card g" style="position:absolute;left:1376px;top:0;width:288px;height:340px;box-sizing:border-box;padding:20px 22px"><h3 style="font-size:32px;margin-bottom:8px">Reply check</h3><p class="sm" style="font-size:28px">Malformed replies are rejected before display.</p></div>
+<x-connector x1="288" y1="170" x2="344" y2="170" head="end" style="color:#1e2b4a"></x-connector>
+<x-connector x1="632" y1="170" x2="688" y2="170" head="end" style="color:#1e2b4a"></x-connector>
+<x-connector x1="976" y1="170" x2="1032" y2="170" head="end" style="color:#1e2b4a"></x-connector>
+<x-connector x1="1320" y1="170" x2="1376" y2="170" head="end" style="color:#1e2b4a"></x-connector>
+</div>
+<div class="row h" style="margin-top:28px;height:260px">
+<div class="card b grow"><h3>Server only</h3><p class="sm" style="font-size:34px">The API key and all model calls stay on the server. Nothing secret reaches the browser.</p></div>
+<div class="card g grow"><h3>Browser only</h3><p class="sm" style="font-size:34px">The family summary and transcript export run in the browser. No login, no database.</p></div>
+</div>
+<p class="src">Next.js and TypeScript web app, deployed on Vercel. Live demo model: gpt-6.1-terra, medium reasoning effort, prompt V5, via the OpenAI Responses API.</p>
+<p class="foot">CareBridge · Empathy Weavers · WAICY 2026 · LLM &amp; AI Agent</p><p class="pg">Slide </p>
+<aside>Where a fixed safety rule fires, the model is skipped and the reply is labelled as a preset notice. Where the model replies, the structure is validated before it is shown.</aside>
+</section>

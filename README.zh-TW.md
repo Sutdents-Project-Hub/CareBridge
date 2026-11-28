@@ -2,7 +2,7 @@
 
 CareBridge 是提供繁體中文、英文與印尼文的失智照護日常溝通助理，依使用者角色調整建議，協助照護者找到尊重長者的說法，並讓家屬整理事實交接。
 
-[English](README.md) · [試用線上展示](https://carebridge-neon.vercel.app) · [WAICY 簡報（PDF）](docs/LLM_High_CareBridge.pdf)
+[English](README.md) · [試用線上展示](https://carebridge-neon.vercel.app) · [WAICY 簡報（PDF）](docs/LLM_High_CareBridge.pdf) · [可編輯簡報原始檔與素材](docs/waicy-deck-source/)
 
 ## 專案概覽
 
@@ -18,7 +18,7 @@ CareBridge 僅提供日常溝通建議，不是醫療、診斷、用藥或緊急
 
 2026 年 11 月 27 日曾以匿名瀏覽器檢查公開展示，包含一段十輪虛構對話。這是由代理操作的展示紀錄，不代表實地研究或可靠度研究。詳見[證據登記表第 O 節](docs/evidence-log.md)。
 
-![CareBridge 英文首頁的角色選擇及情境提問](docs/source/waicy-submission/demo-capture-2026-11-23/screenshots/01-home-en.png)
+![CareBridge 比較三種照護角色對同一個虛構情境的建議](docs/waicy-deck-source/assets/shot-roles.png)
 
 ## 核心功能
 

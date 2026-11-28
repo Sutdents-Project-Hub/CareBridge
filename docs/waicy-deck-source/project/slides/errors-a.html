@@ -1,0 +1,18 @@
+<section id="errors-a" data-transition="fade">
+<div class="track"><div class="ph m done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Problem</p></div></div><div class="ph b done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Service</p></div></div><div class="ph g now"><div class="bar"></div><div class="lab"><p><b>Iteration</b> · now</p></div></div><div class="ph r"><div class="bar"></div><div class="lab"><p>Limits and future</p></div></div></div>
+<h2>Error analysis: unchecked facts and broken format</h2>
+<div class="row h" style="gap:32px;height:636px">
+<div class="card white grow" style="justify-content:flex-start"><h3>Unchecked time (C01)</h3>
+<p class="sm" style="margin-top:8px;font-size:32px"><b class="ink-r">Problem.</b> Baseline offered “dinner at six” as an example. No time was given, and it did not say to check.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-b">Fix.</b> V3 requires unknowns to be preserved. V5 says to check the schedule inside the phrase.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-g">Retest.</b> The V5 reply says the time is unknown and offers to check.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-m">Still open.</b> Other phrasings or long histories can still invent context.</p></div>
+<div class="card white grow" style="justify-content:flex-start"><h3>Broken format (C09)</h3>
+<p class="sm" style="margin-top:8px;font-size:32px"><b class="ink-r">Problem.</b> V3 returned a clarification with questions set to null. The question sat in the phrase field, and the app’s validator rejected it.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-b">Fix.</b> V4 names the required fields for each reply type.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-g">Retest.</b> V4 and V5 render the same case.</p>
+<p class="sm" style="margin-top:22px;font-size:32px"><b class="ink-m">Still open.</b> Validation checks format, not whether the question is a good one.</p></div>
+</div>
+<p class="src">From the iteration record. Outputs: <a href="https://github.com/Sutdents-Project-Hub/CareBridge/blob/main/docs/waicy-evidence/shared-case-outputs.json">shared-case-outputs.json</a></p>
+<p class="foot">CareBridge · Empathy Weavers · WAICY 2026 · LLM &amp; AI Agent</p><p class="pg">Slide </p>
+</section>

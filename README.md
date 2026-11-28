@@ -2,7 +2,7 @@
 
 CareBridge is a trilingual, role-aware communication assistant for everyday dementia care. It helps caregivers find respectful words and helps families prepare a fact-based handoff.
 
-[繁體中文](README.zh-TW.md) · [Try the live demo](https://carebridge-neon.vercel.app) · [WAICY presentation (PDF)](docs/LLM_High_CareBridge.pdf)
+[繁體中文](README.zh-TW.md) · [Try the live demo](https://carebridge-neon.vercel.app) · [WAICY presentation (PDF)](docs/LLM_High_CareBridge.pdf) · [editable slide source and assets](docs/waicy-deck-source/)
 
 ## Overview
 
@@ -18,7 +18,7 @@ CareBridge supports everyday communication. It is not a medical, diagnosis, medi
 
 The public demo was checked anonymously on November 27, 2026, including a ten-turn fictional conversation. This records an agent-operated demonstration, not field research or a reliability study. See [Section O of the evidence log](docs/evidence-log.md).
 
-![CareBridge home screen with role selection and conversation starters](docs/source/waicy-submission/demo-capture-2026-11-23/screenshots/01-home-en.png)
+![CareBridge comparing suggestions for three care roles in the same fictional case](docs/waicy-deck-source/assets/shot-roles.png)
 
 ## Features
 

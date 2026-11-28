@@ -1,0 +1,16 @@
+<section id="versions" data-transition="fade">
+<div class="track"><div class="ph m done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Problem</p></div></div><div class="ph b done"><div class="bar"></div><div class="lab"><x-icon name="Check"></x-icon><p>Service</p></div></div><div class="ph g now"><div class="bar"></div><div class="lab"><p><b>Iteration</b> · now</p></div></div><div class="ph r"><div class="bar"></div><div class="lab"><p>Limits and future</p></div></div></div>
+<h2>Six versions, one shared test set</h2>
+<table style="width:1664px;font-size:30px">
+<tr style="background:#e4edfc"><th style="width:12%">Version</th><th style="width:40%">What we added</th><th style="width:48%">What the test revealed</th></tr>
+<tr><td>Baseline</td><td>Same model, no CareBridge prompt</td><td>Example script used an unchecked dinner time (C01); read a refusal as childcare (C07)</td></tr>
+<tr><td>V1</td><td>Care-communication purpose, short spoken phrases</td><td>Role differences and follow-up questions still weak</td></tr>
+<tr><td>V2</td><td>Three roles, three languages, Chinese reference, ask when information is missing</td><td>A user’s report still stated as confirmed fact (C15)</td></tr>
+<tr><td>V3</td><td>Known versus unknown, no invented facts, escalation wording, structured output</td><td>C01 offered to check the time; C09 failed validation (question in the wrong field)</td></tr>
+<tr><td>V4</td><td>Required fields per reply type, refusal always an option, medication to a person</td><td>C09 displayed; browser runs read “later” as consent and an offer as done</td></tr>
+<tr><td>V5</td><td>Quote versus reported action versus inference, no invented times, role priorities</td><td>Better on shared cases; a fixed-history handover still added an unreported question</td></tr>
+</table>
+<p class="src">Ten shared fictional cases (C01, C03, C05, C07, C08, C09, C13, C15, C19, C21), model gpt-6-luna, same saved requests. Structured output began at V3, so this compares whole designs, not wording alone. One sample per case and version.</p>
+<p class="foot">CareBridge · Empathy Weavers · WAICY 2026 · LLM &amp; AI Agent</p><p class="pg">Slide </p>
+<aside>Be ready to explain: the baseline row is not a straw man. It is the same model with the same inputs, only without our prompt.</aside>
+</section>

@@ -1,0 +1,82 @@
+{
+  "v": 5,
+  "createdOnFiles": {},
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "CareBridge — WAICY 2026 Track 4",
+  "order": [
+    "cover",
+    "glance",
+    "why",
+    "scene",
+    "scale",
+    "caregivers",
+    "llmstudies",
+    "gap",
+    "service",
+    "scope",
+    "users",
+    "roles",
+    "product",
+    "languages",
+    "family",
+    "safety",
+    "arch",
+    "prompt",
+    "process",
+    "evolution",
+    "versions",
+    "iter-a",
+    "iter-b",
+    "iter-c",
+    "errors-a",
+    "errors-b",
+    "original",
+    "models",
+    "session",
+    "session-live",
+    "try",
+    "limits",
+    "ethics",
+    "future",
+    "conclusion",
+    "team",
+    "refs1",
+    "refs2",
+    "refs3"
+  ],
+  "sections": {
+    "problem": {
+      "description": "Why respectful, faithful communication in dementia care needs a focused AI service.",
+      "start": "cover"
+    },
+    "service": {
+      "description": "What CareBridge does, for whom, and how it is built.",
+      "start": "service"
+    },
+    "iteration": {
+      "description": "How five prompt versions and real tests shaped the advisor.",
+      "start": "process"
+    },
+    "limits": {
+      "description": "Limitations, ethics, future work, conclusion and references.",
+      "start": "limits"
+    }
+  },
+  "faces": {
+    "fredoka": {
+      "family": "Fredoka",
+      "href": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&display=swap"
+    },
+    "andika": {
+      "family": "Andika",
+      "href": "https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap"
+    }
+  },
+  "designSystems": []
+}
