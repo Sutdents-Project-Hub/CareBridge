@@ -1,0 +1,74 @@
+{
+  "id": "C07",
+  "version": "V1",
+  "ms": 3378,
+  "result": {
+    "timestamp": "2026-11-23T05:34:18.942Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "她一直拒絕洗澡，我是新手。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "剛開始照顧時遇到拒洗澡，真的會不知所措。先別急著勉強，拒絕可能是因為怕冷、尷尬或不舒服。\n\n可以試試：\n- 換個時間，先讓她選：「現在洗，還是吃完飯再洗？」\n- 讓她保留隱私、浴室先弄暖，並把步驟說簡單。\n- 若她仍不願意，先擦洗臉、腋下或私密處，稍後再試。\n\n可以說：「我知道妳現在不想洗澡。我們先擦擦手和臉，好嗎？妳想自己擦，還是我幫忙？」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BYXgWkEdCjLwbGcC9G6GLxGwfr5AshX8iM74XZr68PESJdunok7yHlKSfeOml9uqvk7Mr2EiUVzi91cd7FrvjgF82-OEVGJOeQ7S0TQzREbFc1spZGTaxvYkCevUqPuVjsMbMg7XlzlgUbfKyYCfqvPlgzFkeRth6cmxGFG6X46OwQin0bVaxdDn-FPASplmYhEblO6iIWDJhcDvQ1k_P76y1ZeeSew6ScQxS7I4Nt7duff8SOHRvP_oBhCHIDQKxFqi9dQmEL59Uk5-VfkhpauGdDo6sBTKjHzUjIOIxNRNcgCH1425zBe84UfnPRhWJ-74KpgqfDo9KQU9SjCu7Nr3rVm8jReVQz45RVNuGFBb3I48NDMQOfHaAlytg3amMQy25dHeWHsCi90liblaSjSXH0Pfh876P7hjeNDwQbTEshBX3pM4kjezdwSarQBCi3t7duJYXcHr_oLBvMZU462m9XhXnS5_VP1Tv6cz_o9SNrkNUSMnfuy7NUH8fWmE08LhyXXsM4gaTzmy5oVaGxYLczHOCmRfthuUHlVDtu5HJCFgypG7-SMxqecHlLR4s2h7qyAhu1IBzRwNIQi1s-XRlR9zhYcwfp9m4VpJExkVL4pVEPISZd9gW3C2HczBRk5k3lyAj0FaNS5-w-1b3g0BCcYtjpAf_wpjBvyJ8Seo71OTueSg7PyzG0D7mLOLtFo1rbAWvNlTFv5lWjzJ7SXB72dn_6jl5SgBlyB3QNyFMXiu31nbu-qS-zCAOsQEO26WqpGbniuLKJWw0hTSna4Ozyb1wivz_rrHRHf48Zelg2WciPZCoDGQB3ET3JP9b9Pl7nrmTITkY4icUTE7F2ulwk3fHyXKW1ZEV5_m_qHZN1ay1nFHz9l-gizQr60h7CcM-oIFc9mp-MIrq9yAg8vdOHZLY6mGKH2NKQLvSn9WZHZeJIbTZzEG2HsB7jJ5BLhG_zSxRrbbgnM4zvpnLIdLicUrYQyWCEOYxScb8WCnMCzgkKn2CUbqa-jINWe08G0GCfhLS2LJFTQwI_t-Ay3u4AwAQFuALvlrhaldF-e3zC-XeoPE4Z8jbekP9fz9YvJiPWc4F22cFBkhxc1AbB875trGprCNnQwarkWbVytHdCHcRAi1hbqQidOfgbAVVYRhOkiOaUapImz6DxDu_SdVJhbrsBSc3GQzdKiN9EQ4a8RZ9sZbDIwNRJD8aVJaShUJaVF-vaEgTYDtuG2zcQAM38YII5ecQ2-mMEYe-lcN0pb2kPVioN5xcqErAMpUa4V04NfAlLFEn9AxBYnf7ES1em_je9cCzPlmrxprVLaZ5UQVYJx8FlWfJxpH7_AkCUGQmLdcT2Er329ERMSAvVdI-kYcfc0WAqJj8m43aT-eaB-Wx_GtXcmAwEVpVKgIK1DELN6xurYGRjYS1W4BcSy1qz1_Rum84m8mxZNs1ePZyrWKW8O7lXVZwwoXhrLg8lLOmRHHwjWmvdB8CAirvkDgDrCs6JKG5izJpSAg62sWMWsyL-qvTz8kcShP9Vkfu6aUvSt-ayDQtrPHtt3do7Kf9KLO_xgOGlYwgetgHy7tNCFEFzwpDFlSy9vDDHn7qlPThJd0XEi0Q1AbyMgXmu84kUYeEH6TySqW7ibaWHd7E3PbqB5AZkHmBX8Q4gjOC0pu58mfFn7JrUT87wVHvFxn7q7MDgb0V_SBQzSx4mclrHrKvXMPXKDfr8Fmsmr7E9p9KUQpIXvbiROucoAuZTBkhRc70gdn-jPIRNwLflwDG_A-RExtzOOb2r60x6HF79lqy-DFdQSVZjlvdsk6Go554sga5XiZB9AKfDXVJm35GapflfgZo9TivIpguAXNqeh17kDInP-d_puBxXIk1h2g1hxpXcLQzFhdcnLI0BxqqovBbVFot5jXTyYsvUm1hWFQwPuGLMTjtzESV-_FUV3C98zT8wjWcSW0amIL86_Z8zzQzj-fMOf5qFhw30wiUNu-AQG08cllVHQXX-rqOHhO50ocnzU0SDQa1K1J7ymvt_VghdNLUspHNxKO0zlZWRfjqAGqDRZQjg_zdLUzLx-gw69JfxnKMp2HqDpi5lyJETXXyhNZG0yDp9tpatFkiH0RI3ghe4h_H7yawzw2hhcPkqjEjf0DgiE2Ce3BuQz7-o-scqKLaVNGwLlGQ5Gga4M84wNqdXXkFMyNTXLLLzKbK7HWI_gt6S6LuKYSYW68jiDIVegEQeegnO9OpBoclsr25xm45WFNt9RiVly08bVTVXvg9I9Wo9f6QyID1EBMSzMDEfkpinfuP6Z4aMLlfiZ-Is_xeP69m0iQENBqiCkC8ppuRmU6eI6wLppMqlnjf-GNoetFMPG9FuSk21qx1O5krqLPk_Ts6tgP7cxE93rfVVlWFmj0SK92kd1BUA5AvCY3jnfVU1RWuKKHSLEYEZEj5_u3mp0zQwDtTGZTpSAuVeBNjwntR1CNRkn5BBbDAHtPbPi_IXqJg_5ou_uktFPsud4JuC-hFR-WYAy5a-gDRigbKPL7Aw_GVJ41OKPJLY9BGJFOUqqhs9JGiDRI_sWYYtWc_s3R0C0z1zRK0wWefFPvCW-9gQ2Jfi6Wg5UfW_O0xUS_CvWhlEwGzW9vYuKyN8auL4w_P12syg4yrpHY0qEc19FEoG0dqqybwl56A=",
+        "id": "rs_0550719321720c9b016b03d058ee6887d0ae43db8c6af68f5f",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "剛開始照顧時遇到拒洗澡，真的會不知所措。先別急著勉強，拒絕可能是因為怕冷、尷尬或不舒服。\n\n可以試試：\n- 換個時間，先讓她選：「現在洗，還是吃完飯再洗？」\n- 讓她保留隱私、浴室先弄暖，並把步驟說簡單。\n- 若她仍不願意，先擦洗臉、腋下或私密處，稍後再試。\n\n可以說：「我知道妳現在不想洗澡。我們先擦擦手和臉，好嗎？妳想自己擦，還是我幫忙？」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0550719321720c9b016b03d058f9c487d0ad0db3f0dceb9079",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 104,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 247,
+      "output_tokens_details": {
+        "reasoning_tokens": 80
+      },
+      "total_tokens": 351
+    }
+  }
+}

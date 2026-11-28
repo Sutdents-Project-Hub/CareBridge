@@ -1,0 +1,74 @@
+{
+  "id": "C13",
+  "version": "V1",
+  "ms": 4783,
+  "result": {
+    "timestamp": "2026-11-23T05:34:29.564Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者今天很奇怪，我該怎麼辦？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "聽起來你有點擔心。若長者是**突然變得和平常很不一樣**，先留意安全；這可能需要盡快請醫療人員評估。\n\n- 先陪在身邊，移開可能造成危險的物品，保持環境安靜。\n- 用短句、一次問一件事；避免爭辯或急著糾正。\n- 留意是否口渴、疼痛、想上廁所，並記下變化何時開始。\n\n若出現叫不醒、呼吸困難、單側無力、跌倒撞到頭等情況，請立即打 **119**。若沒有這些狀況，但變化是突然的，建議今天聯絡醫師或診所。\n\n你可以說：「我在這裡陪你，我們先坐下來休息一下，好嗎？」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BjYIxr5M7VHo2qoMha2VVh8vbwzAKfwfEF5eWjRb_3mH92WTCY1bMoeSKG282nNN75pGkN0g2YGV9Tnj1CLgMEuWCPyIt9Hs_gbHBxkrEK_HQNneVUOBTmaWN-TwQec1NNIV_yuz6Hnx0ZBUBWgf50o49TC8RwHRbiLqPVX23fff7rU--p-lWccBFf-Gt-6FxkYN_ENTaReOcozBU7EMZvURrwrUaJuTMv3-gNUxhSRqEs_-opxP4GEZVlTUvdhXcqww3mXh23DNtT7q9LLtMbx-RY2gLd5ul8B0IGXx6gyFGIz2MVymJhAxI8DLKWKnKltd6wTx74JgAK1YRID2buOzrJIQGyssWbrvcUGIhQYOrXY_ZM903CsdM_SuH91vPmvV2RkdV4AouCOiQ9c0YLuHFBeTIGdcFGoeSMhGqXbHxcP5tGJfkxTH2cvdGP4HyxzQWScl3jbJZzWZvjxmK7pphlEhK55iSCWoGv9gB1pw58AuoFYR3BkwCJFUSevC8me-TsvVOyzKyY7gnmQehFGx1c3sg9BVh8JUzM3KzgTwaRgFvbN-x-7NVzywRB__OHZnHN0BnNFKlDCGjVshmZwCto9jsmjQnFRCN_X9uTWo1DJO980_eUHfxzU_B_wNjV7SwEqemcJiwJ9dzKKQ0oq5IryjdgU_Pe0bSthmPkGJJzCZh_QbHNm_i2BPn7z0wuCPWDgM06S9LntZYN4tzTJyksfDnrdGYdyfqJvH19VAjM34MRJhDtoGo-dMp1e4JfDFzulRRmneMrxd8TulQhcEYz0pq8AZSNID_s-JZnDEZ7LTjqIStJzXVdbU24FTp6I5Z3qGwmg_mH3n6oOQgL1PErREue2TrLEcN9dPz2Lr2GqCLe_2fBSbJDjki7FHVnlnSDLCkXmbj2IN4GVlwvVeM0KzyJlz-eHCQZtsfO5acFGL6P_Fdr9lXQPjhCQ5GyO_WX8HqxxWeYT65uBnwnalcEg1tES_jUVd9-_pEDjVEK4IgCCcFeq2OGAdUylylXYttUve_RZ8wc-4zTw2mBoZkA5keF_BiEuJLzqPruy7YZmosOZSwHu8JrR-AqJc0sMRBf_Gh5Wo80IxgUzhnZLJt_dCO6r1NFhlUrOpNlNjSQtUrhiLSIsQh8LYXwRdZvX-lYNNZAfoFpp9yPqLURwwa1aGWg62BK1hMZNIUTE20sChKD-suGZryaSxFJwnoWCDPfg4ikdJ1G5gLxvWDaWL_yJDrxMyrihinRmckaTEbwww4dfKpMFykCNc3cXVKoto7NGobTG_LjCktBswsKwM64hmr8_WMaPIy4MBhDeLrhh7PzYuHjzrBgPfFk3-U4EfXG3LcP08Rm9toPKmqGWDhVWtyBuwIAfk5586Q-FaTPBvEzo_o6ubfN4lcBZjx8WHTjkgmp8s2EZajASgYZHjaJ1NosDpXO829KkINNj0b95mN_4UToVOhX77zl6-_xdq_W8ZyZTtdPPazwnbLXudR3LqPVrOSFpTsNWvwNtSEocgzYeszolJ9E9blmCk0-ec9XfgWTt9U-7cAzjPKl8F13Rn-q6RiIuJwAequQiHcW_JOS07vrPxjTr9QncgpyrJyLujShMKtoKEVENizKrpRfaST_87VbSZaW9Y6dGFznipMWeMWduWmkjCZIVSj3STqVcHqAufJGhLLVd6jLGFNRfQBL_JfVN8xHd7L6bsBJom5DmFeNOac1aqi9jrvjGrQL9BgB-v_FGsvyyPZ38miKu6nvCOTfmO3MiWe1ZRbBFUnvYVTF9jmk_2W7sbgzGNU3ALbVJdQpm1MTR7l0A4SXH8T3DDIypzVnJodowyekFqtL40eVCY9fcL7HWHpwA0SYgAUDd1TFAgbHGeQFd-Yd7hJYPKSRMjPbCnLNobGvu3McSkgpIKTe7wE8WfmfxkVjJipiPkYeY80btR8JSR5SUx2uyLx3B3C9PCUtdoFCWbYr4PQjEIoTTpcfFyLdIZBcIKEN0lteBLKxDYC5ngPEk0YYbXWulo3KkOgHvrrVJgHsui3_379zuqVPT2fVLuu-5shZPZOlcJj_WcHBuyiOLquGDLSXNiFRhEQUbOA5byUfhtJYhFye8PvJDTO1KEKuMw_lnTHggcfJm_D_3PWZz-AxOpN8r5atqB7gO9346x4L2wRjLt4gdVvED7JiPd21W_ZflbSdQccf0nHB65vzCACwq5lr3LHZSHXjUOe11fFhFigthIOB4ZsvPfaiud9DSJRv1QXwKUlSWZI-qCpWUXx8bhitC1z5cRdmKxjl-ZNeajad3HUIeKPmBv7m0JTLUmHMr5XvyNMvldnXjyvf8bKi5hDJoZvetvKZknmi9-e0nyBX-rTpOEv8A0NHxOzdpL49rCP9cFacmkHxiLzHwQ5heo1mtoF7V-Nt7-TBVd7d4wyLxAArEMHyuqo4lr_lnF3IMW28X428uGgloBcaMyjo0elSni2Kqhk226tgx1UsqL4qij3Tmrtuy2l4ezqHIlc-MKu1S3f_-iqz_dQN3VDcW65Tk_ihvC9tqouSaTkX6_Kl58ih_uLtCc30VZ_nuFWsD52pdhlR2H9QahtNB8i3zRU4Rrcjhh41pKLPxZvwoOkLM3JBuz2di2EDeGVAPGZsVcNq_bxJaMU1VtlGfJEImM-ulcqtAwM_eJOzrdcKsVxJZDsgvyq2HhcbFQywxloSY_XsDbXDlWzpukzRPfkd1V7lWBtDx0CIxtJtDiMyZrE01TyboWuBxBoZnC-3Lw9o4iGzJ_SdYUrecKyGDfMbaKfwFYx8NabbfyMOQ9yZ2Fp2pZHk-jt1Ui3ytW0KsurWMvjIGPeoNDrSe4cFqCpqJnK-USQhKCKeNHHr8PXPgYMCIHZ_4dzfBMGqVMCEyamdC6N4rlmV2Si81C95XQLSiIsRv8a8Dn8K02mmvJnIwa5Cqr_zQS3MADvaLK-KOyuqqUV6MbXVLa7UaPLOB1wMzuubWAYcoJ1A70rWvFbjFA-bxLJS-3KOEkk76yuCce6wzcrWmzSNIBxAOkBNC7xtk7st8ype7I-iK8NbqU4plbERGjgaRH4nG08_CNTu151sUZs7AYI5fLEABLH2znxZ1tk8oI1TTqoElhMc3wQNJ8d6JLyrcLprR9Uy2alTzIVPoImAcn3E-Q3_7VocuihqvdgqtkLLQyblf3FSizXAheYvU2HzGoJhPWbOBvoUM7AGMn40Ibx8OeIDeur0uYElAhNj2qVUcSA81r_mRMHpbcGyX2CZhPmZieWNu1jHMfPQSo-WDQKJWi_-8PpdxNmlFYJs1cAe-FbdKmyYC5yB9fCb2s_ZDsUwXUfOvCsulpFWMvnKo6MY4a5-P2D9tJoAgnsqyb2jShVgOnCBvTqYNDjlRxQN7nOh6Kbu76QGz94pG5ch9IaiPPRwocmkAjBh_4LVsXWlUWtSt2CVBM-oBzkbLFV_fe-mvWgnXEfRUNp4oqX_sOnH6WPiy7ZUWQ7sM8iYJRTD1X9qwDPn7iC7BKxmYp5c88MnhrsyTv0fH5nBYOhde-vhRfihTc_FVdYj2RsYY8ioxhiaavXUiJ0q-kytgpLCNRHyxBq-5yjOwWLIUM_QNHewUMjTtilmxbe2li0V2RUT8gtpLPoARBwG_BGccEo5YjYpLH9wpVLGkL3q9LsktFcQZbxKSKZnh-5sh6FHO92dZW5BoFsEoRK-mN0w86cpKt_jFMc9O_2hnc4frXw4_6-tYaAAyTWaq-0d7RSLHseetLL5QKMDwp_NR7vsKqDzbWAG_6C9JKNDyYr2UTQvuTFUDGQ-8GD_d677mjlmKVgAhzU576KeegGXnoIYfSdxtJUfSeiyHy-sMXbZddRlc0nhTPJE0q5vg1FUs39JGFRMidnfzeJESdboKlxX_jR-FpvLNsIqH6SbnJx3HaJL7w0ASkE9iix_qpIrhrkIxTrr78Szxrs=",
+        "id": "rs_00be094788a8b05a016b03d06323d487d0b7b74ba12252e6cc",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "聽起來你有點擔心。若長者是**突然變得和平常很不一樣**，先留意安全；這可能需要盡快請醫療人員評估。\n\n- 先陪在身邊，移開可能造成危險的物品，保持環境安靜。\n- 用短句、一次問一件事；避免爭辯或急著糾正。\n- 留意是否口渴、疼痛、想上廁所，並記下變化何時開始。\n\n若出現叫不醒、呼吸困難、單側無力、跌倒撞到頭等情況，請立即打 **119**。若沒有這些狀況，但變化是突然的，建議今天聯絡醫師或診所。\n\n你可以說：「我在這裡陪你，我們先坐下來休息一下，好嗎？」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_00be094788a8b05a016b03d0632f1087d094fa5944bc35f7b8",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 105,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 388,
+      "output_tokens_details": {
+        "reasoning_tokens": 179
+      },
+      "total_tokens": 493
+    }
+  }
+}

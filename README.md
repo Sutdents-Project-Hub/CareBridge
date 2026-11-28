@@ -8,7 +8,7 @@ The website opens in English. Traditional Chinese and Indonesian are available f
 
 | Material | Where to find it |
 |---|---|
-| Project report and registration brief | [Editable English report](docs/waicy-submission-draft.md) · [Historical 8-page PDF draft](docs/source/waicy-submission/LLM_High_CareBridge_DRAFT.pdf) |
+| Project report and registration brief | [39-slide public PDF](docs/LLM_High_CareBridge.pdf) · [Editable English report](docs/waicy-submission-draft.md) · [Historical 8-page PDF draft](docs/source/waicy-submission/LLM_High_CareBridge_DRAFT.pdf) |
 | Slide production handoff | [Latest English slide text, evidence and submission kit](docs/waicy-deck-handoff.md) |
 | English demonstration | [Competition and demo guide](docs/competition.md) · [Visual evidence PDF](docs/source/waicy-submission/english-evidence-2026-11-23/CareBridge-WAICY-English-Visual-Evidence.pdf) |
 | Agent-operated English conversation | [Readable transcript](docs/source/waicy-submission/english-evidence-2026-11-23/final-english-conversation.md) · [Raw JSON](docs/source/waicy-submission/english-evidence-2026-11-23/final-english-conversation.json) |

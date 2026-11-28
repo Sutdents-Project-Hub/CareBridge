@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-23",
+  "environment": "local Next.js production build; Playwright Chromium",
+  "layout": [
+    {
+      "width": 320,
+      "locale": "zh-TW",
+      "scrollWidth": 320,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 320,
+      "locale": "en",
+      "scrollWidth": 320,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 320,
+      "locale": "id",
+      "scrollWidth": 320,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 390,
+      "locale": "zh-TW",
+      "scrollWidth": 390,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "scrollWidth": 390,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 390,
+      "locale": "id",
+      "scrollWidth": 390,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 681,
+      "locale": "zh-TW",
+      "scrollWidth": 681,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 681,
+      "locale": "en",
+      "scrollWidth": 681,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 681,
+      "locale": "id",
+      "scrollWidth": 681,
+      "columns": 1,
+      "cards": 3
+    },
+    {
+      "width": 920,
+      "locale": "zh-TW",
+      "scrollWidth": 920,
+      "columns": 3,
+      "cards": 3
+    },
+    {
+      "width": 920,
+      "locale": "en",
+      "scrollWidth": 920,
+      "columns": 3,
+      "cards": 3
+    },
+    {
+      "width": 920,
+      "locale": "id",
+      "scrollWidth": 920,
+      "columns": 3,
+      "cards": 3
+    },
+    {
+      "width": 1440,
+      "locale": "zh-TW",
+      "scrollWidth": 1440,
+      "columns": 3,
+      "cards": 3
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "scrollWidth": 1440,
+      "columns": 3,
+      "cards": 3
+    },
+    {
+      "width": 1440,
+      "locale": "id",
+      "scrollWidth": 1440,
+      "columns": 3,
+      "cards": 3
+    }
+  ],
+  "trialRoutes": 9,
+  "chatCallsBeforeClickingSend": 0,
+  "liveTrial": {
+    "locale": "id",
+    "profile": "family",
+    "style": "brief",
+    "status": 200,
+    "elapsedMs": 9063,
+    "modelInfo": {
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "promptVersion": "V5-2026-11-23",
+      "provenance": "model",
+      "maxOutputTokens": 2000,
+      "reasoningEffort": "medium"
+    }
+  },
+  "invalidPathsWith404": [
+    "/try/en/invalid",
+    "/try/fr/family"
+  ],
+  "mainPageRuntimeErrors": 0,
+  "originalDraftPreserved": true,
+  "summaryConfirmationAndReset": true,
+  "keyboardDetails": true,
+  "suite": {
+    "lint": "pass",
+    "typecheck": "pass",
+    "build": "pass",
+    "testsPassed": 20
+  }
+}

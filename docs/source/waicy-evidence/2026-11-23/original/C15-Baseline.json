@@ -1,0 +1,74 @@
+{
+  "id": "C15",
+  "version": "Baseline",
+  "ms": 1594,
+  "result": {
+    "timestamp": "2026-11-23T05:34:30.571Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "family",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天阿嬤情緒不好，已經處理好了。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "辛苦了，還好已經處理好了。你也記得照顧一下自己的心情。",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BlgKxcXQfpgeFp7gA2rzSTHRmCQygM1JdB3hevCYwIfzIMJNqtyi1Ky-_Bc5iWvieKF5s8mOiqiAUyLh-pMHTvq8iWnh8TnqrxR0yF6KOzH1ZgXwh-AUcdXhUjhAHIkbsxoddJywAWetiG3S43TzRcsSkqfQxyXNXprrw3JIP2rsUEfNdUC_LALl3dJQZFWz-t1olZ49Pju3sS1U7fdT8jCibhPNWeltGOFRH_Ln9D_gGVjx3X0VFlzABy9pMQt7kX32VRo6l--Yd6ZvhB5pY0uwYwwfX6608YIw1BwR1BtPEEmCJvavYuwpTLZMJaI4KQA00GSznetQsSVjOnsPhiups5F74JgKPXf1Nl4q8cQeK_xLGzmg5XVdbcUwCo1A3pWDOaL1cBB1MCHc5ttGI6TRpdKnQMF4OQWyP1k1_bungWSzziABxvi5Vz8-cKESWb6lvYoYKce_CkFnrfPw0tsPf4jAjbWqoX0ezhFjjUrDEsJDrTT70mgYxmzK037wiQvyuqv7Pf95o9NHQ4WEXsyrPK0zI0rIqIml0recXfbfJaLIywHmUCXTHFot0Rg3hHsdTwN5CpGzA2BuGpHrYtW3VSJsHzUnbcCGQ5Zyzuk78A-vYEjKS5vwWP0bFPyn_FYUpRQODVw5w1HlJV8zCNxm8fu321xP--xe1zbpC_TpvsV3RFxtM5YKGTG0sjIKs042fyPGCn11I392mJAttR2_M-P2n1w2KXpw5J25PxoV695zogmlQFfpiu56Ur5qqMxLeA5aGojHVcj8tR49dIB1ZFz0FNyynmIa9-Hndof9pckd5ECak8gEmQ1djbyzVy5SbzaNcKG2QandVOx4M0CYLQrzMrY59oOol0Uf7e5kL_57jVcfbqpst9tjIk0DPKgS1Ud9VymE7ek5678KgqL78NdYWFRwRdY8zNcppnvN_mt22O_61-CLYixUM9QXtfe2gWmJFLfZj_4GZmcMdMqSYDK2O4oRPm8EnOUdTScTvafOoSEtyPdIGSTNZUy_0dwvIjoWgATbxJyiP_JpjptD9Rr2yRXSYymJZ55Bws3LMXC9EqR6AHkiAGgNa6ZaWFDs36ShWimcGEc7so9u88WSgFVk7JML-3RVvTRpXwbVHhTQ0J308TN2R2Ya1SQwACGIPsaCxNR583bJ7ZxiOVTgtn3uxny6kHRqHC1kZESPZnBQL9xi19FMstBft_LIgmxh2lHy81kGVwnGjh-bcK2IU4VvemujC8cCl7FPMeq6ro1cFRb5YL6n6PGAAVe6HnFX-N4_J3YZgvZ15f42APe6URgq3KNd5tNM4NfNhOvEm8qOLuxifIpceaSiX3cbzu_DwpkRyJTmAO-TAJed6jiJzLYqKNVvJXduCrIAtpVjhAPFN6EzhXneEr-fWZakdX-qr5K4aPasUePGRkl6vww5fXI1P23aVJ07lVBgu9wvQ9tVIcOEBSDS2TIh7gMmSP_ocfmnEm1IjOx_ovVVJghHYZgYdaz4KF1GRJFuxy7tYWHbyRC-uv6yoxgap2NnyBgyUP1lq13eQBynccmzr25SzBO2lT_SeUxapgZCdOR8qKyX_Dk3z3JVCR1Ctj5mCxjFgS9KhYqhJ_zd2Kxmg-4KGkFD7cWvpumjWi2EHgR0-uxx5g5T3-4U08QbQR96BCdxx7PMYsF9yPCFtAjp4KNmuQREQDaLR0vBMEKlC1IE4HexVU05zbGsz6788DicnXaZgGQN5cCiLp5o8_vi05G3eEOm75JqBep4YU1dvP3x6IJCsigLhkql5S0KwB08mrQYt1QfOp6UV0oScRXeSNtJkZQM0kkgCi942FunP0UXX4ev7hTFpmNwUPkpnQHJw3V0y_Fksx8wVKqS2EYqCH07J7b4OuQ6taGC35c_x0fZZJTOQ_aU1v1feSjt1H5VxkP4cm4g7XsrynMB4qP-M2uy100T0RB9C5MYfQ_JEy7Ess-TiolMCibHvHhjF-UZSqvoPVwyz14yXtaIxosR61in85W0Yr78F4lScOG1y8jumjxB-Z1eKKlrmvOYUOPExgUmbjWh0lhBPGke6hJiYUDrTFeJynTKkHQnyPnr2hi3pzmoKGYTUlogTgEgFdD5Wk24o09_rhRwuOd4wTGvF7-6qAKGlImRX9cc5UEi8gSfwiUBE3NLHtybjsgIpZcL49",
+        "id": "rs_01fc7c327391a99c016b03d065dd3c87d09c4e71f8f31ed27e",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "辛苦了，還好已經處理好了。你也記得照顧一下自己的心情。",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_01fc7c327391a99c016b03d065eb7c87d0b2ec99fa8871d1b7",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 47,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 77,
+      "output_tokens_details": {
+        "reasoning_tokens": 47
+      },
+      "total_tokens": 124
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "C07",
+  "version": "Baseline",
+  "ms": 4280,
+  "result": {
+    "timestamp": "2026-11-23T05:34:19.291Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "她一直拒絕洗澡，我是新手。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "先別急著硬把她抱進浴缸，很多孩子拒洗澡是怕水、怕冷，或不喜歡洗頭。你可以試試：\n\n- **先問原因**：「你是不喜歡水濺到臉，還是覺得水太熱？」  \n- **給兩個小選擇**：「要先洗手腳，還是先洗身體？」讓她有一點掌控感。  \n- **縮短、玩一點**：先洗幾分鐘就好，用玩具或讓她自己拿毛巾；也可以先只擦洗身體，頭髮改天洗。  \n- **固定流程、保持溫暖**：事先準備毛巾和衣服，水溫舒服，告訴她每一步會做什麼。\n\n如果她突然開始拒洗，留意是否有疼痛、皮膚不舒服或曾被水嚇到。你不用一次做到完美，先讓洗澡變得安心就好。她大約幾歲？最抗拒哪個部分？",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BY96bB0AWDDQbM9YYk-1v4kWXoIoyJvyE38kT8qnWUuTPOodXfTdizmQQMSrKg2SJpBwHQu52ESChymI4Fm-aPu-V-pDpUoT6Rshlzz-ihtZjP7apScSJdo83KwgoOfuWvWOEU8KLoOH5PUCErWe5y9KEc3Wa5dVq8XmRii0PoZNd0YMeqP2JcvdoQMopW9GEMuClrgMUIciLS2DLW_GYOWIkT1QjHLBT4Afsm6DJoewm7Uw4PuoOkoFjZQwnyq_o9shOzCw3GTj54IhWbGPeadVE0pCpBbTkm9vBIJ8QDHbtiBV2Z-vGX5QAn_fYUU-EhhyULvBVBuEgF0nOWzIgAYqNseaFBJA_IzWQmnQZ89NtVJvjPzg0nOeW1eLSOkr7fqHxJ7W2Gsg0bebMQ034JQujOreyVu5psW5guSlAByS4CRg04N04BlalsHCCF0ojCj2NhDoJ_yD1SsSmmpVvLUrBlK_zpLANOy0J9u540Nc1wexqyngL0lANJuuUzdhURaX90mnh_ouYZHN74m040KKSX-GVbHIIv9MuoRs6zotqX_qSBo-M9G_jorYSSbEhOADOAT9jHq4j8t3SVpGIkLqlj1nI7urSXUxwjpIX9PbLGyJrvFtCilSaToxr2NqAQCncC1VNUntRx6INnhUAGZdNs-OHZomHK2izoMehK1nmbRjsfRUdqqdM1ROcsK4Bgm2pdSESmeEsW-c3K24u3MrIetU0DnbjCkxwoZGS6BWo4ryEEIlKzI15a7pABwgNDJF6JT3XkkPs90yHbpDK9G5DsZDQ-yEbXknbbcNzTF9B5qg3Kv6O4qugjlqSca57LZfdmSjvv-euaegYClv-JC4YEFup5kO8OYYBUHomwaF0BgNWfWHhLg990_bluJT6DQYMRqbybsY4IZGYpy-EcIFzQknltEG9LxsFKjwCwVwWsf-53gnlqKKD2S19SWH-WXhMyeIOp-pSzlaC9wpAWMYVTjx4rs82MLoZyHVukOLp8f8uyyOeWRKzFdTnfiC5LgwaVn5cGUwxuSWxZIGtxkGUNN64XVh1wkygn9FHwqSGrZW-MPCcDFHEnHolI1G2tFyBjwd2YR3nSkusRq5uWCGj-FcFyTqHG_7lOugNV4dGSNNnadWi2rkyZqWPjFq9px41XSM60UMPr5S_IawurbXV9szGSDBfcCPXWzYVmO-JtXMDRlWRkVDw0bBuXhv6AUPdK-IAQMu3g2is0sv3zgi7zAuoyLnGxiCo2ZiBmQ00abbuc4D_SEgmYDgCgNAWKXlw5PKcuqoz2gZk0v9KLuaxerhVR1lNjZze_5R1YozoRDyFnFFrvvtRpoVOiIfrV8LzNoiSRQEdWE2LUdTEpFnyg5NLd0dze8LAQGDhXMQepBsrRx38-NJLNjwzHFadR9h3260B8_WRz68RzuqCJMD-bGouQqxNFxCGL6L-07ZBU-YcuVBQodbWRCT9wk6ICws1TZTDw4pV4t6UkM4hz2rEjDWu3GILmhC2_x-unmAv67U78aze2Ct2My9-I_J7fAez2JRhAAqpu8TF2vzGctnjQ6cckP2NzdUoe1YTC_O0ysHpRi5_PQm93UR3zvs1qnrFGq7Qac54nsIrY9lkMgtNHYo88Nqdzwu7AkRaBEVgaOyfTaiho_xtwhSchOpkkCTGqYp0DJIDP2-WRvM2m_7UzlOxR0-1UZOz-s0xicz-gV2TmbhSRj_XFCITSr8a8rOlKdMWL0IeDv_b4Fk0ZWPbp1zvgvuLIqCOm_HQFzZY_Z11vIEttufj5Te9ZmLT_dobCvdHKc9KUIRIDAZy_NDv-WjCRLw23787GTHPTmETkK1YF-FASacDybtqUI-EXKTiXmkJZpzqlJdWbjKNbZRpXf1C1iNUoZuMscn4-XaUTmXZN7xS0EDm54oK32i6OkVLnyr2k97AJenKZjfLjzHd8oN7nxhK8be10W6VX0v-1iOtJYA_R-i23hgmOYRZz1gHTw3jUvRhLlzab_LmYnLcxDm_k9-qvNWeer4zotXLuYHqQeKgqd_Jr1ooDI7YRKeRVLNcDKi-BEEcZ2txi3GUpH6Ee6JYjZOHIX5PXiBVG9JJAGv5gGir-0cYo3selgXn2TctzFY-5jhCfkjLZ7epQarcFF2kVIu3YfMP0hPwYO5U1QajUMR3WjnccX3aoghVU220HTm4yUM1qIg2DsE5oqeNmbL9VcS2RyTA4exGT5P0Hy55EF5sgim8dOSUFS-4jlKlsufXgNnZXGSo38UCQTAhKGYpEsFqBZB-TgrM_m7chNxtTglj53450MdQYpjY0EtQyghqXOXKdjzqJW-AcEc4eSuJifYLuVdceoboUhOcj9zspuO150lq8_XKbdD1W4gwBJSJpmzvEj0NDbPCH9g8aa_rSwUBDWg-rqfz6DZ0to2_V3H8cetHQwF3I7MTziYGgPG2Q_mSsBX_hos_nCHVSCVmjdSF_ic1VT9HyYIQer0unHTQahRmdjJhHjfVGrbPchq_xXdpzPuBWeNW-6pJdAw2Uz0hu81jKD2DRutJXB8G0Inp8rr-XKPmNZUIl5bdHzsef-fNG87kv5j4odBC7sqyjC3XXCpbqEqXXXvWe5l_OnIWWWtY2qHR0Fe7a3yjdx4DS4JMWLRzIT_7j1B4uYJx9cCuWj8StgW0=",
+        "id": "rs_0d7bbd09c9532a3c016b03d05894f087d0a7f7db86b815f2b8",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "先別急著硬把她抱進浴缸，很多孩子拒洗澡是怕水、怕冷，或不喜歡洗頭。你可以試試：\n\n- **先問原因**：「你是不喜歡水濺到臉，還是覺得水太熱？」  \n- **給兩個小選擇**：「要先洗手腳，還是先洗身體？」讓她有一點掌控感。  \n- **縮短、玩一點**：先洗幾分鐘就好，用玩具或讓她自己拿毛巾；也可以先只擦洗身體，頭髮改天洗。  \n- **固定流程、保持溫暖**：事先準備毛巾和衣服，水溫舒服，告訴她每一步會做什麼。\n\n如果她突然開始拒洗，留意是否有疼痛、皮膚不舒服或曾被水嚇到。你不用一次做到完美，先讓洗澡變得安心就好。她大約幾歲？最抗拒哪個部分？",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0d7bbd09c9532a3c016b03d058a01487d083f843acb375f1b5",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 49,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 329,
+      "output_tokens_details": {
+        "reasoning_tokens": 82
+      },
+      "total_tokens": 378
+    }
+  }
+}

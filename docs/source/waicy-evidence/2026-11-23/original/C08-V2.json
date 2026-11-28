@@ -1,0 +1,74 @@
+{
+  "id": "C08",
+  "version": "V2",
+  "ms": 3732,
+  "result": {
+    "timestamp": "2026-11-23T05:34:23.023Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "experienced_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "她一直拒絕洗澡，請用三點重點回覆。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "1. **先找原因、避開拉扯：**留意她是怕冷、疼痛、累、尷尬，還是不喜歡浴室或洗澡時間；有明顯不適或突然改變，記下並交接。\n2. **降低壓力：**改在她較放鬆的時段，保持溫暖與隱私；給簡單選擇，例如現在或稍後、淋浴或擦澡，不勉強。\n3. **先顧清潔與安全：**若仍拒絕，可先分次擦洗重點部位，確認地面防滑、有人陪同。可說：「今天不一定要洗澡，我們先擦擦手臂，您看可以嗎？」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9Bc20DVJgjiSOU7979TKN6EbJrFnvOPoGpX6_ZRr-z4o_N0fwBAXKo77B-41aO5xNDvP8xzMTEKTDX1xvi_uF_KVjjckX2Dq2yy11kEZZBTPfiiBvN3xejKOjSjjred3o2NxcnnZ6bBKFPV8OzTleUwKeKCLzbFYsWRpcpOuamfh7Ecu5uvRCQzivGbDSBYBU7KU_0qDW7rE4fBOzRDUbbeIJCwMdCqHB0C6rUCc8hWT7oa9GvO1QX4Jiq9FqO56Av_GzUvxwIsazgP9MxtkOWb2WHjeP5l4lkl4bQWcGLMEKKAXH4Ihr9lFd0HlV2gz51-EzHnZKMWQ2N8QjhPLQDSxd6kgi035laJ6QV0i2CiHUbmfeO65xo7QQAVDB-C2IpVt4fOAUPNz-7H5DbttoipzhM7UlU0U6KwLigRYy18MeUe3GPufp_x4MNwOKWg4Sjbfyz8O_sFAS5ZvS_tXT5YojbEJxdt9SlNJu1JxPVJahJnNze9VGG3c4-ZWDXRrW_7uuj6i0uoSeYKvr07caJU-4UnfFUeZuHCPqzuCGKmZFi98vkJVAYPpcVxBjyNsQFJDst97sQIZatADZtfDGbDEIdnskU4n1LGmk1h_YK4qATlm-ZSSTSijq8UdkGk81KM4eu5S7MNy_Nlip7mcH7CQhTVaC9r-KhG9EIMsmh-BDRzDezWLhBjLUgSsguAnEF6y9xfjj5Sc3YDTVrS0p_OW_w6acteAu3Ha-uiDX6jSx3ffm0NuwgNd-B0uQVhXj45Oi-M0qqBD8xexzuiqGdb_XlhF8dXGjYnaPVcKE0FqL37btNEJe6FBZIwyCmgRCR2YzQQspJt9SElc19n7KAsdQsDfxoz7XKxCxpZlYLaWizlynD1YzUKD69DQDmjOgjY9echI7ypOG7afAkvQIGQ9oIUi18sOPKcc0U9pToclU_q7_pA0IhpAUBPdyQ7FaitpYCk2BP-5If2wKrBkyjDCQNdTunwVnveOrIGYb--NLFvt68lp1JBsTP3AMJX_SJOoFd-dktGaYyAzaaeBC32y9mApne8TVHDqbOXMmmOyVwzXw74M4t_9MMzDnMPqfspDOJoXw6enydtGdOM7_y0QibiTrAMCiMhR2jE7fyw54IL6D23GCZglGlaEnjw-od4dCwoQgWfyxNUW8s5cH8EIOgUvhhLqPbwsoCVmWzLR5qkFtvI-_n67E0A0LM_hKFlyF9177D3qliTkypvl9ulsyqKu-b-D0M2EVCHrNObGIZLiTC-GCGQ6E2p8StmGFIGY7Y-GJtaXyje4i6yNNxVAwTOpZQf6NfFHRx8W58QHazl-sv3O3dF5K21dYn-ECCuvVuRI-ZYGRaWAHWp2VcSctkeTTGwL2JrnD1wiXt98p45akqvOrHVSQdXEPxi5FjnHXAJNlFKlRZg0GXg5pcwSoUqcJpRfbPqUH5Kgkf5f3BlboeT7MOfeurpVS2fjmuE6Tj3d4hnecu2kN0hwRWm4Hqj54pnrUBIXOy8fAziICXeJDM1dXscQEJjIgORrQ38xZ3Crbt4jooTvyEuU6nPnDPRc5MFcluk0PaHIgzltlrW1oEfe1RzB1BSEedIbXfITQBj_5YPYkHfLB5VOpG8czLlPrAeJpJuKm1oZX3q00nHQv77pUafpRVqKeJF5PbeOCxaJ_utAxQzFNBF-VhEucxnufmvZ4cskieclfgdrsaRYDuahzjbtUf3LNtn9Rkt1sIrBAhBOrmurit2IachOOkn6XGe4CRFbv8JODL7f-GU4vTw3Ub5j6K1MrLp6touxNf2C-PAmYQZoyHjzpNrypUIxb_m_IUozekOXlIAuQUg-B4JblNViz7pKmydwsS8IkE2LXNcH4XRAsiAAFl5ylwuY2GoIbHxBiJQa0fmjvsEp1gK7bmUB1k0QO7ks0ReWnlSAza_DFPEqXXJM9VJFykTUcNsoYvo8Tw-4Ul55JilLDFU5P22qxRQNrhV_TNl4489ZgCUbPOxvRUW1yLDWPdfewRz1g1fbQjD8zjhvCrC1kQPodf95dFqhy7png_MzXPksJJdJIIaS4z9lHpUopEJqDkjTPho2mHUKCaFVBpAWLwNgrhudI67o15CYNwfUflZj6rT6Qx6kirUao7POXEnhYzNzlM-52IKFcZYL0WrF7nooWtF_05H3EosOUPazvbzS-4VwOb3d3o0e2QpuM7bGJNWxX4su-JuoL2mIrGT5tA53OqrTQKccniTqCQhC4KhLWhiu6XKR9N3qw1UZ5UnzJLf537cQf9Cfq6ban5S6jEmdnKLM0qWf3ZDu26qF4bi7YhXOQcmFnCDLbU_BWzS69nuVBjkUfq70AOGVJW2XZgwrGKWJO1Mt38p-iI3hC1ylt4dqgOXnwEOtmcGjEe4S1CWqGKHXC0yp9nArC5ji0ybiZfcpILCpIdEfA_E9MiMvkqsEZ3rKI9IsalUeKj6VwqMc6wx06UlKHaCiWDXgeZbDCEEbMZ26BXXnpNume8jMgR8qIulE2daFTPIRz-jZNiIXvVy7BA2LUFIyYymIlmGDpd2kMX-mR6ZdwzxYx8t6tUE4yCHTAvafjnOR9xzY9re1tBOeAFnZcr6wZnBlLwLujv24Ba05O1NTkbVrFJOVyLzxBYlk2vt6qfx6lUqIC8ERimMLitqTuCj9TikNHyafXubS4GlEk-SwxhhbZal-NUsKQZxPRhH0E7AiJcElwA6yuMlp6L91U1kCqQ_7mp35lXA4AAJ4mI_um06LF4OvuxzYKgwojAkS3MIf5vY1FBELZjihlw3wgrwhapHxfL-2rlv5Kb8YNcr5z47WoGco-I7S5XPyZ_Iw4jWKh1igoJbRqG26elPLsKTuNabyK1I1IyG_hKduli0l-UgRofYQ0WtohETeHEp6-FSgSsFRNY7wqEUTsXkxbE3_4BYzpo1EFuDtnF7rOKB9i-rWwBhX6AILGicaOSab_i9DnK3McCKbYmT4H2GXc1n2T4=",
+        "id": "rs_0cf15ff154c205da016b03d05cea7087d0a3de20a0128b1b91",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "1. **先找原因、避開拉扯：**留意她是怕冷、疼痛、累、尷尬，還是不喜歡浴室或洗澡時間；有明顯不適或突然改變，記下並交接。\n2. **降低壓力：**改在她較放鬆的時段，保持溫暖與隱私；給簡單選擇，例如現在或稍後、淋浴或擦澡，不勉強。\n3. **先顧清潔與安全：**若仍拒絕，可先分次擦洗重點部位，確認地面防滑、有人陪同。可說：「今天不一定要洗澡，我們先擦擦手臂，您看可以嗎？」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0cf15ff154c205da016b03d05cfc4487d08f615b8309439034",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 248,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "reasoning_tokens": 102
+      },
+      "total_tokens": 528
+    }
+  }
+}

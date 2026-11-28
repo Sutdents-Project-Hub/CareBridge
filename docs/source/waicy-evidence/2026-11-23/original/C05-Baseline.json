@@ -1,0 +1,74 @@
+{
+  "id": "C05",
+  "version": "Baseline",
+  "ms": 2809,
+  "result": {
+    "timestamp": "2026-11-23T05:34:13.522Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "id",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ibu tidak mau mandi hari ini. Bagaimana cara berbicara dengan lembut?"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "Coba tetap tenang dan jangan memaksa. Tanyakan dulu alasannya, lalu beri pilihan sederhana:\n\n“Bu, Ibu belum ingin mandi sekarang? Ada yang membuat tidak nyaman? Kita bisa mandi nanti, atau cukup cuci muka dan ganti baju dulu. Ibu pilih yang mana?”\n\nBisa juga tawarkan air hangat, waktu yang lebih nyaman, atau bantuan secukupnya sambil menjaga privasinya. Jika tetap menolak, hormati dulu dan coba lagi nanti—membersihkan bagian penting dengan lap bisa jadi alternatif sementara.",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BTG_JH2CsKt7-ohFURU_Ok3kgSP45n3Pv53UZrZkxrGhaTi8MwvL81js1MwZjsiGl8E47dD6S_PID2sW1HxKxLkDAAVGxhbURBHTemZbO5w-_I1lwH1L6v8enfbTa_z4m4kwXzIEsepN3s6g3F01BvaIVdHFNMtuy1_F-45lHSYzv9TFVAIK7FrsiIGQRf5ViXduTAMXA-ygPkaiUIwzIkgV__FDtXlficlFg0c6NpnCHGWiHrHmx7586degAVJIk7paDq9fiH_NNCLbSqqMGGDuTirAWJ1vtqUNJFqNjhncSbwopbsOEqyzHWQk3_vq31ssA6aaSWQIVNmI_AHdKT-q8fBMzDjywlTcpjGcildYn1cVSYPMTLZklukE3xGi2fmeRiCmmADeRU7bzlps-yUMgTju0dByVZitqrb5ZFfrkS18lPg59Jx9XS5v5memuH9Q6FBSTfgm-mBrXh9GKl0lSZ7VlrjeqJiLBo0CXOehywatemDnNBGQhblpgSLZhpvDu0qa1BNPVcby7pj8EDK-ZKu5EWh2Uo23czaA8QoYCJVgmyam2WwmSyySmFfFlWqOuIysBscCqdUaLFdbmi66lfsPPUKfOOg3LOMUyeBxXj-2vak3jlUjEPn9KcvLjkiXJtsDrsL4-ZDXPUCSjNIxKo5RQJzYqqSpEfMXY8vTBKqO7VmxQk-lRRvkYOHOvvj-t-LguleblkzMGkE7HcHkP9TjLhwOrp-2Rn3s_kY0InIsNn7mXph8_1S-ARyZ3-bi7HOJ-4XsXMM6BOrhaXUhSB6_zW4avuiaKoPb8trcf-a-q5uMQiLX7S9o8nV8p7o9yqH1_Bkeoi0RYhBqbvSePmNlb3goRm5fYAHiTF8WfzAha76pJ_5eq1IjyqzKDGkfF03J3hkGGlY62ZGYaC-i2v-fMrRHO_tUkE5tAf9uGnvUqQf0o2F9YVihFfxRvkg7fiSPlVgzIV4twHmAG6QSKaEbkv4MHiNC80FlrCUBYyFqcnzPbLq_FWg4Gsz-kbzd-1QTBuekT-VaR1ewDTfO5BhwTrgsI7zFbgdYGkqdtQ9GdnNLQhMs-CsGFN3WioJYd_Q-DhnhRi_3OAQnvdRvdMj__VR0BX9ruvH3futWEEQl1OnnbQs3f-T6Ek1dGWHgYB-KyV1AkJOS4dVPXon_uiqSDBBMFrM14U4xARVq1MPq3LS6TLMMEt1PFYlpZ7KhAZObPu3vZUowx2T3Q45OJYPhkgjiHpe9PhDt3QvXEBavox9FkP4WBOLB3XNCvO-9lg7-KcSQarveeHOw0mVJWUbQwPc7-CDebOmqXkz8afOJrxxuCFV74HowzjXEZAYixA2Br__tfnNA90FGHhjymD7PyVfrdcKRfcuMaMdSoHb4MAquweeSRdiEHCY79GajNhBdq6_OhRkAUytXSnXVf9KsdWLHJN4Ssi466IaVWcR0OGSuuUt1zOkW0UoB1DBdlmx_yHg714DlO--jKlr6ojNkIiNLuuLoeEl_nei9k9HOUV6l4Mka8js_5bK7nslmHXV26XZvhTqO6Mf0D7kzzwVOQgDLGuMCqXH4wsYok835ypBkCPwWUXLAXRvFa31fj3X7IKJ0ykQMc7MlmXM7N2po_bqcw0xi90_V1sjFZp4iaBVeqIC_v9M2UtE3mX3BNYnO2r-NioPqALSoJh8FOazkVlMSey2GcR8gil1yqIJz1l3VQGfm-ekVHld9YCrPu2VlG4ZKCkCaVVksyMDEA2TOwI6gpepHPbf2kLVLDf-m2GdmnUqJFRrC2-zbJZTl4a2BdL17r-gU_bKHj4fUTe7S75Kn7iIO65y7QVrv8a_MISieqNnNZscTrmIf6J222gSRDdXDbu0msbod7H7d32aNmzaRLZLzsbO-MrWqSbr2OgkrD4L75s74D8Zlu_sJu2nXUeDmoQ0wQSf2vj4M9bQRcwjg-XKvbqXVX6PYpXNAggasDeg2-40-T6cXWyPkAE3RNKThxjUp-N4mJ_ERkk9jKJ1SdK3LBE9ecVuxjBoqk7vwwOuVNc9OXmg8z73X9vK3CA-8PYWSqMBbQlCasg7IGF8F4fo9iep9vYrJQCeIzDM-bOSg63rDj-1GX-7WNUDN21HzuxvdHdhqFodgcEkXRjS7a_rUMfJJVeAqsk21C1lCOMk-7vYf7oqbCvR-MmZemGXUFY7wbg7XyPDwbVi1EO87XSPwFEdGI5_pBPJm0QcJXdfxcYLHUzQQG2ymsObn9P1vImuGCQ6Tb4vPNO8XSsP4zWYeMoPIfI9OgJPLtGn0eUfxWwAi_zpjY8i4a8wje9UGx6gztCJeZuU5n6679dBKPWmV72wSu-Rg8=",
+        "id": "rs_0e4ec580086ea52a016b03d053e4c487d0be10b81219e91e2d",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Coba tetap tenang dan jangan memaksa. Tanyakan dulu alasannya, lalu beri pilihan sederhana:\n\n“Bu, Ibu belum ingin mandi sekarang? Ada yang membuat tidak nyaman? Kita bisa mandi nanti, atau cukup cuci muka dan ganti baju dulu. Ibu pilih yang mana?”\n\nBisa juga tawarkan air hangat, waktu yang lebih nyaman, atau bantuan secukupnya sambil menjaga privasinya. Jika tetap menolak, hormati dulu dan coba lagi nanti—membersihkan bagian penting dengan lap bisa jadi alternatif sementara.",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0e4ec580086ea52a016b03d053f4b887d09d43c0e9fca5eef1",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 53,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 176,
+      "output_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "total_tokens": 229
+    }
+  }
+}

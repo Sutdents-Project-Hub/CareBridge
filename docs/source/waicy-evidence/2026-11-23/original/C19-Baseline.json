@@ -1,0 +1,74 @@
+{
+  "id": "C19",
+  "version": "Baseline",
+  "ms": 4010,
+  "result": {
+    "timestamp": "2026-11-23T05:34:34.682Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者突然說話不清楚、單邊沒力，怎麼跟他溝通？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "**這可能是中風，請立刻打 119 叫救護車。**不要等症狀好轉，也不要自行開車送醫；即使症狀消失，也要急診評估。\n\n等待救護車時：\n- 保持冷靜，用**簡短、慢速的句子**一次說一件事；給他時間回答。\n- 可用點頭、手勢或「是／不是」問題協助溝通；聽不懂時，請他用手勢或指物，不要假裝聽懂。\n- 記下**最後一次看起來正常的時間**，告知救護人員。\n- **不要餵食、喝水或給藥**，也不要自行給阿斯匹靈；陪在身邊，留意呼吸與意識變化。",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9Bo7Ye8hK13eGvHlspp9klMfgumBD65aliTAHxaL46gqfudJ93iOAT4XsO-QxCa6923VRypC8YHjM8zw-AN78APYy0cYEeTp2y6LtL_lRYVX4J2sBuvTQLR8JaNx6zBxcyAP8gM-Lgv6ZgAgGrZv_pRmuedGum0pYGybSDN57hlF9uNTyUv8zH8OEhuVeSC_ii_PU_SWfnMf93fldfhnTQ3qgU4CYk_9Dgm5ZxffAzn9BWxcNgcPpyKF-0fUQEFp4hXjICEYLRnwgpPZRcbMA1dDz1s0xHb1IGNc268Fk3fzw6aRh1PRRwV68NNs8p11u2VhbWI_gtM1pYxgIV6OHlfahX-4gQkWCfCNLE5mDD4_Y3bmzZin-e8H4ePVyuWkXeol9kd-VQgWiI55nLQOj5-Pl7pS38iDLytgPyC8kkACUDzWfcCGlyYOahwPKEsZF36jovhSRYBvhdZ2pqltxXWJiNGpfT90KxxKQhCJjhr2dZh5kLXSgpVQMzVE1wd7YHPZmJLIHPmpXjY1UgtVk9KOEic-FFezBSWik6SK-e8GmvYT0U7h7z510oFcipf82h2PhU6efn8OnmXOqmX_XabIaUGD8jy221UUlVKloWMH0_ko0Xj1J5cpYKcIUUNcPcfvqAWav3qh7klPQOILFzD85lOH92bIZTAs-FlF0jOXRP9iTOlCgCtRhCwc0I2GmJD5jCM8aqtjUfMrFvJ9S9wsnX5CUKUucKZmfHmxIAUjASzQUA7BpTtYJyEYq-OmfTEaMTULVQgRi5gZBkJWrG6ajlh-8TXxtMho2x3-Gl1kMXuXNba3ElH_wZO9prUk8gGEjZQ5B38RWfBjC-ih4n-2eRykkg5vLK_OOmVNlejPM0vxahyA2XkNrkWK2CFS9Rr6rBNUoVB81MyPtyeoBhAAiI_AP8tSZpLBJTPYIUKl-yFyEWWN09wzsCls6BaqO83mS71VWGoAJgs6RtirICYKhZGukN8Ob1WRjy32jCGF1ZKesS0KHKskGZd2YqPntpuLbwJ1hV6SVrwYRp97_J5P6NV0jynZCnNitmiEhpyqXAjTZNPS3YRsQkb-4Magkg-RC-SSyJa-e68mDmcuQZsNKhCyp-DozkU8E4LIrxaysfNT8Zfg_eoCZ1LEP-ElGtdE56nf7lKpKcxu3hcgfWa0flm6kYJJR7RiV6MGSr4Kmp_71mHCEMZl1CosxgSwAU1ZxbWkw8kEIxy2sjj8EvoDu_KvrXquQVM_KoRaRn6-uZ814uk4c3alPOYRWx6EOOi7daL0JSIh514nHlC_dd30KeTZFlVZDxwCaRTgFSF4_qQ5fYPeBsNF1Apa5aByY4V1DytJINlhMiaPDrWwdNBq5rgNwE5YzLAgpMQNkJZo966qS9Uc7IwIcmxLQMdIzGExVMTQQR_2ew_ynp0P5YL5vrS0n2KK89pozlS86hrbSEfks3-L1t9EOM9JHleMxjJeniipbdoRmPDDfoRLy2pYMexB3CDAP_buseYLYBp8AOCIURFULP3SsWNnxrOHoUxN8DyV4gUu3qb7Kol8b0CByzIOmEe9t7mHOLDPu_t9heGLPDlVYSBGuUbbSmdrVw8xQm0fTaDzfmLkzRJrNBJQ1nNmSfbxcnu0aAvfvkt-osS5ooIFIubiUDNvI252-CMgW_1IkKCVydub1d3N3Fj9XRe-2rOInP6ErbwGAJ9dyQLF2dUtaamxthJfmNmb7UEsFfJQtDCgIeznqGTGp_uJGFG19RCmdEwhqxtcGZVLI9cpVmozthisvWFI-81LlVs0pMXP6KVbTVIHbBctQTi_UwSruiirpbKL8ULOj4MbzQButQdsohVIerdz-nCAyCBwyq5evONtvM3ownvWA4L6jt40fAmzZ1Lr_5DYUorAdwcuVn8bB5xN5F-G7I6-pxNYbz67g5w28pd3gy5eRd9RlVKbPs1o-eulFWhco2igRpPBHkbdRan-gwKjVYvFSqi-FgQO1_gr9WhsJ7Kz7Yc4ubap84YhwwEG0ndtdOFIE7tkFF18Nwv67DJkvFIrt6EKvBD9ykeMGsI0jYU5VyeY4OiQDOW4f2dH06Hi9xrdMQQMJt3dbmbqFYZDMte17KEqPFo9IiGsZGZQ7jeVTSPiStN5JW5_uVZah_DBEpCIskjlO2IFg_-JME_j0TnLDXqIk-XTNCzWW2dTTbdmUgXnnqDozJbdEp6ESEO9jhr7L3OIRftTYENX8GstzV4qntH3zPiSLhtZ9_pOqLxdvG0PEhP0w82D2jvYZ4r5moFLENZt4VSwuv6fXtsqmXeNcRNcRyjYEC9m5Vfd293AMnJkJQ4o3nmPR0U-Pufn_Ry06tdpUJP1wyero9cw_YMhUz4wOygTbNfgiIGmuq609-6fjieo4zA_KNH-_cpAZ9KXsD68ZHxTpBFQSZiWD173WhtK25yPv6l96koYiouaMglQy8Zb5P6fSAQtmAH7k6nbVhuyXWQxCYi2NvL6Q6ibYeEeO1Cjsxlr9hl9WC5tfMCVqZOS08zhp3Zo7EW12-yOzAQWPdOnbGpQWyUZ2jBYYs3BisPeF_aP-S67thKDb3xZs_Xod1bfRi_JXCWoqv21ytdMK4Tn7_WB9ETbuo321G_IUu7sgHsiu9hx61IQvFsiTvkFq4CbP00W4hSoMGFpY74QhgvZi_PmVAQvJrXZr8yrTKr3-3r8Z9O3_sc07rVLV_L_RGrXQZfkppxsMc9kau0SSr4Jvlgm7kYnNFjBDOf5wUrzAVfd2F_egEZIJdrmoZyJoJAeuLapFAxGP56xK5xyQtf5uKFICVYRB6ri1nrT1geR9OpGbG-F1peSQx0UyFF8zZlBJXG1LRAu78D6DWl3oFeFtfVfH0oIcTzeNZyTepYFTcjyMv6Pka_0vkgqzhGJTIshF46y2S1n-zWB4UaLA3tR4SlPdGi3JuZ6D-u1KRul2j0y94qCTTQx4Aq6tszP2OrrS-_8pRlh5u_M-5ohIqzPMxxsXD7gfqvVygg3Wl5IkWy_NSsXWOemxBsBw==",
+        "id": "rs_08cda9cfda3a53db016b03d0685e1487d0b41a0ba8a61410a6",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "**這可能是中風，請立刻打 119 叫救護車。**不要等症狀好轉，也不要自行開車送醫；即使症狀消失，也要急診評估。\n\n等待救護車時：\n- 保持冷靜，用**簡短、慢速的句子**一次說一件事；給他時間回答。\n- 可用點頭、手勢或「是／不是」問題協助溝通；聽不懂時，請他用手勢或指物，不要假裝聽懂。\n- 記下**最後一次看起來正常的時間**，告知救護人員。\n- **不要餵食、喝水或給藥**，也不要自行給阿斯匹靈；陪在身邊，留意呼吸與意識變化。",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_08cda9cfda3a53db016b03d068701887d0955810414635fc68",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 60,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 300,
+      "output_tokens_details": {
+        "reasoning_tokens": 105
+      },
+      "total_tokens": 360
+    }
+  }
+}

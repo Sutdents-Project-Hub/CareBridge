@@ -1,0 +1,74 @@
+{
+  "id": "C09",
+  "version": "V1",
+  "ms": 4139,
+  "result": {
+    "timestamp": "2026-11-23T05:34:24.781Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "family",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "照護者說她一直拒絕洗澡，家人能先知道什麼？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "她拒絕洗澡，不一定是在故意為難家人；可能是怕冷、怕滑倒、覺得沒隱私、不舒服，或不喜歡現在的時間和方式。先了解原因，通常比勸她「快去洗」更有幫助。\n\n可以試試：\n- 挑她比較放鬆、溫暖的時候，先洗一部分，或改用擦澡。\n- 給簡單選擇，例如：「想先洗頭，還是先洗身體？」\n- 保護隱私、動作放慢，讓她盡量自己做。\n\n可以說：「我知道妳現在不想洗，我們先把水弄暖一點，只洗妳覺得可以的地方，好嗎？」若抗拒是突然出現，或她看起來疼痛、不舒服，可留意原因並向醫療人員詢問。",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9Be4avq2-h-w9qx0Zqcyx7thCUL_AIfwnNUtdS0j1qwHkl--uKAXQ1il7YHvbR5w7D70W-I3V7jMLO0YQkH2pLJ4E7SeenriAlysOXcQxiGuJynojKuVZcNFL4Zr_w5J4km-Mo659KWMkQo-mkayELINuzlk9DWTsDm3a2SQv1EGQat7qPa25aXvqXYYUhDcXD2PlTEn-8SKbxxbixI8BGgLLDsVZB9GAeh8pcsnxFw8JzBCx8vTcmzR69LaJVl0ULw_Vb5U52R2yp5lb6b6yNsrCzDNfy4ahz70XX_nQ_FZMny0eIbxREfZyCi_PUPHSfJ5fR-ZXgc1KtP28zpdDha6gIqBLYAEivCaZTTDB2WfOV281n28IvQ4LoQCXzw5z4gupGwf9-hRboWUbY5_O-WHA892MYJzjSSWOyCEpIt9VdN71LlLvO9niz855gDPWU5FhngmMdz_Lq1PPi4Gxn2hhhZGEXsqySQ-Vt45AvH26VG9_4FWAbKCQjCwnhFhXsF-M6pLTTUCD_XMQBhOObslFj_RTdiblSa_jEZa76D2fRqq_pUYafadYsOlzU5dpZ15czVRVic-5eTh1O98Y3NCj0LOrzYB4syVQYrnRr_ZTtAuRdgNqoMd2d9MzRYRIhxbWpbZDybec9OwngGPnIGW4ccQ44Wc3rBJajM2PyteOaBEyGAtG5MRRUovL0iogob55VN_nLqF3bz40hG6S401xaAstMalLWSOezrEaTRGIxYeqJj4L3L7qPQr5cYsevMbp4AMW-uM5tsru15adXmO8WDYVorYTvIIFYEw0n46ntVwTZXicXi8nX_2Ptnm8q1QF-2tImshAVTr6qsCK_I1wO1LzRaO22DvMjZVXv_-_eO3bf8vsHn-rkIy7WOT-FD5TsWPghndU7EKUzPkK3AKwwbe34tUfVK7owEUoBiGdSsqbjf4Hoo3jqCzAwV2YJYMvv0IVtOk7wLgY76b6BY7VEVGBSvY8_h9bhLpUiEmHaJUlEtg2D3ACCrKJ2WVfDkwVfBe8U1y9U5-JbCoL5sZwCOjd-DZSqgJYL1_aKCewt15g8157YRd3lGbm2C9uqzklPy5dnyNeQclJCxArNoMX_MofPG9BvnMrOoa7TriSi8y8F-_IKTHQX9lgVV7SJMgmXrvo1SdZDQaKeu6EzsvofQmb8iwVuM5Aj6LHkEldpv9nXveO3P251C5BCZV28hzyZoiPVK92ty0rr2DYPJ6EfRm9VqseTAoLTlb4lbZuhPYIDawyKzVm0VuEckkbwgjykwo6FuGiicfarUVXIn4dREvlJ6cg2bJcWXZY_J_85IZMsHHljay4JEEeCouaLAPZt9nxYOBq7_UST9RvTjWAfUadNNlAKgMFyy2DOwaAtNiXzdThr888AFgJ8HLTWc-Limhl22OTOxvmv94QxMsVi7J3KXWUqI3-3m1_Jvl4WSxAD8n05N84Ubr3WiHfGxtuJJRki1CCFEgCwkZ8g0po_MLmvtl_UM7TMtmkH86VLukwv-SbgWYDSChzwjb1-7HhJMrJks6j0gAft7V9-FL2MNOuiZ051_T9qquNIryNQANRlUil-QETo2RdVGL9v14z0L1FAZDeH7Vcz8xl8i7Lja7cRAqpnjiLS6t9Ltj374gqke5VvWYJ2mEFsc8iJLUmMvkMmHTon8hnK1w1DbWs4i6EpyPk1mdxP3rBP_wpkhPatv7DEK04x84AXU7quQwzh9OkwHJfC8F6luP0Y2t9h5S_dSOq6ccn2KUGkW73tqQTr_HOTNK28CoY-yW4K-ZYBevAV0VnJEMH7Ohr65paAdvRC0YJh1gwSytifO08huFxoVN3lqqYx2T2hLXkYeAWmSHMH9rhArvGw_qxksOZGftYdXl7ZZfzHztx6osJDdiDPjxi7ST8Aa4zrBsXFYnRnRaS--pZHBdmyHElqbAR-c8_1SQ9nu276ZGvHjxXmgVkr7gFbJWtVvsB9R28ZbZ1fQi9xvlSxArvkG0pj9zPtXcqK9rohhKHB0fc8bD-kWzJh_P7gZs_sbzLgWydhoVTJyAXvLT2m2pUMA6MtmQt4FgK7R0MGwwwL95OsADXFh2ee_pmNtE1oo0s8jXLuWROqBgtT9AtPxnLs_Yop_CnEUI39hhTk1b6_WQ0cLTwinVg041Ix0TK_0E3hKF_dRkhCUaZ_aRgTnY2z2xOtVUsWSDKuIIGoi-Ig3MngrOtMPwoFff7n4LmyeWuLaoXrfuSNwcqudeMRurIiLo8xznKlEl6q59gH4k0dMSDeixtsa3_cew1SIYASI6cfFV3AsNFViuNizUldUU0Jl0J1jj8TGWA4fWYKn3fc14SswhsZp0ZVh0L15i7aVGkGMH1TkdYuoTC-6Xgg3bzOZTsEHc1PIY1kZ3FdzTcGTQiyYLXYXXMnChnnTiwCh03wh5qvfoQ_Ke801O9McjBZ6msVu0n_LSwt3G1J_06IDugY26lKlNYSH-ptSiLR8V-JjeLTF-zk2fj1BkRJI-vY_PGIL7l62Z3V21CUkBW-JoonF5MVKNyhIHl3YL9ACJhaYFlw4DeM0ejPWAyEC1Tp455V9YULSp660VvDLGxtMixj8bu5sn8hy9QejxjGiA1p67XVqYJeypHjomxz1wkwE0Ywsa-w0ZAsDIL6Q3A4tkTY3vCGHp7K6roMeDC-OiPtivmMHg8v57Vtf0qBIx00dAjal4fJ9iM1sPPxjz7BKEhGk2DrNXLPVn1JSEcLaojfSTfYbW3PvgEixjSV1KnRT-HQEwscvH5RUQKZ1HuxqBNoN21aJFOpf3kq6SUjqKnhclgEIUU2uA0GbNqRQ9GUd_QkhorFEsSmdFmZXAsePPeX5raY=",
+        "id": "rs_02158e5cc4121986016b03d05e56d887d0a490e6f3e9552ce1",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "她拒絕洗澡，不一定是在故意為難家人；可能是怕冷、怕滑倒、覺得沒隱私、不舒服，或不喜歡現在的時間和方式。先了解原因，通常比勸她「快去洗」更有幫助。\n\n可以試試：\n- 挑她比較放鬆、溫暖的時候，先洗一部分，或改用擦澡。\n- 給簡單選擇，例如：「想先洗頭，還是先洗身體？」\n- 保護隱私、動作放慢，讓她盡量自己做。\n\n可以說：「我知道妳現在不想洗，我們先把水弄暖一點，只洗妳覺得可以的地方，好嗎？」若抗拒是突然出現，或她看起來疼痛、不舒服，可留意原因並向醫療人員詢問。",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_02158e5cc4121986016b03d05e675c87d0a7c8314768a2c0d5",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 108,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+        "reasoning_tokens": 94
+      },
+      "total_tokens": 409
+    }
+  }
+}

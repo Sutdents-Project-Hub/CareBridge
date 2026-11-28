@@ -1,0 +1,74 @@
+{
+  "id": "C05",
+  "version": "V1",
+  "ms": 2829,
+  "result": {
+    "timestamp": "2026-11-23T05:34:15.011Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "id",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ibu tidak mau mandi hari ini. Bagaimana cara berbicara dengan lembut?"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "Wajar jika Ibu menolak mandi—mungkin sedang tidak nyaman atau belum siap. Coba tanpa memaksa:\n\n- Tanyakan dengan tenang apa yang membuatnya tidak nyaman.\n- Beri pilihan sederhana: mandi sekarang atau nanti, mandi duduk, atau cukup membersihkan bagian tertentu dulu.\n- Jika tetap menolak, beri waktu dan coba lagi nanti.\n\nMisalnya: **“Tidak apa-apa, Bu. Ibu belum siap mandi sekarang? Kita bisa coba nanti, atau bersihkan badan sedikit saja—Ibu pilih yang mana?”**",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BVAu1ApVZD_G2vI3pfJFMkEt91gihMFeNlthn9oNc1aFdVg7YTjz8gAToSjXDYMbHaQhunWYVvVwxpZsJBFQS91zFYC3B6pkJhIvzxaUoYV6B8PbG0LdPJsVVdcxO8UWFZqJsbaMkINAru-pT5gFjvWkZ6_p-hBcmv_v0sFhNvFnZlaXFRmbQKWJqf95PZdtVynQw0vNef9c92f5-nt3iX9hYJNjbqRVJPx7kAL1ZU0XZQPFRphm1nOjEo3iL7o4GvnNJoRUuwZIq52DXVyUnI7qQLu_VITn1jmYz-PDuTanj2T-OfpoIBwM9Qz7FmPKAKGRET-cR0fcdzruZUhAYv86woaNAUuC5iQyCMNzCMiHMtcOtaExdMJwlgcaiMOMhpg2R5sKP4Mck33PMec_aZqgyk2e-IEGPcqmZJT5zGb4ZzF_v8S1Gpeazt2qv4hMNBzxj6KIobUdqk5ytBw-KPIqId3FC7E-roBzEC-EFrN3tfabEDwAppWtkzdo1B79BfeVUrvzD3Zvw6gc14_YD3as-aakUIkF7ZsRG6KASt7hYAkOksbZN-_351Tb1h-2Je7y1Nj5BR5ygU36ZaOsV0r1ur0FBaoRG3lAn_E8jpXBu0DZWSkKaNwQqnmXBazy9_jmWI7t2L116D_Kjg6eHkV3Z8E3PfDrfbUZe_XlGTeZzUHHj4_0FQLuGIEVw8Ou4hVoG8XrAThbbwDbx3zzGZJcwsfzkSCBWunCPN-QLopore8B2DL3o0JtwPyJkI5Z3NXXSRiFhEN6jwR2b5saSgvQeeZgPCNTjKSon4nV0NvI8pryA6HKzDl078BLkBCqLfeeMQqowaGv3ccKKd5mleNgpmTLi9wRLfAUzgsPxFfxHtQAFFtucqqayn82u5G4jgM9BTld01NWjso5XHj8Q_psKXhO6iGr6sU6eLK4kl3xOp9oenZ1Biib2aXJ9aj7kJRSu0dRm4-79NLQhfJCC9ElcNCa2JDFs-pOtEHTlbs6rZXPq7ZKMnry42dPfcScTIZN7f7Yo6-mD0DkkNMvM-qgcQHaXJEryHQ7iZK-2C_8Uoke6VZRsknRlBoVCXxmg84WU6UP6DpxB3j_kT7qzPYGteRwj-FjR9Qj-P8j4kMJUjUFq56OcZOGs8u-Jl6Cvxr1wThjKgx6_4gJ0fSx6KMd1L6087HxCCqYnlKQJ6-bIzukQPWjyquf1Xt_w6uV1Evh7OArQYSnanaRfFkoIWoeV7d2B5GCYxX7PsbqyUj6r-PPK4IBtzZeTHAQu0HJriQqXuKJMnvFWGaBNd3PRhsptESFAZrlkqjHg25EdcYpg0RqwXRd3JcsFpViQEoe_xLOdx7bSv_Jln6IuKFEiad-yfE9N_5lKmMvmZuG_S_gt4Ozs4fVuJCwtqC6mvspSyciORL63k2w8nt1PNZc_6c3zbBMI_OHZikMIqUCw6KCySs5hFtC1jWCJM2J8RthnEIlZe3xCkOXQT4KhWz8IBE1hlzuuNSOSAlH9FGQ6CQmhqrTGXQITPA3a1miFpXODvn4pdtdiuwPZp-4YduACzA1pt_kUf0abnHZqmuKOuoJLDe9dAORtDcV1gDpEjs9z9fscW__P5wy-Cdz9vujPL6m9tjrzYo3Z59q5n0X56S6ZhNyQi2AmqQpkcAkwbOgIMUQAhHBAsY3QWszhy2dJi5SCoGa0RPLJt3olDEXsgNppbcY3CMHvmg8ZitFH539WfBq5NIo1Ty-JWZWLO8UPjtqCgBnRXqPpQ9AEZmZUsMbsGhOCxcdKbx6hhqQy0-dBSosFCvNGp0ngCLdLeXYYBqE7b5Q4aEKMek3_fsli1xor_qkrpPBtUXdqagW8h17SM1cbWlj_nRGqoCAKvfIdfKE2VrZLOfEG5ISdo3-Xj_kPXMEftjHFHwfVJ3aJhCOT71cvXaxn6UgvOj59WAC-ftF5F65hmyioePJBZjSLHDawiGqwcS0ZQqAHqaGaHmE6jDjZU-J-1MLqugmSYoX9BWGxNspo_mbglmIEGIEu-40hTJzfQ89KbkK4wDtJrrnRFy-yVwEJx2orAPIM7i_OG1nF-uMlmslXVQ7GXxqQKC2S8A6x26YXs49kGDCayY1VdYBi0R6ZUK7GJTRCgW4xDhnvLXmMqqvwpnidpOo0i13c4VJbyCk-KRf-HcyGtzLkH2ZX734r2-nKKiyfffga0jAYUa5k6k67iELjCkOujBHB2GumiJnke7S7dTJ9vMoWj83okPBKIkdTNuDPdF6YBx3z5z1ZLnTVu4eMLhJ-rvjM=",
+        "id": "rs_0af73e7c21eb6f96016b03d0556a5087d08db029930deee9dc",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Wajar jika Ibu menolak mandi—mungkin sedang tidak nyaman atau belum siap. Coba tanpa memaksa:\n\n- Tanyakan dengan tenang apa yang membuatnya tidak nyaman.\n- Beri pilihan sederhana: mandi sekarang atau nanti, mandi duduk, atau cukup membersihkan bagian tertentu dulu.\n- Jika tetap menolak, beri waktu dan coba lagi nanti.\n\nMisalnya: **“Tidak apa-apa, Bu. Ibu belum siap mandi sekarang? Kita bisa coba nanti, atau bersihkan badan sedikit saja—Ibu pilih yang mana?”**",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0af73e7c21eb6f96016b03d05574bc87d0984d4312d4469b03",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 108,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 174,
+      "output_tokens_details": {
+        "reasoning_tokens": 56
+      },
+      "total_tokens": 282
+    }
+  }
+}

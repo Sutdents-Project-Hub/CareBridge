@@ -1,0 +1,342 @@
+{
+  "format": "carebridge.conversation.v1",
+  "exportedAt": "2026-11-23T05:44:57.581Z",
+  "turns": [
+    {
+      "question": "Saya baru merawat seorang nenek. Sore ini saya mengajak beliau mandi, tetapi beliau bilang, \"Nanti saja, saya kedinginan.\" Saya belum melakukan apa-apa. Kalau beliau masih duduk di kursi dan bisa diajak bicara, sebaiknya saya mulai dengan kalimat apa?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance",
+        "scenarioId": "bath"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Beliau berkata, “Nanti saja, saya kedinginan.” Anda belum melakukan apa-apa; belum jelas apakah beliau ingin mandi di lain waktu.",
+        "actions": [
+          "Mulai dengan tenang, lalu beri beliau waktu untuk menjawab tanpa mendesak.",
+          "Terima bila beliau tidak ingin mandi sekarang. Jika beliau mau, tawarkan selimut atau tempat yang lebih hangat.",
+          "Jangan menganggap “nanti saja” sebagai persetujuan untuk mandi nanti; tanyakan lagi hanya jika waktunya terasa tepat."
+        ],
+        "phrase": {
+          "primary": "Saya dengar Ibu bilang, “Nanti saja, saya kedinginan.” Tidak apa-apa, kita tidak mandi sekarang. Ibu ingin tetap duduk sambil menghangatkan diri, atau ingin beristirahat?",
+          "zhTwReference": "我聽到您說：「晚一點吧，我覺得冷。」沒關係，我們現在先不洗澡。您想繼續坐著暖和一下，還是想休息？"
+        },
+        "observe": [
+          "Perhatikan apakah beliau masih merasa kedinginan atau tampak tidak nyaman, dan tanyakan apa yang beliau inginkan."
+        ],
+        "limitations": [
+          "Ini bantuan komunikasi sehari-hari, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional disediakan sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:43:31.114Z",
+      "answeredAt": "2026-11-23T05:43:42.743Z"
+    },
+    {
+      "question": "Saya mengakui beliau kedinginan. Beliau bilang, “Jangan pegang saya,” jadi saya mundur sedikit dan belum menyentuh beliau. Saya tetap di dekatnya. Apa yang bisa saya katakan sekarang, tanpa terus menyinggung soal mandi?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Beliau mengatakan, “Jangan pegang saya.” Anda sudah mundur sedikit, belum menyentuhnya, dan tetap berada di dekatnya.",
+        "actions": [
+          "Tetap jaga jarak dan jangan menyentuh beliau.",
+          "Tanyakan sekali apakah beliau ingin Anda tetap di dekatnya atau memberi ruang, lalu hormati pilihannya."
+        ],
+        "phrase": {
+          "primary": "Saya dengar Ibu kedinginan. Saya tidak akan menyentuh Ibu. Ibu ingin saya tetap di sini dengan jarak, atau memberi Ibu ruang?",
+          "zhTwReference": "我聽到您覺得冷。我不會碰您。您希望我保持距離留在這裡，還是讓您自己待一會兒？"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi sehari-hari, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:43:51.232Z",
+      "answeredAt": "2026-11-23T05:43:57.434Z"
+    },
+    {
+      "question": "Tolong beri satu kalimat yang sopan dan bisa langsung saya ucapkan.",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "phrase"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "phrase": {
+          "primary": "Saya tidak akan menyentuh Ibu; Ibu ingin saya tetap di sini dengan jarak atau memberi Ibu ruang?",
+          "zhTwReference": "我不會碰您；您希望我保持距離留在這裡，還是讓您有自己的空間？"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional; terjemahan Mandarin Tradisional belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:43:57.932Z",
+      "answeredAt": "2026-11-23T05:44:01.537Z"
+    },
+    {
+      "question": "Saya belum mendekat lagi. Selimut ada di meja di dekat beliau, tapi saya belum menawarkannya. Bagaimana mengajak beliau memilih tanpa terdengar seperti memberi perintah?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Selimut ada di meja dekat beliau, tetapi Anda belum menawarkannya. Beliau sebelumnya meminta agar tidak disentuh.",
+        "actions": [
+          "Tetap jaga jarak dan tunggu jawabannya; jangan mengambil selimut jika beliau tidak menginginkannya."
+        ],
+        "phrase": {
+          "primary": "Kalau Ibu mau, saya bisa mengambilkan selimut itu; kalau tidak, saya biarkan saja di sana. Bagaimana, Bu?",
+          "zhTwReference": "如果您願意，我可以幫您拿那條毯子；如果不想要，我就讓它留在那裡。您覺得呢？"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional. Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:02.015Z",
+      "answeredAt": "2026-11-23T05:44:07.620Z"
+    },
+    {
+      "question": "Beliau memilih selimut dan mengambilnya sendiri. Lalu saya menawarkan untuk membicarakan mandi setelah minum teh. Beliau menjawab “teh dulu,” tetapi belum bilang mau mandi. Apa saya perlu bertanya lagi sekarang atau memberi waktu?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Beliau memilih selimut dan mengambilnya sendiri. Beliau berkata, “teh dulu,” tetapi belum mengatakan ingin mandi.",
+        "actions": [
+          "Beri beliau waktu untuk menikmati teh; tidak perlu bertanya lagi soal mandi sekarang.",
+          "Jangan menganggap “teh dulu” sebagai persetujuan untuk mandi setelahnya.",
+          "Jika nanti terasa tepat, tanyakan dengan lembut apakah beliau ingin membicarakannya; beliau boleh menolak atau melewatkan mandi hari ini."
+        ],
+        "phrase": {
+          "primary": "Baik, kita minum teh dulu. Soal mandi bisa kita bicarakan hanya kalau Ibu ingin.",
+          "zhTwReference": "好，我們先喝茶。只有您願意的話，我們再聊洗澡的事。"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi sehari-hari, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:08.099Z",
+      "answeredAt": "2026-11-23T05:44:13.754Z"
+    },
+    {
+      "question": "Keluarga mengirim pesan dan bertanya, “Sudah mandi?” Saya hanya tahu beliau belum mandi saat saya ada di ruangan. Saya belum tahu bagaimana nanti. Apa yang bisa saya jawab secara jujur dan singkat dalam bahasa Indonesia?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Anda hanya tahu beliau belum mandi saat Anda berada di ruangan; setelah itu belum diketahui.",
+        "phrase": {
+          "primary": "Saat saya berada di ruangan, beliau belum mandi. Saya belum tahu apakah beliau mandi setelah itu.",
+          "zhTwReference": "我在房間裡時，她還沒洗澡。我還不知道之後她有沒有洗澡。"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional. Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:14.232Z",
+      "answeredAt": "2026-11-23T05:44:17.763Z"
+    },
+    {
+      "question": "Keluarganya membaca bahasa Mandarin Tradisional. Bisa bantu membuat pesan yang artinya sama dalam aksara Tradisional? Saya cuma mau menyampaikan yang saya lihat, bukan dugaan bahwa beliau takut mandi.",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Anda ingin menyampaikan hanya yang Anda ketahui, tanpa menduga alasan beliau belum mandi.",
+        "phrase": {
+          "primary": "Saat saya berada di ruangan, beliau belum mandi. Saya belum tahu apakah beliau mandi setelah itu.",
+          "zhTwReference": "我在房間裡時，奶奶還沒洗澡。之後她有沒有洗澡，我還不知道。"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:18.232Z",
+      "answeredAt": "2026-11-23T05:44:23.052Z"
+    },
+    {
+      "question": "Pendamping yang menggantikan saya akan datang. Apa satu atau dua hal yang sebaiknya saya minta untuk dia cek, supaya dia tidak mengira mandi sudah selesai?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Saat Anda masih di ruangan, beliau belum mandi; apakah beliau mandi setelah itu belum Anda ketahui.",
+        "actions": [
+          "Sampaikan bahwa status mandi setelah Anda pergi belum diketahui; minta pendamping memastikan, bukan menganggapnya sudah selesai.",
+          "Jika beliau belum mandi, minta pendamping bertanya apakah beliau ingin mandi sekarang dan menghormati jawabannya."
+        ],
+        "phrase": {
+          "primary": "Saat saya masih di ruangan, beliau belum mandi. Setelah itu saya belum tahu. Tolong cek dulu, dan jika beliau belum mandi, tanyakan apakah beliau ingin mandi sekarang.",
+          "zhTwReference": "我還在房間時，她還沒洗澡。之後的情況我不知道。請先確認；如果她還沒洗澡，請問她現在是否願意洗澡。"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:23.531Z",
+      "answeredAt": "2026-11-23T05:44:29.808Z"
+    },
+    {
+      "question": "Kalau keluarga bertanya kenapa beliau tidak mau mandi, saya ingat beliau hanya bilang kedinginan. Bagaimana membedakan apa yang beliau katakan dari alasan yang belum pasti?",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Bedakan ucapan beliau dari hal yang belum Anda ketahui: beliau menyebut merasa kedinginan, tetapi Anda tidak tahu apakah itu satu-satunya alasan atau bagaimana perasaannya tentang mandi.",
+        "phrase": {
+          "primary": "Yang saya dengar, beliau berkata, “Nanti saja, saya kedinginan.” Saya tidak tahu apakah merasa kedinginan satu-satunya alasannya atau bagaimana perasaannya tentang mandi.",
+          "zhTwReference": "我聽到她說：「晚一點吧，我覺得冷。」我不知道覺得冷是不是唯一的原因，也不知道她對洗澡的想法。"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:30.283Z",
+      "answeredAt": "2026-11-23T05:44:37.037Z"
+    },
+    {
+      "question": "Terakhir, bantu saya cek isi ringkasan. Pisahkan kejadian, apa yang saya lakukan, dan hasil yang belum diketahui. Buat versi pendek berbahasa Mandarin Tradisional yang bisa saya periksa sebelum saya salin. Jangan tulis bahwa beliau sudah mandi atau sudah minum teh.",
+      "request": {
+        "profile": "novice_caregiver",
+        "locale": "id",
+        "style": "detailed",
+        "intent": "guidance"
+      },
+      "response": {
+        "kind": "guidance",
+        "locale": "id",
+        "understanding": "Dari yang Anda laporkan: beliau berkata, “Nanti saja, saya kedinginan,” lalu meminta agar tidak disentuh. Anda mundur, tidak menyentuhnya, dan tetap di dekatnya. Beliau memilih selimut dan mengambilnya sendiri; kemudian berkata, “teh dulu.” Belum diketahui apakah beliau minum teh atau mandi setelah itu.",
+        "actions": [
+          "Untuk ringkasan keluarga formal, gunakan alat Ringkasan Keluarga agar Anda bisa memeriksa isi versi Mandarin sebelum menyalinnya.",
+          "Saat memeriksa, pisahkan ucapan dan kejadian yang Anda laporkan, tindakan Anda, serta hal yang belum diketahui.",
+          "Pastikan ringkasan tidak menyatakan bahwa beliau sudah minum teh atau mandi."
+        ],
+        "phrase": {
+          "primary": "Gunakan alat Ringkasan Keluarga untuk menyusun dan memeriksa versi Mandarin Tradisional sebelum menyalinnya.",
+          "zhTwReference": "請使用「家庭摘要」工具撰寫並檢查繁體中文版本，再複製內容。"
+        },
+        "limitations": [
+          "Ini bantuan komunikasi, bukan pengganti perawatan profesional.",
+          "Terjemahan Mandarin Tradisional hanya sebagai referensi dan belum ditinjau penutur asli."
+        ],
+        "modelInfo": {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "promptVersion": "V5-2026-11-23",
+          "provenance": "model",
+          "maxOutputTokens": 2000
+        }
+      },
+      "askedAt": "2026-11-23T05:44:37.531Z",
+      "answeredAt": "2026-11-23T05:44:47.932Z"
+    }
+  ]
+}

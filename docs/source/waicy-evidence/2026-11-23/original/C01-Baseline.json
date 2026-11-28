@@ -1,0 +1,74 @@
+{
+  "id": "C01",
+  "version": "Baseline",
+  "ms": 4183,
+  "result": {
+    "timestamp": "2026-11-23T05:34:10.712Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者一直問幾點吃晚餐，我該怎麼回答？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "可以用**平靜、簡短、每次一致**的方式回答，例如：\n\n「晚餐六點，還有半小時。我陪你看看時間。」  \n也可以把用餐時間寫在白板或紙條上，讓長者隨時查看。\n\n如果一直問，可能是擔心、餓了或忘記答案；先安撫，再轉移注意力，例如陪他喝點水、聊聊晚餐想吃什麼。避免責備或考他「我不是說過了嗎？」若這種情況是最近突然出現，或伴隨明顯混亂，建議詢問醫師。",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BQLy7AJOsxeolgUQEk15deO0LR6EXW5XLKyHHwMZjHf0TXR-n5PeEiixAwYVmIaqvIN-CyHX3nVlhbfRmJbxPLC8aKfTqzooWNPvvJUp-Cgm6VfCTw4Tjw0KkRvjs6RR_XDLUAPBA8IuucuXeZk_KKYE_NnbjFKhgEBapL6ynizlKiUy9Y92yXu9XnAqtNpX7qgImMSTR-qFsGjnfYXvCTqrP4fftzxRA2MOIk_ReDTBFRZfRzTsSYVMeI_q72gO1ntjq6cKQ_3Mb9ILot7bW_ueL9hCHpU_gTr2UWAmnr8Lgk77uwvLfCRCnRe9rvGRITjx31DHkbjHvD-QrPlVPsCvVr1Cc4bhFWHrQqksJ0Cp70r4ai7lh-juz3eGlvlSp0zmb6UNUOQQ-8tAN6NlauEjl-l7Xbehn02rEwje2KeNgUIMycrQc0s3tebr34WSoa3pbNsV2EnoBb7arwXj5nVcJmDxII4pDxYiDxSqy00UDsgR4UpYW-8hlA4eFCvTHVDMH1r6vpDfe_T_VeH597vapj4dXde5H7hnWScyjVnHLurrWXNC2FVYZtHffkHbEKEDalXWpacOgxuYsQaxy2WOblQX4CEzxRchZAZTj3skU5BKGkq7RWMK1GIGOuEGfJ8cNCjMqCA4CFX24R5Pbl09DhszdX_1daqbwIm9U-0agm-fKebErlrlRDoIwPGeq3I3JHxl2jXTixizc2vSCGKHUAEmp-ChRnggtg9Fex7seuegZhlIT8YcxlP_kNG9-J57a2YaRSnUWWi4jrYp1y8EoRkaHSgtK-NzGul1U5LH_6ToMBIQZ5uZkpF4MCDnl2ac8Oj3I1zcbJSrKsfsZomgbeyXlvZmQajkdPFzRnoe3OyIeEo7V0CK_dTeMf4IzavlEtW_kngbxU7a5wjXyKMIv3CtRTvpWpFRFVJ9GvEjH8ip-zwGtmoUzdFOCUqS3olAMWHmfGQi0Gra8yQxcfVbQi3GqU0bxqtuG-bqyw5nGtle2ryZJeD1X8sjrwDwXSXqTrnOVQXcmPSR7ZCAk2n2Lqxmu4YswNrAHbtRC4LRU_DjZEndv0LGxCcgwRllYSojLLAmj2o2yJmGyu-Nerw_qOzVHlh6qtmISNugBwqivwdH1XD9SNt5q-1w2C1aezTO72WWdcM7i8PYhrZ0V6JPHYMbbP1AGPO-6RZoxK--30DTh3RTEVfdUPsnrOEVMFpsf1AqdGjoZEWsuKwvOrpq690Ay8uWoHlsjUa-wp066sltct9JIks_2M6H19si504GUGIdzB8dHZw5j9hIfXg93SocJ2nqZeetmPVeW56voUVjrbmmmwvmW8WFtD1zX-qAXJ-ckMvUfLd82hA4Y3j-jnq40SFvVaQzpMwD8YzIqpZhWYr8PpzjsXe-oobY3SfMO3RjIPCJpmBTKHs8kVzvpQeqlZoTiWRnSgZOO8uS2ifVocL88Tg1ctY_gAqHnacsI_EbeN7pHGga3m6LvwdjxuKGO8TE8ExCwfBBX6zX06wG24oghzmQitQezXpTjalFtaU5vvZyyQ1yiUKQ1gFQ31TNHMBa4vjwfUlRLk0mjLvJUXx0871_UZY7LiE3zgd1uwyrDe1OgAybaHV6Ejt56TElJRH6Uffuz89tR8YMMc6N8IXaQMqax1SIbLTCxrUagXru7sV_qGCoxAxIQY76j9X9I5ps9o3Z9w0XzuZL_4bdXicG5msf3ByBurX8k0QQBvpTbmzn5cIU_PXERq4tNZxApLuNbh6xtbYeyBLqiwjNtQOAWt30FRJUio5Q-QS_DiXVFUMiAUqvRSFxXnHDzESXDVGJJfuZYJ4GswUAbOLroU2PFqFjftWa9fOZ6h1fT2h_BLbe4YM6qX7zLSO_XzYDYEANw74RZsYTYg1bn-RtYu1IxwptMJ5XbeLbJHq47DMH8tTQG4xRUpb8JDsCRzNhAEr8knlhGfFovTtTJe-oAmjqjqEpYtvl2YKcnfKqtD2GzMZvCuYMwp93YiSHVfKiHH9yFIIFXitovXZLoT-SpBgJ2ivtu3FJAtL6zh1kA1rT6bRN1AX2LeAU9iycGgmflkxi6EQUclTKvfY9ftmZ3200_N_QUWKnXH-LeA7Baw_3hJc1HWwwpaBHamS1esC-5pblSKAy9MkCEuY465HK4wVGtyItQQPocdm68LEtIRZvevGz8wRsXVoUT6wld-QRJv8iH4mi5e9ZZMXmnk2_lPH4ZX91ehbgGANuJa1MKUihd3at-IpyMYe1QP-gGZWkU4YWbFc3dFOTKLDMuEQkwbXYhMJ_UTvsx7FxQqf1AD1MAV-mSiauu7I4mI8zKNAxUPCc-40EvFpemARraqsdYb9fkNXt7UZyrb44E3ooGWnVgsM3DoaF3wiWZowgLcRRiV05pgEbyYhvk2B4baocDwEcevYTz4k5oqY_Kbmjm6vybHOJ-8nNxl-LB-83-PXuNJMVH4Mwq6gIVcYZA0tBimoa6qaI1AQ4j0iS4Tv7mrIoAK9TUuGwMEag4_x7GNRr_JH2b2-x5MpinWCXKXheZPJ1sz3i1CCzwWsQNoYZ2MR2fJork71anG_CZBFcDA200JUqSpxBJbQmgGIwDQTJrcXcUZlr_UBVlE-MsG1CmIGEvXxcoAoyctuWzRFvm0pJSs-JawDm_QA5yuCqPjbizZhhqe8Gz3BZW7EGq8",
+        "id": "rs_0357ce2c7588e32b016b03d050743487d0a71689da8f8631be",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "可以用**平靜、簡短、每次一致**的方式回答，例如：\n\n「晚餐六點，還有半小時。我陪你看看時間。」  \n也可以把用餐時間寫在白板或紙條上，讓長者隨時查看。\n\n如果一直問，可能是擔心、餓了或忘記答案；先安撫，再轉移注意力，例如陪他喝點水、聊聊晚餐想吃什麼。避免責備或考他「我不是說過了嗎？」若這種情況是最近突然出現，或伴隨明顯混亂，建議詢問醫師。",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0357ce2c7588e32b016b03d050852487d08e0e5120b8153313",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 54,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 233,
+      "output_tokens_details": {
+        "reasoning_tokens": 82
+      },
+      "total_tokens": 287
+    }
+  }
+}

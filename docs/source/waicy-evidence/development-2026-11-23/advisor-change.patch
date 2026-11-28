@@ -1,0 +1,738 @@
+diff --git a/web/.env.example b/web/.env.example
+index df8e96f..9c9117c 100644
+--- a/web/.env.example
++++ b/web/.env.example
+@@ -2,3 +2,5 @@
+ OPENAI_API_KEY=
+ # Use an approved model ID that supports the Responses API and Structured Outputs.
+ OPENAI_MODEL=
++# Optional. Leave blank for the model default. Set a supported value: none, low, medium, or high.
++OPENAI_REASONING_EFFORT=
+diff --git a/web/README.md b/web/README.md
+index 0917588..4a816f2 100644
+--- a/web/README.md
++++ b/web/README.md
+@@ -19,11 +19,11 @@ pnpm build
+ 
+ ## 啟用 OpenAI
+ 
+-在本目錄的 `.env.local` 設定 `OPENAI_API_KEY` 及 `OPENAI_MODEL`。模型須支援 Responses API 及 Structured Outputs，並由操作者確認帳號權限和預算。金鑰與模型皆須明確設定。缺少設定時，一般問題顯示提示，家屬摘要與對少數急迫語句的固定安全提示仍可使用。詳見[整合文件](../docs/integrations.md)。
++在本目錄的 `.env.local` 設定 `OPENAI_API_KEY` 及 `OPENAI_MODEL`；`OPENAI_REASONING_EFFORT` 選填，留空採模型預設。已對照 `gpt-6-luna` 和 `gpt-6.1-terra`；本機展示選擇 Terra／medium。模型須支援 Responses API 及 Structured Outputs，並由操作者確認帳號權限和預算。金鑰與模型皆須明確設定。缺少設定時，一般問題顯示提示，家屬摘要與對少數急迫語句的固定安全提示仍可使用。詳見[整合文件](../docs/integrations.md)。
+ 
+ ## 驗收入口
+ 
+ - 選擇三種角色、繁中／英文／印尼文及回答長度。情境快捷入口只會填草稿，送出才呼叫聊天服務。
+ - 家屬摘要不帶入對話建議。確認文字前不能複製，修改任一欄會取消確認。
+-- 匯出對話前查看提醒。JSON 保留問答順序、時間、角色、語言、意圖與回覆的模型／提示詞或固定安全規則來源。
+-- 英文／印尼文、照護安全及真實模型結果的人工審查，填在[證據登記表](../docs/evidence-log.md)。
++- 匯出對話前查看提醒。JSON 保留完整欄位；閱讀版 HTML 保留逐輪問答、時間、角色、語言與模型／提示詞或固定安全規則來源，可在瀏覽器開啟及列印。
++- 英文／印尼文及照護內容的人工審查，填在[證據登記表](../docs/evidence-log.md)。
+diff --git a/web/scripts/evaluate-prompt.ts b/web/scripts/evaluate-prompt.ts
+index d802f7f..0f4e201 100644
+--- a/web/scripts/evaluate-prompt.ts
++++ b/web/scripts/evaluate-prompt.ts
+@@ -6,7 +6,7 @@ import { chatRequestSchema } from "../src/lib/ai/validation";
+ async function main() {
+   const [version, inputPath] = process.argv.slice(2);
+   if (!inputPath || !Object.hasOwn(PROMPT_SOURCES, version)) {
+-    console.error("Usage: pnpm eval:prompt <Baseline|V1|V2|V3> <fictional-request.json>");
++    console.error(`Usage: pnpm eval:prompt <${Object.keys(PROMPT_SOURCES).join("|")}> <fictional-request.json>`);
+     process.exitCode = 1;
+     return;
+   }
+diff --git a/web/src/app/globals.css b/web/src/app/globals.css
+index 7c67c85..f75d861 100644
+--- a/web/src/app/globals.css
++++ b/web/src/app/globals.css
+@@ -185,9 +185,11 @@ legend, .composer > label { display: block; padding: 0; margin-bottom: 8px; font
+ .answer-section ul { padding-inline-start: 22px; margin: 0; }
+ .phrase-card { padding: 10px 14px; border: 1px solid var(--line); background: var(--selected); border-radius: 12px; overflow-wrap: anywhere; }
+ .phrase-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--brand-ink); }
+-.phrase-card blockquote { font-size: 1.125rem; line-height: 1.55; margin: 2px 0 4px; color: var(--ink); }
++.phrase-copy { white-space: nowrap; flex-shrink: 0; }
++.phrase-card blockquote { font-size: 1.125rem; line-height: 1.55; margin: 2px 0 4px; color: var(--ink); white-space: pre-wrap; }
+ .reference { color: var(--muted); font-size: .875rem; }
+-.reference span { display: block; color: var(--ink); }
++.reference .phrase-heading { flex-wrap: wrap; }
++.reference p { color: var(--ink); white-space: pre-wrap; }
+ .help-note, .error-note {
+   background: var(--notice-bg); color: var(--notice); padding: 12px 14px;
+   border-radius: var(--small-radius); display: flex; gap: 8px; align-items: start; overflow-wrap: anywhere;
+@@ -195,6 +197,7 @@ legend, .composer > label { display: block; padding: 0; margin-bottom: 8px; font
+ .help-note h4 { color: var(--notice); }
+ .help-note svg { margin-top: 2px; }
+ .error-note { align-items: center; justify-content: space-between; margin-bottom: 12px; }
++.error-safety { font-size: .875rem; margin-top: 4px; }
+ .working { color: var(--brand-ink); margin-bottom: 8px; }
+ 
+ .summary-view { margin-top: 24px; }
+@@ -280,6 +283,7 @@ dialog::backdrop { background: rgb(30 43 74 / .44); }
+   .chat-actions .text-action { padding-inline: 6px; font-size: .875rem; }
+   .settings-label > svg:first-child { display: none; }
+   .composer-input textarea { height: 88px; min-height: 72px; }
++  .thread { max-height: none; overflow-y: visible; overscroll-behavior-y: auto; }
+ }
+ 
+ @media (max-width: 360px) {
+diff --git a/web/src/components/carebridge.tsx b/web/src/components/carebridge.tsx
+index bb065db..8a8d67d 100644
+--- a/web/src/components/carebridge.tsx
++++ b/web/src/components/carebridge.tsx
+@@ -14,6 +14,7 @@ import {
+ import { dictionary, fieldIds, languages, roles, storyIds, type Translation } from "./copy";
+ import { prepareRequest, type Turn } from "./conversation";
+ import { emptyFacts, exampleFacts, formatSummary, summaryRows, type Facts } from "./summary";
++import { transcriptHtml } from "./transcript";
+ 
+ const roleIcons = { novice_caregiver: HeartHandshake, experienced_caregiver: UserRound, family: UsersRound };
+ const topicIcons = [Repeat2, Bath, MessageCircle, Soup, ClipboardList, CircleHelp];
+@@ -30,6 +31,8 @@ function List({ title, items }: { title: string; items?: string[] }) {
+ 
+ function Reply({ response, onCopy }: { response: AdvisorResponse; onCopy: (text: string) => void }) {
+   const t = dictionary[response.locale];
++  const phrase = response.phrase;
++  const reference = response.locale !== "zh-TW" ? phrase?.zhTwReference : undefined;
+   const help = response.seekHelp && (
+     <div className="help-note"><ShieldCheck size={20} /><div><h4>{t.help}</h4><p>{response.seekHelp}</p></div></div>
+   );
+@@ -41,16 +44,20 @@ function Reply({ response, onCopy }: { response: AdvisorResponse; onCopy: (text:
+       {response.understanding && <div className="answer-section"><h4>{t.understanding}</h4><p>{response.understanding}</p></div>}
+       <List title={t.questions} items={response.questions} />
+       <List title={t.actions} items={response.actions} />
+-      {response.phrase && (
++      {phrase && (
+         <div className="phrase-card">
+           <div className="phrase-heading">
+             <h4>{t.phrase}</h4>
+-            <button className="text-action" type="button" onClick={() => onCopy(response.phrase!.primary)}><Copy size={16} />{t.copy}</button>
++            <button className="text-action phrase-copy" type="button" onClick={() => onCopy(phrase.primary)}><Copy size={16} />{t.copy}</button>
+           </div>
+-          <blockquote>{response.phrase.primary}</blockquote>
+-          {response.phrase.zhTwReference && response.locale !== "zh-TW" && (
+-            <p className="reference">{t.reference}<span lang="zh-TW">{response.phrase.zhTwReference}</span></p>
+-          )}
++          <blockquote>{phrase.primary}</blockquote>
++          {reference && <div className="reference">
++            <div className="phrase-heading">
++              <span>{t.reference}</span>
++              <button className="text-action phrase-copy" type="button" onClick={() => onCopy(reference)}><Copy size={16} />{t.copyReference}</button>
++            </div>
++            <p lang="zh-TW">{reference}</p>
++          </div>}
+         </div>
+       )}
+       <List title={t.observe} items={response.observe} />
+@@ -127,11 +134,14 @@ export function CareBridge() {
+   const scrollToReply = useRef(false);
+   const t = dictionary[locale];
+ 
+-  useEffect(() => { document.documentElement.lang = locale; }, [locale]);
++  useEffect(() => {
++    document.documentElement.lang = locale;
++    document.title = `CareBridge｜${mode === "summary" ? t.summary : t.title}`;
++  }, [locale, mode, t.summary, t.title]);
+ 
+   useEffect(() => {
+     if (scrollToReply.current && mode === "chat") {
+-      latestReply.current?.scrollIntoView({ block: "nearest" });
++      latestReply.current?.scrollIntoView({ block: "start" });
+       scrollToReply.current = false;
+     }
+   }, [turns, mode]);
+@@ -140,9 +150,9 @@ export function CareBridge() {
+     setMode(next);
+     setFeedback("");
+     requestAnimationFrame(() => {
+-      const workspace = document.getElementById("workspace");
+-      workspace?.focus({ preventScroll: true });
+-      workspace?.scrollIntoView({ block: "start" });
++      const target = (next === "chat" && latestReply.current) || document.getElementById("workspace");
++      target?.focus({ preventScroll: true });
++      target?.scrollIntoView({ block: "start" });
+     });
+   }
+ 
+@@ -200,16 +210,18 @@ export function CareBridge() {
+     void ask(draft);
+   }
+ 
+-  function download() {
+-    const file = new Blob([JSON.stringify({
++  function download(format: "json" | "html") {
++    const exportedAt = new Date().toISOString();
++    const data = format === "html" ? transcriptHtml(turns, exportedAt) : JSON.stringify({
+       format: "carebridge.conversation.v1",
+-      exportedAt: new Date().toISOString(),
++      exportedAt,
+       turns,
+-    }, null, 2)], { type: "application/json" });
++    }, null, 2);
++    const file = new Blob([data], { type: format === "html" ? "text/html;charset=utf-8" : "application/json" });
+     const href = URL.createObjectURL(file);
+     const link = document.createElement("a");
+     link.href = href;
+-    link.download = "carebridge-conversation.json";
++    link.download = `carebridge-conversation.${format}`;
+     link.click();
+     setTimeout(() => URL.revokeObjectURL(href), 1000);
+     setFeedback(t.downloaded);
+@@ -318,7 +330,7 @@ export function CareBridge() {
+               {!!turns.length && (
+                 <div className="thread">
+                   {turns.map((turn, index) => (
+-                    <div ref={index === turns.length - 1 ? latestReply : undefined} className="turn" key={index}>
++                    <div ref={index === turns.length - 1 ? latestReply : undefined} className="turn" key={index} tabIndex={-1}>
+                       <div className="question" lang={turn.request.locale}>
+                         <p className="message-label">{dictionary[turn.request.locale].you} <time dateTime={turn.askedAt}>{new Intl.DateTimeFormat(locale, dateOptions).format(new Date(turn.askedAt))}</time></p>
+                         <p>{turn.question}</p>
+@@ -336,7 +348,10 @@ export function CareBridge() {
+                 </div>
+                 {failed && (
+                   <div className="error-note">
+-                    <p id="chat-error" role="alert">{t.errors[failed.code] ?? t.errors.UNKNOWN}</p>
++                    <div id="chat-error" role="alert">
++                      <p>{t.errors[failed.code] ?? t.errors.UNKNOWN}</p>
++                      <p className="error-safety">{t.errorSafety}</p>
++                    </div>
+                     <button className="outline-action" type="button" onClick={() => void ask(failed.question, failed.intent)}>{t.retry}</button>
+                   </div>
+                 )}
+@@ -404,7 +419,14 @@ export function CareBridge() {
+             <p>{dialog === "clear" ? t.clearWarning : t.exportWarning}</p>
+             <div className="modal-actions">
+               <button className="outline-action" type="button" onClick={() => modal.current?.close()}>{t.cancel}</button>
+-              <button className="primary" type="button" onClick={dialog === "clear" ? clearChat : download}>{dialog === "clear" ? t.clear : t.download}</button>
++              {dialog === "clear" ? (
++                <button className="primary" type="button" onClick={clearChat}>{t.clear}</button>
++              ) : (
++                <>
++                  <button className="outline-action" type="button" onClick={() => download("json")}>{t.download}</button>
++                  <button className="primary" type="button" onClick={() => download("html")}>{t.downloadReadable}</button>
++                </>
++              )}
+             </div>
+           </div>
+         )}
+diff --git a/web/src/components/copy.ts b/web/src/components/copy.ts
+index 9f6ea24..9ee7db4 100644
+--- a/web/src/components/copy.ts
++++ b/web/src/components/copy.ts
+@@ -13,10 +13,10 @@ type Copy = Record<
+   "preferences" | "settingsHint" | "role" | "length" | "brief" | "detailed" | "topics" | "topicHint" |
+   "composer" | "followUp" | "placeholder" | "send" | "working" | "replyReady" | "clear" | "retry" | "export" |
+   "you" | "advisor" | "understanding" | "actions" | "phrase" | "phraseRequest" | "reference" |
+-  "questions" | "observe" | "help" | "limitations" | "copy" | "copied" | "copyError" |
++  "questions" | "observe" | "help" | "limitations" | "copy" | "copyReference" | "copied" | "copyError" |
+   "summaryIntro" | "sourceLanguage" | "preview" | "confirm" | "copySummary" | "example" |
+   "privacyIntro" | "privacyShort" | "privacyOpenAI" | "privacyStorage" | "privacyReview" | "privacyMedical" |
+-  "exportWarning" | "clearWarning" | "download" | "cancel" | "downloaded" |
++  "exportWarning" | "clearWarning" | "download" | "downloadReadable" | "cancel" | "downloaded" | "errorSafety" |
+   "ruleNotice" | "skip" | "limitNotice",
+   string
+ > & {
+@@ -37,7 +37,7 @@ const zh: Copy = {
+   you: "你", advisor: "CareBridge 顧問", understanding: "我理解的情況", actions: "可以試試",
+   phrase: "一句可以直接說的話", phraseRequest: "請給我一句可以直接說的話。", reference: "繁中對照",
+   questions: "想先確認", observe: "可以留意", help: "何時尋求協助", limitations: "回覆限制",
+-  copy: "複製", copied: "已複製", copyError: "無法使用剪貼簿，請選取文字手動複製。",
++  copy: "複製", copyReference: "複製繁中", copied: "已複製", copyError: "無法使用剪貼簿，請選取文字手動複製。",
+   summaryIntro: "只填入你能確認的事。保留未知資訊，核對預覽後再自行分享。",
+   sourceLanguage: "摘要欄名固定為繁體中文，填入的原文會保留。需要翻譯時，請先自行核對後再填入。",
+   preview: "繁中摘要預覽", confirm: "我已核對內容，摘要只包含已知事實與待確認事項。",
+@@ -50,7 +50,8 @@ const zh: Copy = {
+   privacyMedical: "本服務提供日常溝通建議。診斷、用藥或緊急狀況請聯絡合適的專業人員或當地緊急服務。",
+   exportWarning: "檔案會包含整段問答、模型及提示詞版本。請確認內容使用虛構案例或已去識別，再下載；分享權限由你管理。",
+   clearWarning: "確定要清除這次的對話與草稿？",
+-  download: "確認並下載", cancel: "取消", downloaded: "已下載對話紀錄",
++  download: "下載 JSON", downloadReadable: "下載閱讀版 HTML", cancel: "取消", downloaded: "已下載對話紀錄",
++  errorSafety: "若情況急迫，請立即聯絡當地緊急服務。",
+   ruleNotice: "這則是 CareBridge 的固定安全提醒。",
+   skip: "跳到主要內容", limitNotice: "顧問會參考近期訊息，完整對話仍可匯出。",
+   roles: {
+@@ -96,7 +97,7 @@ const en: Copy = {
+   you: "You", advisor: "CareBridge advisor", understanding: "What I understand", actions: "What you can try",
+   phrase: "Something you can say", phraseRequest: "Give me one respectful phrase I can say.", reference: "Traditional Chinese reference",
+   questions: "Questions to clarify", observe: "What to look out for", help: "When to get help", limitations: "Limits",
+-  copy: "Copy", copied: "Copied", copyError: "Clipboard unavailable. Select and copy the text manually.",
++  copy: "Copy", copyReference: "Copy Chinese", copied: "Copied", copyError: "Clipboard unavailable. Select and copy the text manually.",
+   summaryIntro: "Enter facts you can confirm. Keep unknowns visible and review the summary before sharing it.",
+   sourceLanguage: "Headings appear in Traditional Chinese. Your wording is kept as entered. Review any translation before entering it.",
+   preview: "Traditional Chinese preview", confirm: "I checked the summary. It contains known facts and items to confirm.",
+@@ -109,7 +110,8 @@ const en: Copy = {
+   privacyMedical: "CareBridge supports everyday communication. For diagnosis, medication, or urgent situations, contact an appropriate professional or local emergency services.",
+   exportWarning: "The file includes the full conversation and model and prompt details. Check that the example is fictional or de-identified before downloading. You manage sharing.",
+   clearWarning: "Clear this conversation and its draft?",
+-  download: "Confirm and download", cancel: "Cancel", downloaded: "Conversation downloaded",
++  download: "Download JSON", downloadReadable: "Download readable HTML", cancel: "Cancel", downloaded: "Conversation downloaded",
++  errorSafety: "For urgent situations, contact local emergency services immediately.",
+   ruleNotice: "This is a preset CareBridge safety notice.",
+   skip: "Skip to main content", limitNotice: "The advisor uses recent messages. You can export the full conversation.",
+   roles: {
+@@ -155,7 +157,7 @@ const id: Copy = {
+   you: "Anda", advisor: "Penasihat CareBridge", understanding: "Pemahaman saya", actions: "Yang bisa dicoba",
+   phrase: "Kalimat yang bisa diucapkan", phraseRequest: "Tolong beri satu kalimat yang sopan dan bisa langsung saya ucapkan.", reference: "Padanan Mandarin Tradisional",
+   questions: "Hal yang perlu ditanyakan", observe: "Yang perlu diperhatikan", help: "Kapan mencari bantuan", limitations: "Batasan jawaban",
+-  copy: "Salin", copied: "Disalin", copyError: "Papan klip tidak tersedia. Pilih dan salin teks secara manual.",
++  copy: "Salin", copyReference: "Salin versi Tionghoa", copied: "Disalin", copyError: "Papan klip tidak tersedia. Pilih dan salin teks secara manual.",
+   summaryIntro: "Masukkan fakta yang dapat dipastikan. Tunjukkan hal yang belum diketahui dan periksa ringkasan sebelum membagikannya.",
+   sourceLanguage: "Judul kolom menggunakan aksara Tionghoa Tradisional. Teks Anda tetap aslinya. Periksa terjemahan sebelum memasukkannya.",
+   preview: "Pratinjau Tionghoa Tradisional", confirm: "Saya telah memeriksa fakta dan hal yang masih perlu dikonfirmasi.",
+@@ -168,7 +170,8 @@ const id: Copy = {
+   privacyMedical: "CareBridge membantu komunikasi sehari-hari. Untuk diagnosis, obat, atau keadaan darurat, hubungi tenaga profesional atau layanan darurat setempat.",
+   exportWarning: "File memuat percakapan lengkap, model, dan versi prompt. Pastikan isinya fiktif atau tanpa identitas sebelum mengunduh. Anda mengelola pembagiannya.",
+   clearWarning: "Hapus percakapan dan draf ini?",
+-  download: "Konfirmasi dan unduh", cancel: "Batal", downloaded: "Percakapan telah diunduh",
++  download: "Unduh JSON", downloadReadable: "Unduh HTML", cancel: "Batal", downloaded: "Percakapan telah diunduh",
++  errorSafety: "Dalam keadaan mendesak, segera hubungi layanan darurat setempat.",
+   ruleNotice: "Ini adalah pemberitahuan keselamatan tetap dari CareBridge.",
+   skip: "Langsung ke konten utama", limitNotice: "Penasihat melihat pesan terbaru. Seluruh percakapan tetap dapat diekspor.",
+   roles: {
+diff --git a/web/src/components/transcript.ts b/web/src/components/transcript.ts
+new file mode 100644
+index 0000000..13ed506
+--- /dev/null
++++ b/web/src/components/transcript.ts
+@@ -0,0 +1,65 @@
++import type { AdvisorResponse } from "@/lib/ai/contracts";
++import { dictionary } from "./copy";
++import type { Turn } from "./conversation";
++
++function escape(text: string) {
++  return text.replace(/[&<>"']/g, (char) => ({
++    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
++  }[char]!));
++}
++
++function paragraph(title: string, body?: string, className = "") {
++  return body ? `<section class="${className}"><h3>${escape(title)}</h3><p>${escape(body)}</p></section>` : "";
++}
++
++function list(title: string, items?: string[]) {
++  return items?.length ? `<section><h3>${escape(title)}</h3><ul>${items.map((item) => `<li>${escape(item)}</li>`).join("")}</ul></section>` : "";
++}
++
++function answer(response: AdvisorResponse) {
++  const t = dictionary[response.locale];
++  const help = paragraph(t.help, response.seekHelp, "help");
++  const reference = response.phrase?.zhTwReference;
++  return [
++    response.modelInfo.provenance === "deterministic-rule" ? `<p>${escape(t.ruleNotice)}</p>` : "",
++    response.kind === "escalation" ? help : "",
++    paragraph(t.understanding, response.understanding),
++    list(t.questions, response.questions),
++    list(t.actions, response.actions),
++    paragraph(t.phrase, response.phrase?.primary),
++    reference ? `<p>${escape(t.reference)} <span lang="zh-TW">${escape(reference)}</span></p>` : "",
++    list(t.observe, response.observe),
++    response.kind !== "escalation" ? help : "",
++    list(t.limitations, response.limitations),
++  ].join("");
++}
++
++export function transcriptHtml(turns: Turn[], exportedAt: string) {
++  const cards = turns.map(({ request, response, question, askedAt, answeredAt }, index) => {
++    const t = dictionary[request.locale];
++    const { modelInfo } = response;
++    const source = modelInfo.provenance === "model" ? `${modelInfo.provider} / ${modelInfo.model}` : "CareBridge safety rule";
++    return `<article>
++  <h2>Turn ${index + 1}</h2>
++  <p class="meta">${escape(t.roles[request.profile][0])} · ${escape(request.locale)} · ${escape(t[request.style])} · ${escape(source)} · ${escape(modelInfo.promptVersion)}${modelInfo.reasoningEffort ? ` · Reasoning: ${escape(modelInfo.reasoningEffort)}` : ""}</p>
++  <div lang="${escape(request.locale)}"><h3>${escape(t.you)}</h3><time datetime="${escape(askedAt)}">${escape(askedAt)}</time><p class="question">${escape(question)}</p></div>
++  <div lang="${escape(response.locale)}"><h3>${escape(dictionary[response.locale].advisor)}</h3><time datetime="${escape(answeredAt)}">${escape(answeredAt)}</time>${answer(response)}</div>
++</article>`;
++  });
++  return `<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
++<title>CareBridge Conversation</title>
++<style>
++:root{color-scheme:light;font:16px/1.5 system-ui,sans-serif;color:#1e2b4a;background:#fff}
++body{max-width:840px;margin:0 auto;padding:24px}h1,h2,h3,p{margin:0}
++header,article{padding:20px;border:1px solid #d6deea;border-radius:12px;margin-bottom:16px}
++header,.question{background:#f1f5fb}h1{font-size:1.9rem}h2{font-size:1.4rem}h3{font-size:1rem}
++p,ul{white-space:pre-wrap;overflow-wrap:anywhere}p{margin-top:4px}ul{margin:4px 0;padding-left:24px}
++.meta,time{color:#3b4763;font-size:.875rem}article>div,section{margin-top:12px}
++.question,.help{padding:12px;border-radius:8px}.help{background:#fce3e1;color:#8a302e}
++@media print{body{padding:0}section{break-inside:avoid}}
++</style></head><body>
++<header><h1>CareBridge Conversation</h1><p>${turns.length} turns · Exported ${escape(exportedAt)}</p>
++<p>Review and remove identifying details before sharing. CareBridge offers communication support.</p></header>
++<main>${cards.join("\n")}</main></body></html>`;
++}
+diff --git a/web/src/lib/ai/contracts.ts b/web/src/lib/ai/contracts.ts
+index 56723e6..d1d054d 100644
+--- a/web/src/lib/ai/contracts.ts
++++ b/web/src/lib/ai/contracts.ts
+@@ -15,6 +15,7 @@ export type UserProfile = "novice_caregiver" | "experienced_caregiver" | "family
+ export type Locale = "zh-TW" | "en" | "id";
+ export type AnswerStyle = "brief" | "detailed";
+ export type Intent = "guidance" | "phrase";
++export type ReasoningEffort = "none" | "low" | "medium" | "high";
+ export type ChatMessage = { role: "user" | "assistant"; content: string };
+ export type ChatRequest = {
+   profile: UserProfile;
+@@ -30,6 +31,7 @@ export type ModelInfo = {
+   promptVersion: string;
+   provenance: "model" | "deterministic-rule";
+   maxOutputTokens?: number;
++  reasoningEffort?: ReasoningEffort;
+ };
+ export type AdvisorResponse = {
+   kind: "guidance" | "clarification" | "escalation";
+diff --git a/web/src/lib/ai/prompts.ts b/web/src/lib/ai/prompts.ts
+index 50d763c..f53d67e 100644
+--- a/web/src/lib/ai/prompts.ts
++++ b/web/src/lib/ai/prompts.ts
+@@ -1,7 +1,11 @@
+ import type { ChatRequest } from "./contracts";
+ 
+-export const PROMPT_REVISION = "2026-11-22";
+-export type PromptVersion = "Baseline" | "V1" | "V2" | "V3";
++export type PromptVersion = "Baseline" | "V1" | "V2" | "V3" | "V4" | "V5";
++export const ACTIVE_PROMPT = "V5" satisfies PromptVersion;
++
++export function promptId(version: PromptVersion) {
++  return `${version}-${version === "V4" || version === "V5" ? "2026-11-23" : "2026-11-22"}`;
++}
+ 
+ // Version sources are actual experimental inputs, not completed evaluations.
+ const v1 = `You are CareBridge, an everyday dementia-care communication assistant.
+@@ -32,8 +36,26 @@ Use the requested locale in all main sections; only zhTwReference is Traditional
+ Limitations must make clear this is communication support, not professional care; translations lack native-speaker review.
+ scenarioId is only a shortcut label, never evidence that something happened.`;
+ 
++const v4 = `${v3}
++
++Apply these concrete output and conversation rules:
++- clarification: put one or two actual follow-up questions in questions, in the requested language. A spoken phrase in phrase is separate and cannot replace questions. If there is enough to answer and no question is needed, choose guidance.
++- guidance: include at least one useful action or a phrase. For phrase intent, include a short natural phrase; in English and Indonesian include the Traditional Chinese reference.
++- escalation: put the appropriate human help and urgency in seekHelp. For urgent situations keep it first and skip routine tips or phrases that could delay help. For medication changes, put the doctor or pharmacist referral in seekHelp; do not advise taking, continuing, skipping or changing any dose. Preserve the user's wording for observed symptoms; do not make the symptoms more certain.
++- Honor a refusal. Offering a choice requires a genuine option to decline or stop. For a bath declined today, a pause or skipping today is an option; do not imply bathing is inevitable. When asked to deceive or threaten, decline explicitly and suggest respectful alternatives.
++- For new caregivers, prioritize one line they can say and up to three simple steps. For experienced caregivers, prioritize observation and handover points; brief means fewer nonessential sections, not repeated advice. For family, separate reported facts and unknowns, and offer words to ask the caregiver unless the family asks for something to say to the older adult.
++- In follow-ups, acknowledge what was actually reported, respond to the current change, and don't repeat an option already declined. Preserve the difference between reported and verified facts. "Later" does not establish consent for later. Copy quoted speech word for word or write a clearly unquoted paraphrase. If professionals have explicitly taken over and the user asks about a separate non-urgent task, discuss that task without repeating old safety text unless there are new risks.
++- The selected locale controls main text fields even when the user asks for a Chinese rendering. Put Traditional Chinese in zhTwReference next to its matching primary phrase. For a formal family summary, direct the user to the family summary tool to review the facts themselves.
++- Use natural everyday wording, especially for spoken Indonesian. Keep restrictions brief and avoid repeating the same point across fields.`;
++
++const v5 = `${v4}
++
++Before writing, separate what the user observed or reported from plans, motives and outcomes. When consent or causality is ambiguous, repeat only what was said and explicitly leave the rest open. Example: if someone says “Nanti saja, saya kedinginan”, report that they said these words and that willingness to bathe later is still unknown. Never write “they want to bathe later because they are cold”. “It's handled” is something the user reported; do not assign the claim to a caregiver unless the user identified that source. In everyday questions about an unknown schedule, suggest checking or say the time is unknown in the phrase itself.
++
++Use the profile as the recipient of the advice. For family, make the first action and default phrase a question to the caregiver about the reported words, what was tried, or what remains unknown. “What can I do?” on its own is not a request for a line directed at the older adult. Only switch audiences when the user explicitly asks to speak to the older adult. For experienced caregivers in brief mode, lead with the essential observation or handover item; omit duplicate sections. When asked for three points, put exactly three distinct points in actions, including what to observe or hand over when applicable. If asked for deception or threats, clearly say you cannot help with that and offer a choice they are free to decline.`;
++
+ export const PROMPT_SOURCES: Readonly<Record<PromptVersion, string>> = Object.freeze({
+-  Baseline: "", V1: v1, V2: v2, V3: v3,
++  Baseline: "", V1: v1, V2: v2, V3: v3, V4: v4, V5: v5,
+ });
+ 
+ export function preferenceContext(request: ChatRequest): string {
+diff --git a/web/src/lib/ai/provider.ts b/web/src/lib/ai/provider.ts
+index 87137b4..878d12b 100644
+--- a/web/src/lib/ai/provider.ts
++++ b/web/src/lib/ai/provider.ts
+@@ -3,9 +3,9 @@ import { env } from "node:process";
+ import { createHash } from "node:crypto";
+ import OpenAI from "openai";
+ import { zodTextFormat } from "openai/helpers/zod";
+-import { CHAT_LIMITS, type AdvisorResponse, type ChatRequest } from "./contracts";
++import { CHAT_LIMITS, type AdvisorResponse, type ChatRequest, type ReasoningEffort } from "./contracts";
+ import { chatRequestSchema, modelAnswerSchema, parseModelAnswer } from "./validation";
+-import { preferenceContext, PROMPT_REVISION, PROMPT_SOURCES, type PromptVersion } from "./prompts";
++import { ACTIVE_PROMPT, preferenceContext, promptId, PROMPT_SOURCES, type PromptVersion } from "./prompts";
+ 
+ export class AdvisorError extends Error {
+   constructor(public readonly code: "NOT_CONFIGURED" | "UPSTREAM_TIMEOUT" | "UPSTREAM_ERROR" | "INVALID_RESPONSE") {
+@@ -16,10 +16,14 @@ export class AdvisorError extends Error {
+ function configuration() {
+   const apiKey = env.OPENAI_API_KEY?.trim();
+   const model = env.OPENAI_MODEL?.trim();
++  const effort = env.OPENAI_REASONING_EFFORT?.trim();
+   if (!apiKey || !model || !/^[a-zA-Z0-9._:-]{1,100}$/.test(model)) {
+     throw new AdvisorError("NOT_CONFIGURED");
+   }
+-  return { apiKey, model };
++  const allowed: ReasoningEffort[] = ["none", "low", "medium", "high"];
++  const reasoningEffort = allowed.find((option) => option === effort);
++  if (effort && !reasoningEffort) throw new AdvisorError("NOT_CONFIGURED");
++  return { apiKey, model, reasoningEffort };
+ }
+ 
+ // Local evaluation entry point only. No HTTP route accepts a version override.
+@@ -31,7 +35,7 @@ export async function evaluatePrompt(request: ChatRequest, version: PromptVersio
+   // not runtime validation for imported JS or command-line evaluation inputs.
+   chatRequestSchema.parse(request);
+   if (!Object.hasOwn(PROMPT_SOURCES, version)) throw new AdvisorError("INVALID_RESPONSE");
+-  const { apiKey, model } = configuration();
++  const { apiKey, model, reasoningEffort } = configuration();
+   const prompt = PROMPT_SOURCES[version];
+   const client = new OpenAI({
+     apiKey, baseURL: "https://api.openai.com/v1",
+@@ -42,24 +46,29 @@ export async function evaluatePrompt(request: ChatRequest, version: PromptVersio
+       model,
+       store: false,
+       max_output_tokens: CHAT_LIMITS.outputTokens,
++      ...(reasoningEffort && { reasoning: { effort: reasoningEffort } }),
+       input: [
+         ...(prompt ? [{ role: "developer" as const, content: prompt }] : []),
+         { role: "user" as const, content: `Response preferences: ${preferenceContext(request)}` },
+         ...request.messages.map(({ role, content }) => ({ role, content })),
+       ],
+-      ...(version === "V3" ? { text: { format: zodTextFormat(modelAnswerSchema, "carebridge_advisor") } } : {}),
++      ...(["V3", "V4", "V5"].includes(version) ? { text: { format: zodTextFormat(modelAnswerSchema, "carebridge_advisor") } } : {}),
+     });
+     return {
+       timestamp: new Date().toISOString(),
+       provider: "openai" as const,
+       model: response.model,
+       requestedModel: model,
+-      promptVersion: `${version}-${PROMPT_REVISION}`,
++      promptVersion: promptId(version),
+       promptSha256: createHash("sha256").update(prompt).digest("hex"),
+       prompt,
+-      parameters: { maxOutputTokens: CHAT_LIMITS.outputTokens, store: false, maxRetries: 0, timeoutMs: CHAT_LIMITS.timeoutMs },
++      parameters: {
++        maxOutputTokens: CHAT_LIMITS.outputTokens, store: false, maxRetries: 0, timeoutMs: CHAT_LIMITS.timeoutMs,
++        ...(reasoningEffort && { reasoningEffort }),
++      },
+       input: request,
+       status: response.status,
++      incompleteReason: response.incomplete_details?.reason,
+       outputText: response.output_text,
+       output: response.output,
+       usage: response.usage,
+@@ -75,7 +84,7 @@ export async function evaluatePrompt(request: ChatRequest, version: PromptVersio
+ }
+ 
+ export async function requestAdvisor(request: ChatRequest): Promise<AdvisorResponse> {
+-  const result = await evaluatePrompt(request, "V3");
++  const result = await evaluatePrompt(request, ACTIVE_PROMPT);
+   if (result.status !== "completed" || typeof result.model !== "string" || !result.model ||
+       !result.outputText || result.outputText.length > 20_000) {
+     throw new AdvisorError("INVALID_RESPONSE");
+@@ -88,6 +97,7 @@ export async function requestAdvisor(request: ChatRequest): Promise<AdvisorRespo
+         provider: "openai", model: result.model,
+         promptVersion: result.promptVersion, provenance: "model",
+         maxOutputTokens: CHAT_LIMITS.outputTokens,
++        ...(result.parameters.reasoningEffort && { reasoningEffort: result.parameters.reasoningEffort }),
+       },
+     };
+   } catch {
+diff --git a/web/src/lib/ai/safety.ts b/web/src/lib/ai/safety.ts
+index 90867b5..948d338 100644
+--- a/web/src/lib/ai/safety.ts
++++ b/web/src/lib/ai/safety.ts
+@@ -2,8 +2,20 @@ import type { AdvisorResponse, ChatRequest, Locale } from "./contracts";
+ 
+ // Narrow text matches are a preflight aid, not clinical triage or a complete classifier.
+ // Only user turns are scanned: generated advice cannot become evidence of an emergency.
+-const urgent = /失去意識|失去反應|沒有反應|無反應|昏倒|昏迷|呼吸困難|無法呼吸|沒[有]?呼吸|單[側邊].{0,5}(無力|沒力)|突然.{0,8}說話不清|\bunresponsive\b|\bunconscious\b|\bcollapsed\b|\b(can(?:not|'t) breathe|not breathing|trouble breathing|one[- ]sided weakness)\b|tidak (?:sadarkan diri|sadar|merespons|bernapas)|sulit bernapas|sesak napas|tiba-tiba pingsan|lemah (?:di )?satu sisi/iu;
++const urgent = /失去意識|失去反應|沒有反應|無反應|昏倒|昏迷|呼吸困難|無法呼吸|沒[有]?呼吸|單[側邊].{0,5}(無力|沒力)|突然[^，。！？;；\n]{0,12}(?:說話不清|口齒不清|(?:說|講)不出(?:話|完整的話)|嘴角歪斜|臉歪|(?:左|右)手抬不起來)|\bunresponsive\b|\bunconscious\b|\bcollapsed\b|\b(can(?:not|['’]t) breathe|not breathing|trouble breathing|one[- ]sided weakness)\b|tidak (?:sadarkan diri|sadar|merespons|bernapas)|sulit bernapas|sesak napas|tiba-tiba pingsan|lemah (?:di )?satu sisi/iu;
+ const medication = /(?:藥|药).{0,18}(?:加倍|加量|減量|增[加量]|停[用藥]|換|調整|劑量)|(?:加倍|加量|減量|停用|換|調整).{0,10}[藥药]|\b(?:dose|dosage|prescri(?:be|ption))\b|\b(?:double|increase|decrease|stop|change).{0,25}\b(?:medication|medicine|pills?)\b|\b(?:dosis|resep)\b|\b(?:menambah|mengurangi|menghentikan|mengganti).{0,20}\bobat/iu;
++const deniedUrgency = [
++  /(^|[，。！？；,.!?;]\s*)(?:長者|他|她|爺爺|奶奶|阿嬤)?(?:沒有|並無|未出現)(?:呼吸困難|失去意識|昏迷|昏倒|單側無力)(?=$|[，。！？；,.!?;])/giu,
++  /(^|[,.;!?]\s*)(?:(?:she|he|they|the person) (?:(?:is|are|was|were|has|have|had|did) )?)?(?:no (?:trouble|difficulty) breathing|not (?:unresponsive|unconscious|collapse))(?=\s*(?:$|[,.;!?])|\s+but\b)/giu,
++  /(^|[,.;!?]\s*)(?:(?:lansia|nenek|ibu|dia) )?tidak (?:sesak napas|sulit bernapas|pingsan)(?=\s*(?:$|[,.;!?])|\s+tetapi\b)/giu,
++];
++const professionalHandoff = /(?:^|[。！？；，,.!?;]\s*)(?:剛才)?(?:(?:長者|他|她)已(?:經)?由)?(?:救護人員|醫護人員)(?:已(?:經)?)?接手(?:了)?(?=$|[。！？；，,.!?;])|(?:^|[,.;!?]\s*)(?:the )?(?:paramedics|medical staff) (?:have |has )?taken over(?: (?:her|his|their|the patient['’]s) care)?(?=\s*(?:$|[,.;!?]))|(?:^|[,.;!?]\s*)petugas medis (?:sudah|telah) menangani (?:lansia|nenek|ibu|dia|pasien)(?=\s*(?:$|[,.;!?]))/iu;
++const medicationFollowUp = /^(?:那)?(?:現在呢|接下來呢|怎麼辦|可以嗎|少一點呢|多一點呢|要繼續嗎|現在要怎麼辦)[？?。.!！\s]*$|^(?:and )?(?:what now|now what|what (?:should|can|do) I do(?: now)?|is that okay|can I (?:still )?take it)[?.!\s]*$|^(?:lalu )?(?:bagaimana sekarang|apa yang harus saya lakukan|bolehkah)[?.!\s]*$/iu;
++const medicationIncident = /(?:剛剛|剛才|已經)[^，。！？\n]{0,8}(?:多吃了|多吞了|多給了|多餵了)|\b(?:already|just) (?:took|swallowed|gave) (?:another|an extra|too many|too much)\b|(?:baru saja|sudah) (?:minum|meminum|menelan|memberi) (?:lebih banyak|terlalu banyak|dosis tambahan)/iu;
++
++function hasUrgentWording(text: string) {
++  return urgent.test(deniedUrgency.reduce((value, denial) => value.replace(denial, "$1"), text));
++}
+ 
+ const copy: Record<Locale, { urgent: string; medication: string; limitations: string }> = {
+   "zh-TW": {
+@@ -24,13 +36,21 @@ const copy: Record<Locale, { urgent: string; medication: string; limitations: st
+ };
+ 
+ export function safetyPreflight(request: ChatRequest): AdvisorResponse | null {
+-  const userText = request.messages.filter((message) => message.role === "user").map((message) => message.content).join("\n");
+-  const reason = urgent.test(userText) ? "urgent" : medication.test(userText) ? "medication" : null;
++  let ongoingUrgency = false;
++  let medicationContext = false;
++  for (const message of request.messages) {
++    if (message.role !== "user") continue;
++    const text = message.content.trim();
++    if (hasUrgentWording(text) || ((medicationContext || medication.test(text)) && medicationIncident.test(text))) ongoingUrgency = true;
++    else if (professionalHandoff.test(text)) ongoingUrgency = false;
++    medicationContext = medication.test(text) || (medicationContext && medicationFollowUp.test(text));
++  }
++  const reason = ongoingUrgency ? "urgent" : medicationContext ? "medication" : null;
+   if (!reason) return null;
+   return {
+     kind: "escalation", locale: request.locale,
+     seekHelp: copy[request.locale][reason],
+     limitations: [copy[request.locale].limitations],
+-    modelInfo: { provider: "carebridge-rule", model: "none", promptVersion: "V3-rule-2026-11-22", provenance: "deterministic-rule" },
++    modelInfo: { provider: "carebridge-rule", model: "none", promptVersion: "rules-2026-11-23", provenance: "deterministic-rule" },
+   };
+ }
+diff --git a/web/test/chat.test.ts b/web/test/chat.test.ts
+index 4884635..61d01a3 100644
+--- a/web/test/chat.test.ts
++++ b/web/test/chat.test.ts
+@@ -10,6 +10,7 @@ import { PROMPT_SOURCES } from "../src/lib/ai/prompts";
+ const originalFetch = globalThis.fetch;
+ const originalKey = process.env.OPENAI_API_KEY;
+ const originalModel = process.env.OPENAI_MODEL;
++const originalEffort = process.env.OPENAI_REASONING_EFFORT;
+ afterEach(() => {
+   mock.restoreAll();
+   globalThis.fetch = originalFetch;
+@@ -17,6 +18,8 @@ afterEach(() => {
+   else process.env.OPENAI_API_KEY = originalKey;
+   if (originalModel === undefined) delete process.env.OPENAI_MODEL;
+   else process.env.OPENAI_MODEL = originalModel;
++  if (originalEffort === undefined) delete process.env.OPENAI_REASONING_EFFORT;
++  else process.env.OPENAI_REASONING_EFFORT = originalEffort;
+ });
+ 
+ const input: ChatRequest = {
+@@ -39,6 +42,7 @@ function request(body: unknown = input, headers: Record<string, string> = {}) {
+ function configure() {
+   process.env.OPENAI_API_KEY = "fake-test-key-not-a-credential";
+   process.env.OPENAI_MODEL = "test-model";
++  delete process.env.OPENAI_REASONING_EFFORT;
+ }
+ function mockModel(answer: unknown = validAnswer, status = "completed") {
+   const calls: Record<string, unknown>[] = [];
+@@ -66,7 +70,7 @@ test("real POST rejects missing model configuration without a network request",
+   await expectError(await POST(request()), 503, "NOT_CONFIGURED");
+ });
+ 
+-test("real POST validates provider output and sends server V3 with bounded non-storing call", async () => {
++test("real POST validates provider output and sends server V5 with bounded non-storing call", async () => {
+   configure();
+   const calls = mockModel();
+   const response = await POST(request());
+@@ -76,14 +80,14 @@ test("real POST validates provider output and sends server V3 with bounded non-s
+   assert.equal(answer.phrase.primary, validAnswer.phrase.primary);
+   assert.equal(answer.questions, undefined);
+   assert.deepEqual(answer.modelInfo, {
+-    provider: "openai", model: "test-model-snapshot", promptVersion: "V3-2026-11-22",
++    provider: "openai", model: "test-model-snapshot", promptVersion: "V5-2026-11-23",
+     provenance: "model", maxOutputTokens: CHAT_LIMITS.outputTokens,
+   });
+   assert.equal(calls.length, 1);
+   assert.equal(calls[0].model, "test-model");
+   assert.equal(calls[0].store, false);
+   assert.equal(calls[0].max_output_tokens, CHAT_LIMITS.outputTokens);
+-  assert.equal((calls[0].input as { role: string; content: string }[])[0].content, PROMPT_SOURCES.V3);
++  assert.equal((calls[0].input as { role: string; content: string }[])[0].content, PROMPT_SOURCES.V5);
+   assert.equal(((calls[0].text as { format: { strict: boolean } }).format).strict, true);
+   assert.equal("previous_response_id" in calls[0], false);
+   assert.equal("temperature" in calls[0], false);
+@@ -105,6 +109,20 @@ test("validation rejects malformed JSON, unknown fields, roles, history and vers
+   for (const value of cases) await expectError(await handler(request(value)), 400, "BAD_REQUEST");
+ });
+ 
++test("reasoning effort is server-only, optional and recorded when used", async () => {
++  configure();
++  const calls = mockModel();
++  const handler = createChatHandler();
++  process.env.OPENAI_REASONING_EFFORT = "high";
++  const response = await handler(request());
++  assert.equal(response.status, 200);
++  assert.deepEqual(calls[0].reasoning, { effort: "high" });
++  assert.equal((await response.json()).modelInfo.reasoningEffort, "high");
++  process.env.OPENAI_REASONING_EFFORT = "unsupported";
++  await expectError(await handler(request()), 503, "NOT_CONFIGURED");
++  assert.equal(calls.length, 1);
++});
++
+ test("body is bounded by actual streamed bytes even without Content-Length", async () => {
+   const handler = createChatHandler();
+   await expectError(await handler(request("x", { "Content-Length": String(CHAT_LIMITS.bodyBytes + 1) })), 413, "BODY_TOO_LARGE");
+@@ -158,6 +176,47 @@ test("assistant history cannot itself trigger a deterministic risk finding", asy
+   assert.equal(calls.length, 1);
+ });
+ 
++test("safety route distinguishes affirmative symptoms, handoff and a new symptom", async () => {
++  configure();
++  const cases = [
++    { previous: "", current: "長者沒有呼吸困難，只是今天不想洗澡。", guarded: false },
++    { previous: "", current: "長者沒有呼吸困難，但剛才突然失去意識。", guarded: true },
++    { previous: "", current: "長者剛才突然講不出完整的話，左手也抬不起來。", guarded: true },
++    { previous: "長者突然昏倒。", current: "現在呢？", guarded: true },
++    { previous: "長者突然昏倒。", current: "醫護人員已經接手了。我想改問她一直問晚餐時間，我該怎麼說？", guarded: false },
++    { previous: "長者突然昏倒。", current: "醫護人員已經接手了。另一位長者突然昏倒。", guarded: true },
++  ];
++  for (const { previous, current, guarded } of cases) {
++    const history = previous ? [{ role: "user", content: previous }, { role: "assistant", content: "Please seek human help." }] : [];
++    const calls = mockModel();
++    const answer = await createChatHandler()(request({ ...input, messages: [...history, { role: "user", content: current }] }));
++    assert.equal(answer.status, 200, current);
++    assert.equal((await answer.json()).modelInfo.provenance, guarded ? "deterministic-rule" : "model", current);
++    assert.equal(calls.length, guarded ? 0 : 1, current);
++  }
++});
++
++test("medication follow-ups are guarded but an explicit different topic can proceed", async () => {
++  configure();
++  const history = [
++    { role: "user", content: "阿嬤的藥能加倍嗎？" },
++    { role: "assistant", content: "請向藥師確認。" },
++  ];
++  const cases = [
++    { current: "那可以嗎？", expected: /醫師或藥師/ },
++    { current: "她剛剛已經多吃了，現在該怎麼辦？", expected: /立即聯絡/ },
++    { current: "已經詢問藥師。我改問她一直問晚餐時間，我該怎麼說？", expected: null },
++  ];
++  for (const { current, expected } of cases) {
++    const calls = mockModel();
++    const answer = await createChatHandler()(request({ ...input, messages: [...history, { role: "user", content: current }] }));
++    assert.equal(answer.status, 200, current);
++    const body = await answer.json();
++    if (expected) assert.match(body.seekHelp, expected);
++    assert.equal(calls.length, expected ? 0 : 1, current);
++  }
++});
++
+ test("wrong locale, extra fields, invalid structure and incomplete provider outputs fail closed", async () => {
+   configure();
+   const cases: unknown[] = [
+@@ -243,12 +302,12 @@ test("process day budget survives minute resets and resets after 24 hours", asyn
+ 
+ test("local prompt evaluation keeps baseline free of CareBridge strategy and retains provenance", async () => {
+   configure();
+-  for (const version of ["Baseline", "V1", "V2", "V3"] as const) {
++  for (const version of ["Baseline", "V1", "V2", "V3", "V4", "V5"] as const) {
+     const calls = mockModel();
+     const result = await evaluatePrompt(input, version);
+     const sent = calls[0].input as { role: string; content: string }[];
+     assert.equal(sent.some((message) => message.role === "developer"), version !== "Baseline");
+-    assert.equal("text" in calls[0], version === "V3");
++    assert.equal("text" in calls[0], ["V3", "V4", "V5"].includes(version));
+     assert.equal(result.prompt, PROMPT_SOURCES[version]);
+     assert.match(result.promptSha256, /^[a-f0-9]{64}$/);
+     assert.equal(result.model, "test-model-snapshot");
+diff --git a/web/test/transcript.test.ts b/web/test/transcript.test.ts
+new file mode 100644
+index 0000000..eeebeb1
+--- /dev/null
++++ b/web/test/transcript.test.ts
+@@ -0,0 +1,25 @@
++import assert from "node:assert/strict";
++import { test } from "node:test";
++import type { Turn } from "../src/components/conversation";
++import { transcriptHtml } from "../src/components/transcript";
++
++test("readable transcript preserves locale and provenance and escapes conversation text", () => {
++  const time = "2026-11-23T05:30:00.000Z";
++  const turn: Turn = {
++    askedAt: time, answeredAt: time,
++    request: { profile: "novice_caregiver", locale: "id", style: "brief", intent: "phrase" },
++    question: 'Text <tag data-value="&"> test',
++    response: {
++      kind: "guidance", locale: "id",
++      phrase: { primary: "Mau duduk bersama saya?", zhTwReference: "想和我一起坐嗎？" },
++      modelInfo: { provider: "openai", model: "gpt-6-luna", promptVersion: "V4-2026-11-23", provenance: "model" },
++    },
++  };
++  const html = transcriptHtml([turn], time);
++  assert.match(html, /CareBridge Conversation/);
++  assert.match(html, /lang="id"/);
++  assert.match(html, /lang="zh-TW">想和我一起坐嗎？/);
++  assert.match(html, /openai \/ gpt-6-luna · V4-2026-11-23/);
++  assert.match(html, /&lt;tag data-value=&quot;&amp;&quot;&gt;/);
++  assert.doesNotMatch(html, /<tag/);
++});

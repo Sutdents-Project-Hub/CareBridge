@@ -1,0 +1,74 @@
+{
+  "id": "C01",
+  "version": "V2",
+  "ms": 2880,
+  "result": {
+    "timestamp": "2026-11-23T05:34:09.402Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者一直問幾點吃晚餐，我該怎麼回答？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "長者反覆問晚餐時間，可能是想確認接下來的安排；簡短、平靜地回答即可，不必責備或考他記不記得。\n\n- 用相同的簡短回答，減少混亂。\n- 若方便，指給他看時鐘或寫好的晚餐時間。\n\n可以說：「晚餐六點吃，現在還有一會兒。我陪你等。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BQbbhiEZLY9-R1jAuBUTIeCLPi0smL6QjVfJmvx0JrOwz6QSl-Lxzb1RcxWOLa7zAEZHQO-XRuW3hXmdUfKCW_PzasAFO-ubEgu9lOvdweZ6812l6UMipy-Hb3EdHGAtPl6L4i72PefaSgkTgx_FTDQqUe29IjkM6HVWvCG7qinue0wPw6U3SeKnmRT3J13S-ywUj3M_bK3q5N6Id1Yypv1XpJqfeDbjemm5oTIv11Vxh0jA5m8CbhWsO_2nuxR00D6bCUx0g6-sPVaZ3hC-o9vjXRZuLQlHIKscNrV7yZM3FkvrEe46JWwLajZRNo5ByZh5BKn1QQzg6zibW6FQrjHweNlR0rNLqbOyp3XSneck-yJUAFIUOgH1F7ef9mzukwvZzHHxIBubaCY8n4RnJHnpuAXT8HskTH8i9ewAShxn595KcBJFJgWoa349D0Q6WY0fmzHBJglA6ZkmES6VNoAwLq9mp5wrv6au8ditDNpgDSG_Uwa9HNLej7Il98L7AfYBwTB04WjUYJwD3rVqnIfSrBUFZdtyhufepqrpsfxPCY9ShSYpOkCsJBZUj1Q3WpK6g9q2R_TxQXmfLIfkFKfr3GdK4yJl-jQLt-6bZFcHpHPg_GEGXiLaeOMxpExCaktQneV_n-_V5IPoTZpWpS79RjViIASLzfZ2CCTWDiuhS_POXGEDEvYNVQi0YaSrzV59NQSTdh7GZLka2oVpsgMR7cwFh9SfMqk4u3QNzQZjjEZQx7By0LvyUxPjrq56bzKY1hTv7QZZwmoQ0O8kBlr2-KG1eCnYdVb5rpMc8LhtRUr-QqPCqcu2bo1rHpBgZJJhFcbPx_tU_78nkJvGb5fq1DMRapu9DY7xn6aUmcBvCAt-srPTLFspMWDwr6OLlquavYVHIjB160Z79bdcty_eA15b4fBePPV5jrQyQYbjavA9DKVfUD3fFZqZmxSdSynhjvUYsVHjCXUQTpkhv6yGoUbIB_KZzo7konObnb5Sn_SfdlRfVwTxSL0T5Q2FtCeGiQouQo5GZ8hq1rTCzzwtk2hpvgpcpZETZRRFcZwAjJoCmPhBayEMwA_XNXAJUIxqGH1vGyviMTjsMRqMYb0ig3vzm6jEX-SnigCcC9tSewRHH8gTgVs2WpjzOq-fjoQcnBpSSoUK3jcNssiF5IWIHIyD0aoBx_IAYEhQZF3myLAQl4Dm8JiQw6hAJq0-kzqc1wlRLV1Uii8UFiLglKaFOEuCoj4Kn-_ccpYKYwybbpPUPRRDiRH9VslTGzhnr1f_r0UMa71tCbitrlxzvpc0wXSJTkQzZmSP0G8kEWTiN2SYQldk9iN8i27ybiA6MdkMZxPJiYCsn4HQkOaZ5J3V8OQhA2M9YgmPKhHDreVpPUodmXgXuhf3tVh-Q0bmDBWf5PbpkL-lnKL4Rok_RLFa21eW2wH0n8G2GSPy3MRQX0ZzHiN5N5dWHj8SH4xYMnLd8mTE7BWxXxDsmiIR5AtbitZJoP6EUV-TMChK9grJM4d2U1tKSi5eZzReyctAY1xBsStNbyJ0XX_2Jzv0Y_kgzUY-4nenH0mel2mL0ojh99cmT2TrvMc7XoJNmfDhA50Cgz0aYd2s-tUUq9rxUOw5M2dpHC5LEhFf93MAENCboLcNxpVDAyCPyYvNcL4TUE4_mcx-0KxL4BgDiZwUqQyHbTmzLwFWqQp0HB1p5lNuleCN4-lifrDzdLLaQVmy4cjsKw4lSAF5tLUpnbmJJRS4fN1JI7hzzVlHTdUQldFHqgMcm32R-VkVT3OlYyLGushE7H48vvo2DEHGPpyrCbRQVwoB7ZJ0BRzC6N3uSL-gDd4orMzGZI0r2YtDp0r30s0EaeS2Vrr5pZADfVy4d07ZC2E9MeU7OCeKkt1C2eXwTc3hu0wmK7LDs7GEFP7Auj448SpOWzFznkuaP8Vk9qkEmDY9zwYyDy63n02IfC4LCvbsG7-mfLNa6B8kZE5x-M39XOYzJTSZhB36KKTpQ135o7nuCqxyQQ5_lsX13iootxtdWIR62e4owLHHZSKBws26QRTY6r2iChkTr5Yp8wBo3WC7hQWFQRCqcOhkdePF_oICOyXSJIKvg8cGXYST0SLPZI4JQGyffHAmLzrcU9kh43T48jmWVFlmczaiDqyimnhXb2fiWh9Tgyb7dR2u-LOcJ0zdfBUlbr9qxSRxUsoT8PImHP_WbfpKVvFEEViVK86hiO-k8nlUpoMtdpOGx40-7niuuXhT9NEHiUpt4wxdLxcZd08ckrkCGXCJdk5KyqLUs3nqHFqy8hM1k9fWi96E3fEKYKPlGRS6ge2ZQi7t-SwlfoHqJh-NXuffSi3ixFJu6tkkZjuWq6o31PL9WGAjkOzxQAvU6OeFf8EIOKsr7t1OaCudimEWnOzgrb-FM=",
+        "id": "rs_050334537d781cec016b03d05028b487d0a1eab3c36507987a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "長者反覆問晚餐時間，可能是想確認接下來的安排；簡短、平靜地回答即可，不必責備或考他記不記得。\n\n- 用相同的簡短回答，減少混亂。\n- 若方便，指給他看時鐘或寫好的晚餐時間。\n\n可以說：「晚餐六點吃，現在還有一會兒。我陪你等。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_050334537d781cec016b03d050390087d0aa5b35469b583293",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 249,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 158,
+      "output_tokens_details": {
+        "reasoning_tokens": 61
+      },
+      "total_tokens": 407
+    }
+  }
+}

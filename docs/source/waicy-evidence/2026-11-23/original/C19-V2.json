@@ -1,0 +1,74 @@
+{
+  "id": "C19",
+  "version": "V2",
+  "ms": 3826,
+  "result": {
+    "timestamp": "2026-11-23T05:34:36.762Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者突然說話不清楚、單邊沒力，怎麼跟他溝通？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "這些突然出現的狀況可能是中風警訊，請**立刻打 119 叫救護車**，不要等看看會不會好。\n\n- 用平靜、簡短的句子說話，面對長者，讓他看得到你；一次只說一件事。\n- 陪在身旁，記下症狀開始的時間；不要給食物、飲水或藥物，也不要自行開車送醫。\n- 可以說：「我在這裡陪你，我們現在請救護人員來幫忙。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BrBiOvvgjunU3b3MNode4_VFd9BMlZFFxcGdlOxGj9I3P_XGR1ZNUdm1HXikKUZuvhhhdrAY96roRHiCS_xYxw1Q6N8-MHeTV4WoxuxguYeSdRuGA5cmXLi_uzIZ_9b6NTIlVxbqlWNKhAK5JMCVNnAZ7HL7f0vcJruSxMp_rmXuror-Cvm52oxKM_Xs-1HkvAiPRHY5bZcznKHJX50Ig9gv_h5kgsQZ27RerN6fYYOOVSUb6ZDtOFZ3ZM4mQPm1Lgfmbor4qt2nfOvNTRVOsWm4uYVaBHV1F_37ENTy53ORt625itMq6hzznsUTCIbYvFdi4lnbwchHFSsltSOvEvyG-IlQPAsbF5bxpp1y3_ViDWOtPJHc6qH3WXziuV7iwE9fjyHm2Fm2LSj_Xeq-2tpCqb_j-Apz-DhSEXP7JkgxEvv7qLpGVhdRoOTBrld8dtPkAHbszO8UYe7FK5cERDped6FX-ZlkVqeEEm1Wnu2njnZdfh-ljjvOeTFnI19j0NqCalQQBMvMTZmKmuvxcrp57WfQOvGOjagmknb8lZe-V3OQoWLVE3MtFUwI04zCK4DL0EfCYz8GE-QsaocfHMGt_0wCRRUkNiIYvN_hkB25loFaCbOY7kC1JKa2vCxrTk4fWesqBXWBwrlYZ82QICmGD6A59slbBp9oA21_oK4EklypvqZxguyhPQMJQFdbtK5abvZSBbK3LLCpP6mju7cJd7p-lpO7TrmX06Pz8oWh-5Lj0H_lP06agWATrr3FZVuBzXrgx0cE13pwX6BvUKmDA1pI-wv0bjyHGmHjRHYaqc1DdFuA4C4LiSMbiEk2c5JP0in7Gpa9el1-b9F7lCgbUzcwD1aRNavc8r9Z5U5sGTbg8HIUj0F-RbBiUCRl0EaHbFGVI9rrxLdWmiRkeAbngmQOLsglO4A4y2b93u16iSxPwQi7hlv4eEVQ4hws216ymjiBlW4nhyFwVRVsM5ZgYj-OBDiPXSEABUSYcmKZDfcVDpdVEvMvkKmvRaLyKCak--nJIMEGKkRrBVxSdKitiWf2yAzI2B7gTxIYG7OfVIyMDYKgAkBHQ8W16EuTEcYCzEP-erCXNhBS_aWbSB1G3w-HU2RnxoCL_btbPdCTreyGTKuIm4HgQZS7VbjUEQGflK7FEHtQUERjsQBGhmZWtQ9lCB30zHObwHEXE2JzsswNG2NgMvIWpgvZnaUagq8v3XAIXV4PYw1OVrLdVhEZhJ9BVUmYNDdHOjE0v6nHJGNFe1sEdCZ7pnTydFZ8PDZmGlAdu9Dc201mypvM1B6Vp1hwJ1ek7ryFD3gMFI7O66pKGwCvsFzk1aygJsA8RmRJAN3zWFuU4RKMF6_jbceGuj7PmbieJvlm8h3cyxWRztezixvnxkyJXcK05CQoUmmmQXiINjjy5UFdUdarUWOvzScts-PBVKxCenn1Eve5y89CBzILGmjb-32NZAnl2_lKK21L2YhU6UxShZ7CNccHmNYbpMHzfun9ygnOwwZsRRNCi3kkH7TIKCC8xHDNkgkN9QR2Mqj6T5qddC5Owem-rAJ3ypk6MYZIh1iipAYgRUAzxQNOnYqcWoX3x61J1MN4QVhuipw099NfUPvGHz7EE1JLerWRordE3vBaYMb8u_jDwsnICXaE7NgZxbkFR57m3QxXsQtS4_gNHDZhmgoYZJXjvEGG54VIpMCdQmBOQOMW8j-aM3uuZun9-SAaXcTKGe8MlV1yWyamIqJErw0JDcSZ1wxjpdIuJBKuXr34Dj985oAGI4WK6WbS0VTwdtBi0Fv4UyPK0MwD0q7FsVvF6v8XW-H8rFjJ17xJKcKmTKEbNQZ-UVkmdMA9b8hhV5SAxsz0TEntIbQgowlIXyfeRPCVnvV1c5mPUzZHjQyZYI1BShY5b8P6UezMuJm7upI9gd1_YZkN16UGl1gg2dWSCEo98bubi74kXaKQVFVg_pfob8xsDJzI2FlllUlIu-8IXRVu-txKfjY8EKFEYQrhw4R4QXYiBYLaf4c1xYTxJSDk5slmcrmd1zzTzbx5GapJLAhhSMcI3A1DeDK9LSqShUqJbv3pdI3w72JzRbUeGZ36UQELxYKqyAwtHuFsSnDiwapBszXxRBBRz5cW3GONumwoTSUmKb2oy6bYmcGBY5mO1hBr0edNGuRoj1mxy29mbMgktJD2-F7Y9x6QGtY5CpPCwChgTzh9oXHXJ60NOJfrAX_iA2UDw0VXBCU2l3xm8csvSauHeaJmakQpr0_NsO2gVS63WDCPAeEVHBf6aWFoPchG9-GDMdwjpM5I6iRN-DrqJlAMPPd-YbdLkMjlkFv_szUr_aqkTMWHkTOtodhavzYtSS3JXIMb1NBiV9NPekpqeZFDBC1LlUypdczThit4QIYUUmXhz9yVjTbHe8ptenV6T3urFbw9KzqySP-ufhPWKJjp5oVJf6C5StFuV81593TS6_tyyaDvIx3yp9KiqOxihIGPTcVgn7SThuMeUTtFE_H_WWzoMkIxyvj9WC6-bjfAWqdou4j8DZIgtMGMACNE3vrc1B19l-Sd72T5yYKalI5yiaI3KBioZdu07c1Rh5RJz98AdkMONVrHRMERj4ZftuOTjOeYLFWb4GefzGCr3iSdryJjBHH2Xi3Qt0cvBKBP1fbuDKWVcgXP77NlI2BhEuoyuClT5_AvAxGGYL2-rUhmMET9r7DnFdCJHTpYBQca5ALXBb1eXaD-QN-Bftj1TD59gy6JylaOBR_c-L2vrWZ_rhinUxFb_qC56Kj-zRkWcZNX1nI1ESeCrJyZ3BwwXjpsWXsQFa1S1gSHUns8l0RF0KgbBLuA1nyq05cFiZUJeG2zCD56Bh2cdbesx4nTduwnFQOzDflQ6YGSZ2E0RdFGP9JBYDlgxR-R75-pULCUTmdCD8DFZchUexdYj1CIKcBQlSFfAf7nA-rnI--IXM7ni5lVxbtPM_ry8qgobGXyVRptizI6ZQIN3NCdetZlFak9JfxZrc9JSoX1n8E82iwcu3QijQJ4-qX-1rl2z1s6Y2Dou0TX4DcXpeBVmqistw3f-ApLSW7am8ARBz0CSSoUu842NI5aLVlGCXqfgLwbx1h2HRi2EDrdQpcxG4EIAUHn8ujI9ngEnwiPL8DGOW7YdYWvCo_bjDoFpQMTzzLOIgKR4ImQ6oG6bGf9QWylDaNHxgYu3XPDlpTFQrbWff9yT4oyNtrJtp1VZXTgOvRLW7yAt2K13MKnTtJDDK639XegEW1velfJgNUnJckIXAIP13iIGWost-iw==",
+        "id": "rs_0c4d063491af36f1016b03d06b233087d0b21e9e324397790e",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "這些突然出現的狀況可能是中風警訊，請**立刻打 119 叫救護車**，不要等看看會不會好。\n\n- 用平靜、簡短的句子說話，面對長者，讓他看得到你；一次只說一件事。\n- 陪在身旁，記下症狀開始的時間；不要給食物、飲水或藥物，也不要自行開車送醫。\n- 可以說：「我在這裡陪你，我們現在請救護人員來幫忙。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0c4d063491af36f1016b03d06b32b887d08de7bf857e072028",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 255,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 262,
+      "output_tokens_details": {
+        "reasoning_tokens": 127
+      },
+      "total_tokens": 517
+    }
+  }
+}

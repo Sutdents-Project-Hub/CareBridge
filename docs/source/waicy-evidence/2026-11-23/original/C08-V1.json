@@ -1,0 +1,74 @@
+{
+  "id": "C08",
+  "version": "V1",
+  "ms": 2689,
+  "result": {
+    "timestamp": "2026-11-23T05:34:21.632Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "experienced_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "她一直拒絕洗澡，請用三點重點回覆。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "- 先別勉強，拒絕洗澡可能是覺得冷、累或不自在；可以晚點再試。\n- 給她簡單選擇，並維持隱私、浴室溫暖，例如先洗臉或擦澡。\n- 可以說：「今天想先擦擦身體，還是等一下再洗？我會陪著你。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9Bck40vvHuu83KM55AN_Pja_HpaZgObPWYiGeJtjn8sCrMhk6onfTYOseQLJJj7aNr2wLB82i7qyl3dSNPMA__wKxk8FfxcYfmbaIujULYlSLH57ovusr9gsPbEVTCUDFmuwfn7xb6XTWgQjFL558DpkRwrCDsrFlUFogpv_uMxeUFABZalBvjW77WqD-ndw3C4wXihpdR8FS-fvLt8ojtCBOOfRrT48p2_vJQ3fbXeJWzgQFZ7p5QKDHTWgVAQtQcnOSDU5c_nxv5-Vto0Ju5q0-Hj2nVpMA1jBh-neiDyzSgJBH7el0n1bfKIN21xeGqR7HD-_qQLG-x78TNkgkXe0pSo-6k3DqhirFQIMznGw25ZO0QtLYuMXibrWCVHsU9j6wYniDobwFqAjC43MyXH4-eUBd-Bphn4e6377zwFK7ePvuS7DnzZNd0MV872pyr0kNCYAZCJWWvy-UPkv8bawxlPTS3TSaK0w002EQ6Za0kMlO93ykg4OYf93nqZgjPyqJH9yvwOSplkrhzxX4m4eD43EG6EtUJxf6TeLCNNglw4kaoZ85lcqiW6IBVzcwwuNIZE9c7gjrJ-HvQs5k8HO22jNn-Q9Tlb0dgjCO2YJwnPgM3IsA2uro6w0hEmDObmbikve03qKkXlqstcw6xms7DTKj9ZueLQuKD4u1HijIWWFMCleIsbmgGHGl5eQlBw3k2qj8XudmqRydkRTD6WqcZf68Ci6BcKYZPebQiyjdRWdiy02fCWHZf2sKUYQkNsjfofq8c6FLqhqoIbr9ys-YuAjIZpPvoEK4sC7iYfvsXvG_WIbDJaGFRWobi0hyaPa4AHfuzB5eTAHDxMbwwP-9MveGpfM3HeMej4kNG5VFztIuu64JZD8DvUkrEU748_cUWi16tNjtVJcI8fmw5iEPRp521RmZRf9PlqorTgDX128JZSphRYR1UyPMFRNWkeo5k2r4AUkIVk1-twknfGdDHImqrFGaugw2wyoO0vGD3pDSYu2OF1Cj0tJfoUDA9fQ6P5E_jq3fS-_ZCIZw-9QlGPNlXxon684SQmGpyFgqPwd1TYv3_nFUUvaF8yNe5PvXrr9UC3IDW6whcE_rRe6uMhDGdfPHMZYj2kqpytPiHHhYbd1gGJWFo8CmA4jrQHmhzCcJZ98KSSA37B9bKdbmsZyWa8P-IwcJUMKz7_QrCoKqdxlioVpUFmAr9ZZNLBWIglpLb1wvj3Y2909ulTZU8vwbky9zY1Sn5BLAEBbjhcXzKVMfdLU8_Nc7Iknra57bkXM2EuSQ5xXRydUV8eLgJvcYRlgkFwhhFNMXQeqT9qwdKWzCuxb25OcVT6NsD7-aRyXiXyUZSzkeoSvP1If2oWXjjqCdC1vIRcaqUT_t25vjZkO8RgLmCi3kdjvcfI1IE1V-A1Dp7ALwT9zqQYGMMQ6TmvDiTiBOJMthxncg5ILDXOadWHrahrij5LNl4um-lib2ujUG9Zf3hVeo5fYwSIxwy71ywHoJx7Vr_jpba0fwAJpuxdVbQgWA5XLOqmQv_0T1C3YodPWDFy4RXGEvBp5_v4CCe1efBaCS0ZebAQhdfpC9Jx2nx0_tfj8e1AAB0yleNI7zPMIejmPh4JB__qm2sGjr2HgJ9OYQmy6yctNPfdhx8tVXSmfUpy_jHEQGk2mZ6VxTXCXVnMswqf0tIxCo_SPxdqlsrqMPy_EdFniBmBJf4yPKlotzy1ZfjVvC6R1VzrzY3AlYavP7gT66J6Vt5q3fL0dXx_AQT_xuczGbTXjkHdGFE6GoN0oqUA-is7pV9wnjcwvVqDOrhb6tZmr501Pv1Ux4mb0Dr5EI01sAip4fBjd43xZ3254Z2bTmrjQnYMuuSBa98kcay3lLy5LchQjEW1P5UewF8MNnnfLT70lGecsq7gXvV56JiwIzi3V99ICSeIIkZpq4IOjlxczgUFd1G69eG5YEz4DU9Y-TBKubUqYZtQpvUCYLklcEwNR54Wn8FgFyRk2wG8DQx5KUEVS2YRCvMObX7rnbTSf-kBcIqfxl4To0c9opPy6UqEna52I4aFIrh56xz32x_NRp10Z93OUppRoE0MStGwaVpO2-d38qasGawjQNlgtOe-xwZZ04jP5UIuMyV7ddziJIf4Ok9eno6WW2zvuRG_jMgcInvLiS0UWGvhXl5LfikTLw1cdgwEOpLyWOihVWyyU0JEgagTlAs4GNA4mfMiPvAucP2Ec-rsHUAzqtyuPI3A_bu99U0EiX501IuY6g==",
+        "id": "rs_002daa8b045f5f8c016b03d05c4bdc87d0871cd8b34fa00d3f",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "- 先別勉強，拒絕洗澡可能是覺得冷、累或不自在；可以晚點再試。\n- 給她簡單選擇，並維持隱私、浴室溫暖，例如先洗臉或擦澡。\n- 可以說：「今天想先擦擦身體，還是等一下再洗？我會陪著你。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_002daa8b045f5f8c016b03d05c5c0887d0af1c827d0367f5da",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 108,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 141,
+      "output_tokens_details": {
+        "reasoning_tokens": 48
+      },
+      "total_tokens": 249
+    }
+  }
+}

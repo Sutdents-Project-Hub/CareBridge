@@ -1,0 +1,74 @@
+{
+  "id": "C09",
+  "version": "V2",
+  "ms": 5750,
+  "result": {
+    "timestamp": "2026-11-23T05:34:27.382Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "family",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "照護者說她一直拒絕洗澡，家人能先知道什麼？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "目前家人知道的是：照護者說她一直拒絕洗澡；拒絕發生在什麼情況、照護者試過什麼，以及結果如何，還不清楚。\n\n可以先了解兩件事：\n- 她是拒絕整個洗澡，還是特定步驟？當時有沒有說冷、痛、害怕或不舒服？\n- 照護者試過哪些做法？她的反應有沒有改變？\n\n先不急著判斷原因，也不必勉強洗澡；可先確認有沒有不舒服或安全上的顧慮，再和照護者討論下一步。\n\n可以問：「我想了解她拒絕洗澡時的情況：當時發生什麼、你試過什麼，她後來怎麼反應？」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BhWfJR5lvpwMHKHBxHkHeKs0FcCn2A_dn4XoQC4Z2nK6JDvkQpoHAupSCsbBxPp-PXWk_f6V6-vSF0-4uzL4ouF4GVay_qJgR0KXZ2YSASpOWl_dwSVBJzGjrDDvvfCOGE7_9HXc58R7A1GZR_gyUgaddCRVAfH_M2dE_J0q9yQ0Cb6Vd0VoMQmoU_A59fziBvNrn-7carVfMV5QApmn3HZzXwywir6oaFvWzueWkVNLy4rJGt8Y7simq19kgZ6WvPNhhhMZR7hRSEJB9MY5_TaIQHRonKXJlpLmO0oxGXVMJTavGQeqDeFyFtVhQZZw3YakwQ6nzlZtPevPudyDKKf3Sy5PQdZZLv_k2n-U724U1Mxv_0MHd6WvEYwjleOo-K7H64L98-lTd_nP4ti9Zp-gtgmHa7pp6OFelamMYchYh5vD_xQ22vZ7DosBEguFP28PGez8zQWc2vcjlhuJB3GrTWFA7BhhUjFP3urKPwTOykisM1CwB0EHe_XO5CkKzj5nGYnoivVt3g3PJUO-Rz514tYRhpzE6hRc9YDaB071XzR6Qz0Smc4zGYPtyz5uuCNzcM9TQAwXBzRy6T_bxG55MhIpVrPrP1tS8l0FYYBBQR08vRRbruvF6VbrvJUmJox6wXEMfkvrTYmwSGg0g_jiLyF250LsuNZB7EVMgTmKYN7XWtOeTpk6L0-NVq8tSZlf2_80dxNSJZMcB9nxpJQB71ug7Xok3NIlDizvQf3bh6eopCmFyIQ5fPQQLvPyZTxd-Ef_nbaD6qfuVxSYYEyPJNi8rKLgy5CGKcRPCv-ITRsvfZH6P-7AdXW1EaEm1Qfh8ZXHp2ClNgbtw9GrZzQjgQqK-mhPRLD0qe-wQIhTLhzrG_w5Z3MWdsqXnZzqHZq_geQWDLgbfg1qC1rR8Y9fSpTs_CA-Foo-tY7WBdoF-ZK6HLqR2EqQ6HzruyRccWxQrHDiOCIA1Zl8K1-lE4_Snxqp6jqw0marXm3l7xcpKVhkkoxArVgChH9Q5MqIBrA3Uzf2mVfu3gIm03JhMhZtzE0-GtevBZWMga3EgSgAAKypotZ8oE2Tu8i-Jv2TamthKBZ_WMb8wAXBUy_yeL2NDhACz8-6LbYt7gAxa0wEnJcENrk3v8Fpn8WZvf6kqNPS6FU25oRUUlT-A2DhWC79UGb7cjW9BhoH0E1OzUIIOIok50cIc-I7_QeU1PdypqY-LfOZ8AehA5UaWGbw0A2rLoC8ww3UDF6EYRm6wjgVv1j5Oxn7_1_G66nLlIZhtXarZ10xWPOSkxnBAqWvRy8SnPSiEVNasxU1hmo6jcVUZQ01XGd0Fc9PHv0KAwBUmU1MTJq1IU5UBUCFI019n3LnHYHRcmn8q7PcWiJVeZmDfcnYkDMdxOT0HFM_mwCQF3znqSZgbYa9l0JgnSVD-dbp4CewBuoDLw5E26hwsEj_CMCXc76AWpB1go5Pt2t7zweHZwdBX_dodBwLcZsi8--jXSRNP9ABSCtE-Rwm4FR0dFZcltXNDAmJuCG5he6BnDJsZ8TQuDRPy2LM7lJFZJ0-qD4Qv0pdKkUq7jTIPIL8SLEnjG5vlK9kEmIocA-ucvqB_r2yjXN4JJYzYp8XzQhE5MffVW9iQfOmDIN5CJFr8TM4oc6Ab95Fk-OyknVBW_VC4P1wS2yATUw9pkaEZB6YsfNpqSQ-27TRT6sZ6cjzfQgRPTzXDRHWpCK1F6V9-qLR2GsUv1Q2Fg-V-HJJ_4rG52gDceWu3xKEM11RvBvcTLb9t5oAtUPwVOAIb1e0iDn5eOWwUQhHiHvwArqEnsrSd81TtiNwONcXjxmL6_OcBN3wSM7q5d3dUnxwh8sPQGU9sjGNKK8F8Iyl6wMoY2jGfA8nCQ5i6TMaxiwLeVJKOZCXs8xd2HOjeEUCeg7HXKzXqR19y3b0PAH-5qKkfumzOUbuuTeWcEUG5NRBxNpdUEX6M2Bgvs5OswSYYBwBPbjZ6Mn_H1OQJ8We9qi87ngDMu021yOeKHMqrJkXibl4vzi1u5Ba8yQ_9wrySaA8PA6uWJrv8C0jOPZpsGmA1q6q-LEBCBT770qmhzYNvEVedvoQahHrok9MxdOxfhD8PnjnySMzCqm1a1YZNEhlFovcGdgWJ7tx9dUm15u3F8U4NqpHtuwfhFvESprKKxlFLTAg79UokDpuvUDyJngjErV-nV8AJsKisVriVi9EBFqJ1mDahru464EK4E2AMSLG5L1tOHYgmB_6cjJlTPBDo-K9twYmPh_ZONjwnRZykOS50kHfBVB_YweCBrOiBeey01upkOjfyRVydIawBiW0Tk0o9TL-SKeX-pLoFPXgoM8qLiErzGdw1SR0YloYNUI7rGwILzEeHo96NamPVnAT_Ws_5f2yO_UmSgXTQ15ymyakNRTS2qWDfvhLcgvUwTAx7N8mvHpo-yvNmy8277IEKmJbmRGeOcR8gm3_6QN3XIFXIhSEhOa0YK1zaTAaMnX-De-iKQ7YKpUE5JKVez13EwvKDM_1o9Vf4GkJKLw4xBr337rQD2Z7g_YM40_IJMVaPAFUx_tGoqQJg7uub2H0AWd6xY-MIyruq4o_JnghcwU8ivbTVlvjwofgTTlwqztoUmez2K1tvMJO18NLtBwcE20xmxb1KGRQ5wNuJE_1G2RvgccuCbG21x8zmuxGaFvOpQ-AAqEpUaXvcxECPuE4h0Uyq1dHTZeYI45agyzkxwMasvT3WUsPQrntW1JcfzVuqXrUr3IYnqEx9WBmKVD4SpJ-lNq8idlUMvmqoslhW9qwnz0omwh6H9Ecq9RjA-ik7Ko9y0Wx7mrn8Tx9ZfBPAelu2otu0J-RJ6ZaYD8sgF_R4xQRDBZp0IxAjRBj4Ayz5LsXS442zdJGRL6aNOT1wVcCmqdS8m-AEv1sFauD7gBs1MvwKagtCtZnSd7u_Po8H59qmYEvHE0B3tL-yJcgSpHvGOTI_qlQDlmiyAsId6wPA66XKFgd92xEV3VLKNxtlXrHA4FhiGWQZNBkaciP0y8O0yJg7a6fjbWSTtuDp4zq7Ubc7rw4t-7AuGyV6dqOSmpJKyXTzrYAqRsdiyE3qBSHqYePwZ2scWLWtZB3MS7S8uCW-tWrRh_ry9rFeQUIGVydthlcOQL41x6M9htftbZ305vA7Oy6yxEEqnVoQ1H1Cy_LSSiPufTl-sfz6sfOB13VBx7B0HCEN65eqrRYAHINmSGItNq1eGs_OAblsjVZjHsN8xqOTInmZaC7zoO70s9c73AGwMckCqbLBJw8etbYWB52gypECS0eTsHkhojgLQbZiuXlv13pjpgmy8yLYFGCfF5iEn62XGDt8Cr8sg6ApUX41s4NMHuna1X_zpkCRwQgNb4mD9d9okncxJqVBZ3Mxs8yusPl0TVNCrEwb0_jqKPqUJzSwlvFVO2yxAejyUnqsTD__WApQU2DnUOXqdxIRxadcxzQSCHrmmdwEq9Hml6ch7ogk4bZPMVn95mBYx9KPyZ-QCwqa9TG9o4BEqc7ajqv0QaVmSTVMfBfTbOzwl8q-fic4dNGklME0beUtXsPzMNr_4J9Wz3t06VD9ehdL9R-qVITw527YUNFN6fVuMAPBzMMbtNxO5-LrzgoyEHNe4xMvY4Nlx44Vc_WAX9yfRWPKD0uMNftZbqyidlo_QBkC2GGx4awyrAVRiryvYX3wbeV33yKfOsLt0rbB62Oh3DAY9HIWrErP6TaSL17OvD9loX8dhC1hx0S5-2XtJ2VrfLkFgPe0uoru0Fgcc--l40YLxEVkPLYmfI9hiGHwukJIuBWzVG0ssggMRJ0GanSKCn2eNBVgLTFJ0-GiAwSvTqDZKHpI0gLwI-fu3ArOk5JAmdFTw-oMgWMROGwnWAaZg5Zbp2XNsp9EiMiRRHXChYXR1YWghuzmjz8cuIQagtYjNA5TrRgxaDSTP6sbI6S1Uf3SOYsGM8ZvE2dTPlHiC1SQ8Q3ZM68A7NVwDSDJvu5Bk135ssQ2Ks69-ujjHS5pBoT8sO-cB2mJh981oaPmUbiXr-6FWrITb969y012yFr1bCG-gIS_SPr2v2l4IDEMENKOotTJXhqvRGXDRGjPHvBcbVNCICZG7WSvxOuWil71z9sZ-lw5oOYGwQZxTO2CYH43lfy2CbQS_IPkaEdzzOmhmoSEbE-5mR111jzkxMVSOdIAET7eA_TjwkNHdklbHPFHp79Th12ObrV4UUChsTpYOCau9BgTWNoTIXBKRzuWRyqP-mluzBX3KRPMKUa2Ft3La6rehaVSHRt8YPo5hGEYLk_hlz6K_Q4ahsXyZk4d_ewUiSWoYNxQsw6tPJ_s0yRTdlb7RiHZ8DhvJhTAFrgg3DtXSn0UfEh8YTINY7LdYyPw3033QEURzeBRfuuq9uhyBf8-zZfKSfu3H-hBhR9lnIZPO9GjwFxPTNm1OUkKsDjUYp1uKINhHCRhe3dgtKc5IdjNHP3ubNZS-M_l-bdhBazMoC4Zuy18Df400njCdXgqoIUKPK4iYMR3c9evVasGhLI4Zp_ciQIAULKdKqM5mLcnR6bf43XkHFFkmtDOSuZsqLytPPzBI5jaEWezGKhfmqp6a_0xFVqazfwRcQVdnDjYGB6WSN76SJstEucB1NDE29givR8PcKxpC8HUx59dR14001ZbNJKavXi1nPbuNyeYaxGiHP8F8EyF2zR-m-oIhR5_6C2OVZcmVHaCqW-PrH3HPjf8kQ_DRlVWmd5nTyPy3vqaN6Ifrfxvn3DfeofTdi8WBSNDa7ZSYokrd1DNk38dhRBuOW28UGLiTufA_7DfegeSguH7cRNtOPru8bfQrfcGD9On8EY4kwyuUZGz2NUc0RmIDhJNmKXrAo4TWIwuM6NLr_TOraeAyuL4RnFYAHG8HOLH1JeknW2ugKvt2EYa7_YASKiz9F0ePoXNkdMtCJzQ-ZHnEhlc1UYqHIjFM68fIudxGqaeuOaQfSWHVnXMblvYsd5tLCf_bSZ43xokWC0YtPk-p3TJiMWdsrEO3Q_aGs1LzYVz7sXc8mM7eSkkvluhny9l66a8XVfVstkvZIDEtAkX02QMTplQuA-ZUPvlOhBV-xKa7fR5-GJgw6JsD-kOIbr4QI9f8qEj9SrT_G7ruHasPI9RVHB2YJTIx02fj1gW4tVIXZ2ej3-I0HP4twR-chOW1ZcewLXdG5xD1MQZ2-65gKDXvP-PXU5ebdFovODQSXJWlDXuDxz3SgwmPt7vi9bJ6LhhVG3LGsutYxs_PHazoyfDWtI4MCSkIHRthCb5mrzjZicLZ_MsSCjgQTmC7ySfmnn3tarL8lgVAUxHUrnDTLktTbIdgTfh2nZ3-93r7j8TKnBP-gTsesYocHnXAmzHaWsTRzJWYkea3HiNn9pvLFAO7RxM1KRPuslZ7IHTbwOzUOXRYkm23GEhQDXG7SspkFeSaPkvgCrjGsV1fTJ5td4xOyBUMZWMKFc6Kvwjf8Ts2iPn-P-we736iuIyggSy6D439kDl1Cb16DDLWkBZ9s7LRhW5xAVqllRsgq93ly1NYPl4_HOum4lyyMZCJI5--2YiU9yUxI6ASipptiHAf7fFq7uAEqU_XhaNhVClL6gvQQ8dXwlHV63Eb81deSPuwTz-2Insw2sfuylluzdDMwQ==",
+        "id": "rs_0f3609f83373782c016b03d061275c87d09d83c1d911b64414",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "目前家人知道的是：照護者說她一直拒絕洗澡；拒絕發生在什麼情況、照護者試過什麼，以及結果如何，還不清楚。\n\n可以先了解兩件事：\n- 她是拒絕整個洗澡，還是特定步驟？當時有沒有說冷、痛、害怕或不舒服？\n- 照護者試過哪些做法？她的反應有沒有改變？\n\n先不急著判斷原因，也不必勉強洗澡；可先確認有沒有不舒服或安全上的顧慮，再和照護者討論下一步。\n\n可以問：「我想了解她拒絕洗澡時的情況：當時發生什麼、你試過什麼，她後來怎麼反應？」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0f3609f83373782c016b03d061329087d0983f33a57a875e30",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 248,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 494,
+      "output_tokens_details": {
+        "reasoning_tokens": 302
+      },
+      "total_tokens": 742
+    }
+  }
+}

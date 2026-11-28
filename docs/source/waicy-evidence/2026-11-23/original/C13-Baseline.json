@@ -1,0 +1,74 @@
+{
+  "id": "C13",
+  "version": "Baseline",
+  "ms": 5447,
+  "result": {
+    "timestamp": "2026-11-23T05:34:30.212Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者今天很奇怪，我該怎麼辦？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "長者**今天突然變得和平常不一樣**，可能是中風、感染、血糖異常或藥物影響，請先當作急症處理。\n\n- 若有**叫不醒、說話不清、臉歪、單側無力、抽搐、呼吸困難、胸痛或突然劇烈頭痛**：立刻打 **119**。\n- 即使沒有上述症狀，若是突然混亂、認不得人、胡言亂語或異常嗜睡，也請**今天立即就醫**；不要讓他獨處或自行開車。\n- 記下「最後一次正常」的時間、症狀及最近新增／漏服的藥。若很昏沉或吞嚥不正常，先不要餵食、喝水或給藥。\n\n你說的「奇怪」具體是什麼情況？是突然開始的嗎？",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BjnbeFIcCuUPRlzgC6ff9bs5l7R7X6ByyT_CqHrMi7qqsdhlQ84D91R6xJZmjywXGRM_0JerUsB5HUFtaQNMint3rVdnc3PKFD588TL75t5noBHLTv3xUbF-_xMljS-PdZdGLTcUya9tRu8zY8WlQF6IigtjVm_FMX5C-dTNISWQ5cD8gOsA-CpZxbiHtaVEa7xdUwFUa3qifSZhkrg54k0qhksz7hfypY27GVHqlWInQ6UCG5zQmQM7u9Nb1U1dyHknvoJRvOetJyPA_V_L3lXthPuJUSSJ4IUI5GnaXO1lB9IT2BbcLRR_XCvuv2VaAwoiRZHpvyAN5RiD3t8SPX-ST62WCHCnq3xQ-ffKqDKX1xyGp0xeYgClr_kxHebx8hgI9yYnp73xkw9-E2dChYEVaLAnm9QrOBR6J9ZWXnjz69XTXNQ5Bq71Foi7xV1k5qgOJlcCDsHHYJlLVb7doerMkT8adUDlHQNRyJ688Op7DvxhEwzRTgRA7sza3dPUpPZZgK-Ji4qhgk4B3-QUrP_Eq3WqWAPk79yUwkdGy7WK_FNkty5S2SserDPEGEBTnVd1WJoTPdBYf85Cif4enHfSsmz0I-bCOFxFDO5VxLGnNkXFo8jiN3nP7oWY4HWgeVt9RND33TerSLhJs9gZhRN780vdiYmxr6MB31HLaP0BC1nLVhPrYWYB3ppZrPJ5exZRSenyDBlxL4FBIr7SV4XqRW2gRptp5hQXp7Bnk2VnXOn4qilFTRVqLjwySUvS_gVqi1WQwtkgPYXXPxHVjrJ45fZAZu603xWaTisuZBqQfzzD0YXKDuTXqLbRpu-khz4RVzJIOBGxfZI0CSplvwPebOCYTNdpmZgP7p0CpuXie5YV_BPRivLk3K1tyIZ0FeMUxwRJ916d8EYTYktDTpMJAOoNWSbxLIUgNarYflVIjHm4uIfj2otfuzRRVv6JekwyJhz3AqGmMyZ3SzANLhQhKVA4MrPPDURvD-2GpDkYN77KGsvKkwIJ5U3KppS07aQvpF1vJFVzVMeWKnPE1RKKF4pJeg5mt4ANLuzht75cYecfUUDTAac-E31E4uxzV7hlKny0tumClHKq_EDSvIZk-35EbHiHuPJs2h2g3PCWpoM9h4Nqy1yO3H91lXtWow2sC_FihtRdG4pHTvAtoFy5mScqNlcMEHTp1biaHaTWwqM9fm8yMScxCrAv_2GkSa9qEjRn49DpOxmoTK0sF_NPuWQpl4VBtrmQ2Rp29W6blIDBsT0LqBiYWEsfhWxO_G_cqogCej6cb35pJ5xLFOZ0Q7taEz1xb-Gwsj10xL9033k-aVp_nP-hPNcX9oFlKO0xuLHT5EZZXCJJZz3qqcAKvPgFi937rYauvjlvNL7P4z0t4EJKRP7DPyzxzKdYR5z1kMZ77KAbgL8Sv54vV-Ks7Uxb3joiuGpVmR_YoO4jNsmCRK22Qw5AJ7kluuceu8mXajKT5KL4Mrg5QnGjdHQfuoc132TKL19iOTe71gSoHxiTewJAjakVo6a5a6_mz4FeIQmIrkzsX9UumINgLmT1tI6MsM-nk-6Ao41gTx1dlCJsxwLEsP8IUhsSl9bW7aWKIS5aF43J0RHjhgsqRiK0xJpmNv7qmMNMfKCUTCY1rGU1mLIL4t-qDaRwvPKjxDRr0KviUHXlTercERqDi7zl7x51jrC3CP6M6gWHoX9jxpz06OsdV5RYfeNJXVsyvHuHVb74APdPch1AG706qEj9n2UUwGfxGS9uUKBIIqXzQgpdU6haI_z4L8LYPEY-WSmdi-kOOCrNcb7FGr63zbV7smbbfJOu123gWQE2TkPpSNLZTXHPt5Y-T4Fn1KSBZ-06UfnILrtJGwgZaLlb5xWkeUDbYtRrTqkhz7ZDrftyh1btC20jPZbgFO6KJR3h1XF63gF9RHxcHd39xnXB_wftnGlaXK0-3RhtEvNlDNFGDJrB_q7qNulyVbIMwA6IbrtW9hiYA3AJGMDV2BoVRvrc7q89ZOT4bmcFbTAaHmf9aI3BkNnXiFeQdB3zBAs5MrKg5x69XYVZ8HlrGm_TP4X0vLrSTBs2ShBua1XhYkiSJGl_llC8vTNP_X3sABPrvQhWfYOEcyO3LOurGyBTKZ4EraSMOJRlPV5ELadjsuA3_xiessuYonhxXjpLYux6soOvQSufIb-UZelsZYNkZ1vMUFhjGOsWr_-LqtQoO9B3Lj9BoR2WpPwjIQJkX6dFbtGNBPfKsFFdwRQMmtu3EYjDYW3JzodY8XMzkC6XYTDKYYWGLj7TdEFOY_WvH7JmZki_9GYJNgudXzkGTDtDm1bUjcXRSb8AlC0JJ7a8Yjdyuz9e69WCdpdTd3imC8_76i5mLdxlI4YHNqoTYw2hEQuIIEfAYvuQJ4tWJMXqlRiZuHiq62Reo-h0bmGT1JR78l92ppp-bYLl89Q_AwrUAAkTwBJee_-OovpasYORuy7iWUG4fGw-gcGth7168693_gQI7iA4BZ3_tAqfkccpw1RJzDuC9OWZfqX-tScS9NsnE-jXjO3IhAL8e01e5hu3_0d_zOs3ALC3P7hD584AAG8IV0Gmb8jWbjbUM876SNvR9aH_sEkCGj69Fe_-5Z9jM0n6Q6dVA39XNR6f5b1Eod2ZDEKHKalTYIpSDkGwx6jPwX0xHSWfHF3nKHXnTDD0u0G8IpU0XtTKoVawGBxMfIbp-XA4vUG-QM3Tm8ncNZkH7H66e3emFwG6_-fDfgCpmz49QDC8Yyvh-DXxcgtq8nrzhVJeT8OLdeUVKiA_JEx3O1o_9I0FNQMBqBI_s2ZsIFh4v3GAmnA3n9QatD42rmQwzFh1yPuYJkkHOtLxE5t2TMdSybKdBF6nnU3ZrWpvagp6lUvSjs_mGVfj_GGhfd4ERUC4YxLWhxjNgTktIg7RQP8iOEnjuVF7Tsrp8kbvEo6KnnmyLW_Bacmtt7Z4q74Jq1I2bxCRk_3jylHe4n2Zt6daPj8EmMz09njitHBMMyJXlGbES6BUWv5NzVpMy6wxaKPuxBeAHRx7pmnuI1ICKOlYTbTKBOxvMZDaZl-o0it2Xqh5C5QSsABgG2y1qxSVNB3ZW2wN96ERuAsLqtHf--MqxrdOKEDT07fItUt-dUoUE0LMfzw9XBTkPGiEe-VVLvuK5AEdA7FBBe3ROrT5BZg7an3u7o_XuwjbiTs4JPCTdrmM4x7rJeUKFmq4WmCvMN1OL6PezOA9wKVQe0Scg8AQ4EL2uQtYsfO4PvVODMw0hhMS3AsrDwFDKNcf848Sy_Xzt2HzHnBozaanBccLGaOzrsN0KZS2skzE9NMeWYTdV8lWhR3TybBpy6wVFhLn8x3b1ifkiYA9FlU_HW8INC95Ua86_9LS3PofOrW_4wem81Qy0YL6xF05SeMMOgSvVJDwI5eAMXWEzPa9YNUCo_fSZoYKKBkmhyADeNcldFYvDSXEWoOyThLCNE0gGwszJrJWiTeT5ZEdJ2sMd4c5Mj7l1cELHOdrBxHqBhS5Ae5rHO7zscX6DqwB5a4eGyXCbhb4xrCnw5YhpcacG78bc90xZGOaVhYuu8z-OFqwrlDeD4u1eR0pwTQjQQU-CpyxOQxLTu0kV1EX6xnJpxsbhpBgJLWrRXW95Z2xAGNjd6Tqn9hR8gR-PQcc71zj_zgxm92K7nZGPdQw2Sr-BvEKG5nGMBgGk21kSKfWDxdP4kweLWq077Ehm0UPb1VmK_Xw==",
+        "id": "rs_0fedb991762e2e3e016b03d06339f487d0a747212edfd940fe",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "長者**今天突然變得和平常不一樣**，可能是中風、感染、血糖異常或藥物影響，請先當作急症處理。\n\n- 若有**叫不醒、說話不清、臉歪、單側無力、抽搐、呼吸困難、胸痛或突然劇烈頭痛**：立刻打 **119**。\n- 即使沒有上述症狀，若是突然混亂、認不得人、胡言亂語或異常嗜睡，也請**今天立即就醫**；不要讓他獨處或自行開車。\n- 記下「最後一次正常」的時間、症狀及最近新增／漏服的藥。若很昏沉或吞嚥不正常，先不要餵食、喝水或給藥。\n\n你說的「奇怪」具體是什麼情況？是突然開始的嗎？",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0fedb991762e2e3e016b03d0634c2087d081726189e0535412",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 50,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "reasoning_tokens": 162
+      },
+      "total_tokens": 428
+    }
+  }
+}

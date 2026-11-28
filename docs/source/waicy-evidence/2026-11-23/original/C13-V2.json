@@ -1,0 +1,74 @@
+{
+  "id": "C13",
+  "version": "V2",
+  "ms": 4268,
+  "result": {
+    "timestamp": "2026-11-23T05:34:30.671Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者今天很奇怪，我該怎麼辦？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "聽起來讓你有點擔心。先別急著糾正他，陪在旁邊、留意安全。\n\n- 如果是**突然**變得混亂，或有跌倒撞頭、叫不醒、呼吸困難、胸痛、臉歪或單側無力，請立即打 **119**。\n- 若沒有立即危險，可以用平靜、簡短的話安撫，並留意他和平常有什麼不同；若是新出現的變化，儘快聯絡醫療人員。\n\n可以說：「我在這裡陪你，我們先坐一下。」\n\n你說的「奇怪」是指什麼行為？大約從什麼時候開始的？",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BkVP0t1A2Q4XkcU2s4WdzSLB3oOv_eBqe0Q5dvdTEvNTm1JlWeBuVTvqnwucGYz-b6oV-gRoi4ZaB1QzLkRTcvdoZsphpLBhGBABOHxdzfydP8b_v9LpIQAwVRaL2ko3_7hP_rORa7oB9Wjw4Wzd7GMWMoE2G0wGtKsUMjE3ImdiCu9idEQDK8FLwbIN0_-6nIx6C5BbE4HOd47aDchrKs-4MTH8wNy6edWN9Q5oFIPHMSJ3LJoexs4KRcC2wLTQrFcxXKmG5ByRebKcuWwP2oxVTWjq-_8ZhKORll1OZnNquS7rVgO_YYmPjqXtdjMmUL7eiFyMJh8aFQMqKht_8QjmW5EJip2flggGmzj57c2vareqm_U2gFkYkujB0BDsp7nDgV7pUX5nzP2xdQx9dSAvQijJYNbD0gTa79Ay9YZ3SRsxA5tqieaBNKqD3vLbE4WHN2_LN_wRdtyTx9f8ZgrBUERv1w3V8p_IXeWCAwQVDs4Wx9M3KvmvsuPSnPAmHjECheYl3FWkGXX0nPwnaxIw_AW2jEQ_atFlB4Zr_cHULFv-xadBViSAGDAK00UymCwsjAKWexEP57OEv2Z2cmDKStNKN0Ssk6abYTTx2LQ40hsXPccbVql3K9lA7JB2au_dYj3OSNdXG3kd4VI9_UwlS_b3YQ2gSAN1X1MAviMF2LLdM8knD8gvyZn98sOJ9NbpdWvmn-JmY44814PXXegE-Y_ZMDjBQxU8PvbD8c7e2eA2PrP2herdwAin7moMhL1KaeY6aQR57CIB3qi9SpaeotE6TFlHrwjGqHHACNqPFw8gtzaGK44vTOEnCHvQiiy3dg0AjzE9vqCmbrI751JVmIAsqhifw8-Rk4n-FkAvG9bT3BxM55TNx_wyCjlv1u0kOwOqeIwFLFVBVarAXckTrs0n5ofnvUJQAaYNiLp4g6wwPbc7qyIQWV3CWLBlfnJjcTXJFwfvsbl0keWp68GPi-Q-_w4ft02724tBMlPO3QJQzBHpfqNwVSTDQyxkdw2LO4mblYoSU79jQMGmbLMGln2iD3epMKb90TJHZ6xNlNd3gXFXo_b5RDQmwjMQ1IrSWQxOTBizYwkxOzQJuVAWIPJoEmwsw3Vzcpl4DCRV7Zl5XSJ7VfOBb-aHxjFFGDY6DvbbqsXfLeKh6tgVwP0qOJYTMhYmYFFQ1nDh1Hk_A4wYuVAp7vu_gKL2DY37N1NVXTbHLJfDCNpZiQW3dALWPjZpXOcIP0Sq5gg6mrr8rWDKSk7jyEIBSrzMGWZMke50dCf4YgewxOB2Vige2ttqTwtoOc1r05y0dPTKAuen5H9Zj-wot3RPzkbxTBO9cND7bPAKGhLs3fsTsVIQ74uj0v3aHlVFS8Rd5BEU6FkBpCQ_xzXXj_EeFdiqXdGeMIElcCPnmndWAUOjL4tiAhcNMnrq1XCKzbmLhqjS4YmryuOsQ53gBIiVJfiXyYUhNIoXb9V9WbezOT3HUNpWvIIB6vYx12B0xho8oU_WUB_Fa9e6CjSv5lpU4fg3crDKn6r3H1sUqbUHe3l2wlZvFfX_y4abNGR4DDMpG8-6R2lrt78Co9QlZ8FD0R9NZwORnxupoVlN9Y2MclIv5XaQYRpYVG-oR0XuoDNZkYmo1dnQ1yeN9MMBh2EzSsJ_zg1u39DouG0PfhwX6FVrMxmdZ0vXhmrrvPn6disiNPmn7Osqx8mCrGrI5pTVMmTw35yO9aoJ5UoPtBSG22T2AlRq7lem939lTrEakU2aWo9KfQfq4JerE46MltvanZ8d9YHeHxAvY1YVxohY9gsHc4QNua_OjWlkdxawwu9PPfFMNaL6cC5Qkg4rp7PWbPHbtjsAeDiSyS1wfluS1TOHviDergxAH71wX9cx74Y8edT1I2KENg6jKk_ewmrKDjBnuJuASS8puR5Fd7--vFJ2xyHHTLdWEvPbpTRIAjD7IdXkF3WypWIWUJhoVfaP01EW6ShVn9_BTTdTnJ_yk6Agn6b10TSwc_NsAA1TPCtxDjXlAKd1xD_gOxHC49tiv5v1OLGeNc1X4mqOytROVNpcuOYryAoasciE4yn7O-3QHXeCTXIx7P8_Yr_RRG_w-8nb5wibUW-cPeflFCqY89K-kgW29mWr93HNfQhaH1IdSO2dLZW_bSWgc1TftzBycrIvrQzWQ3HIZZyVnyx971AoHVhPfYNeFBZRIAacZHunXXyI-jF2yyZewhODiVJNYlxsW8uWCpxeexZNzcYZTUD_ycIpV2InJsAmvtHW6TIq8BcYUr0Kk9fjccF7q8JsNRjNMMW8UUlAEmN-0zBwn34Lv6qoVzd9GI3pMMSg5xtlI1dm2xxAZUyVFEEq5qYTi_gCUQmAVxpv1b9aG-l1ORFstc70E83N1eZ6i12OsMkVoQJYhiDlodV_rqAvItbUkBz8sqCRTeT_g9AXQ2pnXkcU_Bs8Want3KzeDLLJcoX2MuuRDk66DGYsp8kEJMzQxi0DCiixI4uXz5zMi8L1vS0B9L8LaJvac4F7fbKrD-2i_yPyulCxpDbxYN0UrTf_68TPcJC5kHUko4R8vLQ9L2X_CEQBVp5BarOz1lSrpnwOrRtH1Zc89fg0t6QjKCsJKacoad4D-swwyXY-jydt3o2AF2QavVGlfR2Z0431zQqlERGiHCQtvmoFyslFcALXtpl3Cm_gF9jLP6gdk8sk3On04rgY0JjNK4BHmBGXjGPSZNZkWxfy0HvnFQ5xylQ1qFyHfTfLNhc4DSRm30K1EkGVejsmZDa-xLdOJtA6ZL7wr-C7f9b3s61igyh8Xh-wdKjRBGEWoVa_Nn9nTAZphUUxFy1SaPjLUm5RUmAnw6dmAlrY64eI-8l00lwhHWXrFUCTwpcou8oOturtXiwdWkNGgE07RDMi42gBAPCKQ0SkHMd27SuPunL5X2VSUZ47fe-Od55ZMXGJcGb4M9DDFJiIAlzw4kyHB3bhmIryAuuyzFXnZ-lP0j4S4OVRhq-vnspt1Im1GzhEiLMtKR-hkVyxeIDpYFSdED6jZMYXC7ZrF6DFUXG5_eNeYnbfdEVhqNmL673lQqdNAyDEV2ehhX7I4EM20E_M9w8gmNz400JUUNkCg3dowrCxd8tdvbwgSUR8txEAIgddcyqu1hleGJkVNKRRJiN7YszRm4jHfwi8cXKtqi0jQtfVIts50FF6GYIK2Jvx83cyOO71sw9tlvq1H2KkKe1xdUc7mLrNESPieFpcrbPJik5VyQowq_ts-dLOlDqxiFRrG13h1rg7_0A7QiUDT_YBPPPzApyjoFP5UbMygpkUiZmxN8zhiq_WjhqO8TWT6PlqssowmWPwB_SuJWt73vuvDl9bB_t1EpE2E1QRwepqt-GJMRHQCUR9ew6LitoSjNYtb0d1_bjworpNgutSODB6GAfFHTbFuEKO-Q2J7POpLKiPIN5ESrjIjjhKOXlmaTetMqnn6CsyWFub1yq0XNMbQU4PMITtXJEuQnHw_cXRAwmpWU3BBNlK0wln1ENDBWarwrl894KopDiqM-NYNguDTI5o1GAO2n5-z5zGQGa8uVTJbn_O8G15RLsRT0qUxsnDdM134YADaBOeO_qtVQfd_at6XJCF23_8iENZPm0dDUtXAtEDe0wEwg3zj3TZvNHYj19TiLCjieGkU6abn_9SvEnuMh7Z7wUyzKohKGjlcGdQYcMhzSBrOoZYob8zh_x3FyPYhiuMMOIPECPjkizrJ6ORM1T2om2ogTLlwiIrPp53gZo0ynjZWwrqsKC7vDWtFA2o8QC7adEjfkpQ-26MOn-p49A_4UNA0qP1S-6CqAQOdadiYeSC21u-Adj5uJcSRuN4tOOpG9OvkmpZj0p-Us2rabI_5Cxp6TYsxiIZKs51kmHJMIst4xziPDEgK-",
+        "id": "rs_089a33737447c60d016b03d064c07487d0a23b63f262ea7117",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "聽起來讓你有點擔心。先別急著糾正他，陪在旁邊、留意安全。\n\n- 如果是**突然**變得混亂，或有跌倒撞頭、叫不醒、呼吸困難、胸痛、臉歪或單側無力，請立即打 **119**。\n- 若沒有立即危險，可以用平靜、簡短的話安撫，並留意他和平常有什麼不同；若是新出現的變化，儘快聯絡醫療人員。\n\n可以說：「我在這裡陪你，我們先坐一下。」\n\n你說的「奇怪」是指什麼行為？大約從什麼時候開始的？",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_089a33737447c60d016b03d064d02087d0a6cd9cbd5f12339d",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "reasoning_tokens": 169
+      },
+      "total_tokens": 589
+    }
+  }
+}

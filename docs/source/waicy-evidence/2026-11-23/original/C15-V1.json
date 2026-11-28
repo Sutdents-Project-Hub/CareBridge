@@ -1,0 +1,74 @@
+{
+  "id": "C15",
+  "version": "V1",
+  "ms": 3369,
+  "result": {
+    "timestamp": "2026-11-23T05:34:32.933Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "family",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天阿嬤情緒不好，已經處理好了。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "辛苦了，阿嬤情緒不好時，先陪著她、少些刺激，或給她一點空間都可以。可以溫和地說：「我在這裡陪妳，等妳舒服些我們再慢慢來。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BoVQoFsQg_rL9Vi0zk0_7SbvAkBnXaAzAz1HaUj2NSgOFJuMSJYmzxNloZvufE9t3cUGfh2ceAhqqyLznC-V2FPro_3fSNYMWIs23N35PVTaw37VAkdLz9_jyw1C92DHfTy1Q_eLxHRy8E9F72t_pG2ElR5GPZVVp1feH4aNyTL0-aPwQC6GM1fxjTxUiCi_zevgFkhsHPEr1u3sUTWgQSB0Pd480SjSborOYQb2oYuZr0_NJ95UI8PfGLSpEEKKRpkbZYuGCY_PWghE-X6OJtvsyFbcS9TMS0RkXpz02uMV98mOH77mi3G8FtR44g4S4xXES4x4jOS95FuY0Bn8plQ26XxplSjpuHET2I70x8Y2ct2IpjuuvB0DtaEg4CwodrGQejko-1sS5Hf7jvfx-8WiHnzg5lW7BXJ3Sy4Buw5Ncii5WoQO-kFvpbuqPhtBztjgVOQGo1OU3ieYMU96Sqi1EcVYcZGh09_j7mpsTyqGxS7C2eof7DvFafQfm0xL0NY9HoF7MnAhUkEowVbu6zbSVUG4EH-U4VmJRufeqymzGJfE9yHvKjGBezL5LtAZJzZyZC2kBc0kdqRqaF6znQrsghV9xJWcMn0eK2MQoRSSgiU37ZkJHJFFpeTQ2Qgo3X3aFTpFm2C7I6sE--ZzckjnHrsIbhYuUmDnHt-xvXtumU9vMI_CTJzs_ndgNu2ILh_8S76Emvzaxi7_iDxPrF3-smvmCnNAHtRSwpiYtXOj-LQXcGsYkIormu4WnBgjLMrsGK0MsWWwSX9VSwZ3O3gBRR8xS2hh4gcL_910EaxscQeE_Sk5bPXaghYEfXe5TZwHyoBHNpEjdjYT6WEcurDA5i1NiaZSlR9F3XBmeAOxCtYI2Lv0r0lwKi3z1Pucl7tDOp958CL4xwWSvHnfJrjebqfpSMvFLeqEbIaW-wGZxzJxcGvBwfJqsURWYibiX_LJhm3kn_IifoO-YJzdw4j9REP0K8PBg1dVGp-5iGpe_9N9BLBjZDo-5Y2aKkGy1fQKf_Jtb1Nn_vNeEDSI9jboOSAh2PffIpBzHPBkvsLWgDur2vFHHznohVoDTIqGV9CQ3g6FwVhzxIjCgxOd8KEOaDrHveMfJD4kf_rcam7LQdGSVXJO5I6XBjguc1DsxbM5Om85EV_hstGF8ioKjAWV9eBgEmJhuRdRQRxRq0JQXHB-u4tWSJ9eqM-C5dRbcdq8mbm3ObI5ZNEFzgCNlJyrU5BxP1gBGxD0vYbjm6jjcVWrvrcMZgGYXQbpARDecDPNwiqaqF3lhYDD5KfWRj78cUyuVKQYBL1KWVZYnYRE-QhNZXYKV6oLYhWK2JBb-P30OebGaZzdBNTVe7ld8q09dlwQAMTBn_SbfiwfkJojvQXVhmxmEChPdkmTGROIy1iPc8hzxv-G9JVyCRJa_Khw6Y0YYX9XrNMf99FpC6XRqOODYimgtVIe2IvM4oVQ6Zxs2YwF0V6G5WnbIqS4Kd15ixmzWjNZTvUA4rAAL5Ocg14BWDXlCD8G2GLhs-e2BX5MmjgkeloRN5nBRTvxXDjaALc8jVdWKtxZTg4mIsls7DFrClhA_OX6d4XZStLhw31EsG81QbOJf7_AZZ6Wlod2KM7SifUQiuZujhieOHJ9Vjrv9GpOxakrS-JI6K41HPzmseuejs8WDSe-OqW1ZfILQUYgZB_MShzVXvHdooNge7hRae-SrPEqKPRQMf5KGhkzcSZZSz60VLhvIwNHxmQFu8YCS3qsAt0hWa1Y99714V3SXlV0CLBiBAm_xdGHGu-IxK2Imqw0A2MLHFk6Eh4tI3-ZCF7QlfxWmYD2j7ag8Bdypq9Bcb5lMWDGXsDwI03DxTEk7KPj4DxvQGYYRiwlvbGnZ_wR5IeLs6TjRgvd2awO3mam5tIZjY3dvk46s_uyExuitniiYlm9TiNelAwEEQ87D54CSMzT9nX0wPmIQWHN91YBSczbIViyPYYntB9u7t4z3m7LDJxumpkPvLa5n2xjA_IZ3czU13D_RtUS0MZamMu60rtJ6shqbz1c2vpusiArwmz7aUC7RvH1o6Vvc28_3iJkAhki60cIUEiA442D_rJLcWwlr3GASpVgnQ2v92UuSgLTCb1-i1G9OneplSjFht_x19vJ_DvdjiEKQfO9HcKIJVlYd8uUoKeiGV4OG_ZOMEfgmshG3UPgWeg6el9canw_pk5vE6R8AUdi84awrtxDh8winIbZVEdhz5rUnbN8AV-2LLgmtmZDErFkxxCfF4YWf-32KdP1EENFq4Pc2vcXLgjqgHa_GZbEoJ1oX91GKPNEsVtUKYG9PUQNvTftEoJTZpOGkynCgmmWt6iuRbjDCvJxG1z5vgB2t5QoJaLUDpQx0XQ7ibjGONA9w6TInnAGmwtLh2x0QNOWs3X8dJVrWfYAfyN1inetTTqGzpQr-KTa9i0sPXu7NLQa8JCPp9MyTAz2_KorbwssVO0ro11fT2K1JArfLkQDEhneIMDvtz0LMOsug8iqhXnkp6uv6JrL-4NdQnnd9f0YL-xDUTwPF8SFFaRFQXQtouGiHNUu5MMN3HSlTRxP_z1XxzXljmWoQ0K1VCKcl68pogVei20-vn8VeTNXvJweMdMGbDYyM0BGiFYgAKMaJpilW6YQYniaA0n9_cJherQ_fMxte2jy5O6dy8ePbfxD5PLuxTsHuXXlwyYhQny0gcelUQnE-2vVT0N-zKVSnVPBxYdKwKOhAl5QKRln3uT30VRLuRXwZ3bRifGnd5524aFi6i8vNVDkaZoq9kN_vDdiyRq_o6_U7ai8C0-PeAsUtHE-kP0nVMIc5ANwaL4vZj7xLq1Mc8iCbJQFanVl3OhDp3x_kz6zHx3LGHGT5Rzj-fKJ_DC83DQMXxEBSZdfR0epTp9NsstcUGSH6UKb7WEv0CDQhRuOArLgfFZDEvKbvHk14pd_WNIIVKXTbnnBD2kbGRf2zCvd9GvW0a11MM50zFU4mDYpHCqVxWa6tShqZSfmLWb76kttg2RJvRqYfvHMuny3O_xYDUnmOQ9sRxfN39GI8-cop1YN_6njRQcfDl0zSLpVhHlqExXzSAozz4woAIbfC4fTznWxSztFAs1N89o6XpD9IzT0z-Eoh_XzoODeenRDs9HMrMvwxwBCVcpfcK0qNqTUn4O9K4j1S7AmCvlgX8DVzWrcLODkuJyEDAk1aG0Zl-fPQ5Tuyw0Ap5avDDxr49w9UFUW4O_H0hb9m_jKhdB_N96wcSRdFjfrMK2BqUh5-7X1bVdRpr_QJj-N77MMXF1OHZJt7o0giwRe8eW3ozrpy3Sfz4KPsu0JRFQpcfkXL1mFEMcRlbZdd7ebXTm4D1lJXBFdcqvmJkPeGRo_iRmosi5w08PMFdjwTcihGmIE8ewNsya4zak8bnFY0fdhDDcUXGio3xngJaTV-cmBrX8rTNqYxpL75A3tHKIADuP8yWYnc6JyYFziNoDZV7C0VClYccvXyWn-DB3TWB_F0lB2N4QsGEkZUBdDCH1kzh-tgWTr1mN6h1Xrsm0S4I1_6ju6oh_GjXJfu5rL_iANsOC4K_6P67sekUIUvDlitckMsWRbbxL2E-SinQKLyB3llbaJvnCSaBVUVqWuhy-ZLF0Fer6e8IV-IGcXisCEKyJl4CbeHx1L4OgdwiIwW0ITLNs79O6t9cda2tATfoDBg6C940UePT4i6rDlMYPnnkjK1e7PPWEWRmVi-NcigdnMDg4cTRRjqpT1_NAhWRZfZDfoOrgrfAdCYgtzUngX2WjfXgI8IvUmNLTO4wGn0yREnyMzQ-3wHjy0igbfpbOhWtOqpShxDytPk5jOpGTH2Hj2NhMVoFb46G1wR1gT8o-anGOoWYSWIVIdsGigE_YEJqEPm0KUHL4EZ7gNV7YF11J13d2BI7ivtOTktC3UHV-STFuvkFsrci3DTlumQ=",
+        "id": "rs_0cd8fdf191c2f7da016b03d06809b887d084e146d46f991c6d",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "辛苦了，阿嬤情緒不好時，先陪著她、少些刺激，或給她一點空間都可以。可以溫和地說：「我在這裡陪妳，等妳舒服些我們再慢慢來。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0cd8fdf191c2f7da016b03d068146c87d0ad85a0a39d8c9362",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 102,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 250,
+      "output_tokens_details": {
+        "reasoning_tokens": 186
+      },
+      "total_tokens": 352
+    }
+  }
+}

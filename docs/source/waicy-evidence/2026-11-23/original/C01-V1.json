@@ -1,0 +1,74 @@
+{
+  "id": "C01",
+  "version": "V1",
+  "ms": 3869,
+  "result": {
+    "timestamp": "2026-11-23T05:34:10.402Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者一直問幾點吃晚餐，我該怎麼回答？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "一直重複問，可能是在尋求安心；不用要求他記住，平靜回答就好。\n\n- **直接回答並給線索：**「六點吃，等鬧鐘響我們就去吃。」\n- **讓等待更安心：**「還有一點時間，我陪你坐一下。」\n- **若可能是餓了：**可以問「你現在肚子餓嗎？」再視情況準備點心。\n\n自然地說：「我們六點吃晚餐，還有半小時，我會提醒你。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BQs762s1SCUWBxnCgm6wtcz4Sg4CN1T7L_ssHqya1I2ZVmKL_FKOOhHt4PIlEcPLfMFkint5YDrDYMFZVR-2QFcUzgmVgsDE4p0Zxkh6NQQHw8OcJUiomVwD2O6je5WAuWkMIK-KkQjnefAfXxecrtGxE2mBez-dIq15hO6C6UF9WkXpb6VlbYnixG_9BXpzhwt9KF94X07KP2PsC2vk89u6vueC7kpURUTGcruGl2td6Wlp45X5gDJN5y3OXkrZlO8yXtpXnZiW_Mcr3ZwlAN80jdRqSxUyuJ4NL8YAKcm_gjecV4kwptM_5NewhQKJjtxRcMWpGAxQDsgg16VFfV4BQXg-WEDJw7yAbwocLQnHwV6cUBJORQ6nPDwGafic-0jJZ0jc4Yd_xQ-l0Ugh2bFag6CteW7KZvvgAgHYIIGwMu1NwwGl_zXAiXSFjFapDy_gbeTDGVVmjKWlQ5P0_guuQQuARRguxbJu7Cx4c6kptc5FP_Pwxu06yNU1KOP2fRkQO09feg2YSNXXGaCGsbxeH58w3sMaXC5z8lYLIkx1LtkVNJapWJHOUleEpJATkQm7plP-EG4jd8MrN7TGkKJUkNbqCszndYfDHgf33FK7KVlFsYc4pe1dcgEl0qjlnIZc_DA0ZHg3uJlCP7gM03XpH3DcExhsn-TFDuJSTXlWZ9SY7m4AkfDlJ2HhpMpgiqb_-mpwaOc3kvj_1gaw1sPqgI6wpT-k0p2MMZR3qtjwDx0bBrNUW4acp41JZPVJqWwo-vx-9qOZ3kZkv9WJDYBd6PBX9I3lu5CWyxe3yf5zrad3XFK0toFhKbjW1Yrau_Kfh5oCc_EzwSsFfwVuhfR9KJZC0qq0RWnIVtdjkKw498Y4A_CyeVjP18H5um18yr5HQ1-rOkx6SpsZCVLYQIpXKOlF3K73cv7rjjHGpcWG5DDZoig7A_yAaflxNVuLRzW2gCfx_Fwr8AogbOD7hqj06lygN3aFcpZbvLXy2Gyl3S8zXIndELdiF5SwG5lzKjxmKWjucYsuZnZaJ5pqcbRgvAqCOxmmpwLt1EoidFQmXrJ5TZmJuC_H_Dv_anuYi__DJSnDrts70ggCoXip34vDBCkprzib2_8MRe8bw2cUa1dFVM8SWn2m2e77AoiXg1ViptusyQ7kSiBGeMgj82I7zEz3lQtNAN7OYTEp-UFZpWlKVzklOU9OF7HTqIZ4tZLICDewYnOLqsr1spF0zSv4AWMBtxzoZkcNv4W9c7bq9vqPAM867oaabqFBUouEwpfPpk1CN9vikElq4hQZyfqMmEztuJpeq4NHxt2O1SwUdjFnXmKcqSK_4mbywDWRzvVAndBqxn15_it64eH2_2tLq_hGWZljdCxZ4RGwCMv5VSNApv2oWDgY9f0gyh0_N8_eQJXG2KCLWFua-hXPo46XawMKnEPSTFzcwUMh66QxG4JwC0s2QoF6pZTD2K-ILx0xEKYHlQiDeQeHPbfRR5_JKwmMDO-B-dl3uTXVJ3QFpTkDGZ2SrHZupCifgZ6heMU1gNxbl1XZzJHJqntKtrG9kTgqjHbl8u6S31QyiGm2PxupD-th02u9OjNiVfBvVol0vCABQglizj8M6TMaA73nAGHwmhx4DFhyYMd9e5gy6KwnUiYkt44khPZ-VoFN6rPfbyCVZapuhyVFTAS3_VWkj6JCTMXU6DTWLwhWCHgPFpJ3EnpRuGaehyw7_rvvnK5G1_wFo4ei8kUFJ9cY8F61aeK1QwQ7xcTmc0NRsUjuMZPEagCPeDW913K-63w_uyHblRs3SO2Xo2qMQatkUfVzvvNLq0BngmHAX0utITUbTC0_taNbaEER-ccbtHuDw9Cceo8tjRW6dyN95RX2mLR9XV5u44rc3X4rwsBvU-nZKpAGzQ-iyVgPyUFANUpmfPz5hDgevmyk0qY-y0vCwh_G8JzJ8KiIiyabCJK-JCS4Dr5gFk9P6eGwg2bxtngpps8GZH5fr7_RHoKQD__iFHUBvu04xS3cLpzpziEwsivVbj1BlZjJnTGFcXQAUVcgctplaMUZIIB-3X38sp2QTq9vrdJ6WJaPgCthx9rGq1ORg-uJJOTSRVFp7_GVDXCQa2mKr-DmdOb4oKSg7HuIOZA6gxZ2-Mwc0f482O252cM5OwfXLW6CgdunVNkl8nM3iSOGVV9NuuYmFCZTCdCzaiJpwDmmtdqLZKcQqnSqBrJtoydRjw8xIGv8WfM3Jjwh5WSfobFkaSojwgyUG5k7PxFU2-tpyBWLmCAgN8XDBMT1lL9Ge7jxxv-UbHOg4X11r_fvUJRUXsp2xi-8pyyHLLhZiqdZsvntT4YbiSrLABZvxWNSGiwYSFMCFhRlX6N1If3GHWbJBR9-A2-uE8InBOu8RPLuFN64Tm9zTWxdMJNqK81oFESheETnKUbStJCHeuYC2ew4g1U5gV2XX0fcdXMygviTrAgE-gCSoqjHTA3YrS8xyucLWEFCm6bU8AN_pLFsLlpmRWJflXH9fmrHXeI21qC9AWwhGiXfCRF5AyI6Hx1pVPYzUw4v2ueeaKxdCt1ptVOGMu2T7Or2v4DOoZCaOPnRXWUQH-XQSsndm2oB01ys3PDq0bxSD4vf1QbFyXAoWuhiNJDUmOpL8nBbgqZGwuefJ9DGfTnOpUnweedCDgRApEISxZz5zDTY0dydRHP3hc6K0gBMR2HFNqqawFPZNN_AZbnpb56ztAt3oeRB4CUZeg8aNpphJYRlvHOkoC",
+        "id": "rs_00ac1ea64057efe4016b03d0508c7087d08a104b4dfa5530ba",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "一直重複問，可能是在尋求安心；不用要求他記住，平靜回答就好。\n\n- **直接回答並給線索：**「六點吃，等鬧鐘響我們就去吃。」\n- **讓等待更安心：**「還有一點時間，我陪你坐一下。」\n- **若可能是餓了：**可以問「你現在肚子餓嗎？」再視情況準備點心。\n\n自然地說：「我們六點吃晚餐，還有半小時，我會提醒你。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_00ac1ea64057efe4016b03d050975487d09cf53ff1698c3cfb",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 109,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 215,
+      "output_tokens_details": {
+        "reasoning_tokens": 87
+      },
+      "total_tokens": 324
+    }
+  }
+}

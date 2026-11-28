@@ -1,0 +1,74 @@
+{
+  "id": "C07",
+  "version": "V2",
+  "ms": 3738,
+  "result": {
+    "timestamp": "2026-11-23T05:34:20.060Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "她一直拒絕洗澡，我是新手。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "剛開始照顧時，遇到拒絕洗澡很挫折；先別急著勉強她。\n\n- **先停一下、晚點再試**：她越不安時，先讓她休息，避免拉扯或爭辯。\n- **給簡單選擇**：例如現在洗或晚點洗，或先洗身體、今天先不洗頭。\n- **讓過程舒服些**：浴室保暖、備好毛巾，並留意她是否怕冷、怕水或覺得沒隱私。\n\n可以說：「我們先不急，妳想現在擦擦身體，還是晚一點再洗？」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BZf5HmO9Gi817CWr13gWmta3DhCM07DBCtdL9yE6A2yt8vtZZtXzT_ffnSvO9NOx1Imwire_Nhu5hlzz4z4sx72iGC3WEGcf3-biuoS1xfPwvKuURh6-R_QCrxcJbTCrovMiEt0VhwVpI_4auDY__8rp49DTjr7PSKtJYQePYZ69bbkZUvv3EY6ObSEYI_AVOmQpbEivnhP7dlWLDSrfQT83oNDP1IDvaKFCjPIqXz1_mBvI-n02DkZY-MAsKd16ffHmo2rmmN-bflyqy0HbriLIOKWVyZ-uqsiCnkivhlgtTErSFCj1ls9f4yMONOWWE5t4DQwLwjQvaw0HO-377AoqxQZ63Ze49V_BpQ4mYMkk7M7ENvk5t9KHfRR5CuylbeD4znXbiqNEQ0IO-B230IoxKj9XUOGcjuHyX47QYxJYr2ZMgi_t64FZjzSlNmi7jsygOceVqdsPeDttGLo0bvxRdW1O4bGNUsmfkz28HZoyJZZGDbh3rk_U1t4XIuNRC2a8lYyZz0do1YCRGgRxw57eCwaBSMgZ6gOAiyl9s1WszGtcFl_xKeUoTQI4TJKFOsBpMatpYu9i1er-DYW4JKzoL2wUBQFhMe6-OUL5jSgMkR5aW2toKDT3EOfGOZfxbigL2fCMb-NSilHa95g7oO5WppHY460nmmDMVZx_g7unGF1ENJWJqbf0harOsCZj5bcBzQK5AeKr0aQ2k1Y7KGjPdxRKq1W67BD7Is35ZvtI_tLkjqGEtR4vlK3OdKvljSFivRV67HySQh0y3QniZurKN43Bxq015_qEsMHkQtkjhjxf9a6wgwcUDvJx_J2Sm23NQxEVgQZHW4wrD06WjJDnpQqCV5Q3dj7R0AU20Y5-WN9KHIOqdkWsB9vdUu1o0Klh9OaWVLCJKmcdLCL9zTTgXvhj_wyq2UDL4bSqrg_VbgV5TR_wbokgwUepXK4WaLcqFnfG9hT_boleUSlTHTe6yEYmX68icfsvx47zIgy6WKpQ9BHQp3MEZSXSImZDvhOh_uK0nACL3emaepkudCMuAyUW0lJLG5ZOyJATzRAjrene5hNqnyat79-wCkxf6fiWHdW7VeWRtkGkLYa1EAin9AWDIsEaxipCxXpfI3cNxFZkK_lj8BhpcF4s_2npeMLQ7-xH3Ms9JrXjeT787NhP9klo3yYnnr1OgxGzaPUS-ZNQ6SgBQxgQL20nEOyiWAbPsrfjLdlqKulhd6Afzv6fMu_7ZCKf1LN5PzKOh_wucIVF5v7SQp6HerPF3OW7Sz8sKkNpirX24Ets7pjHk_PsoTk097giEDbOLHBBQtkdsTAJbXCq04p9yzL4xJCM9wbf2Ufv1_ouTCZ4wE9bva9TfJbTcF4gLiT5QMDjT8nOX8GUBDpgiWW-G9AW6txjbN4a6477WALN7yJmhFr2p_rg452nxIodZts208Ps1IFoEQw8LAccbQIppyppGWbIpj_nZxJM4saVJoNeZSebZCRMEX32i3U6XmKvLWh_-NFXmHyqD6oEfIjobeRY-i_mB03ZiRKvGPtURNo9_4MuPrjoU0efCDyNJZFsrKL9CLF0lOnDh5JaXFOk7gHCOq_OH--wF1vSeA1WqSKnzPMd6gcvH9gD9EPoIDwrswtjMfnDOC4PTz8lzyHamxW_-t_b4DrXflB0q3k2w1QeqfSJtu0xGn8_uo8PTffU20qvMdjChINOrb7jr-5soNpimEI1BasLPwXB1rALSN4HO_LLmEPXqbJSXm4qUoJb_EBx1uSNeak5GrPeVj_ncAgJkWhGPkRtKxyT7CN276374VYB-xycTTIV5ug712frkIThxyWh89UwerHGPVxK_4FAwxNRIrA4RNaHcZhm94OKdZVA25ujV4rwCB11FO6vbxbGDNcgZeO-VxdsLSTPjYf78YL19QjyPsW23ny-YDy3z5CY1E749L0NYCDDkr7eD8-o3z662kiXbEZ_lBC8MRez5pAPvcwF-vk3cFkBgjGnh69_Jc0VSStoQis-19Gms23f3Sd0Ji_6E4F3L5VceSYCu7IcS73lCzFDjunIOUYjZTxCEU0yHOWN0e8ExxR1M8M2_q2JtdlEfaSbCuiPrKsOOf3hWy9hck9cguHYelSitzxKUUHR1vpAj1xwqtLIlQegFr4FMhMDLuhEOATS-DILsaHjtV9wR19m2wrq3fv_7rLZGsKRxn_-OhzCyTCNQXz184eF_ohp4iu0r4Rm1wP7_AzR2spIPI7EpkMQQpNoQNRbSZ7b75JR4F_JON7sajibQ7HUumCWlFHAJIbRDY2nJk0IzzDEyylyCuOKVnx02tDt34KWttCzlDNHtMDqmPTlBREvCvU19STU3IaEWkVzB1r0Il94LSbc6J2-rn7xZo2tEJ90XLw1fjYhEwgH518vluXfVk2PKNwRguuWrfw6nGX34NcDk7M11rf98toA4jMfGGdrMRupeB2Yqs5EGko1TiQfebtY_oKLGp2WtLnAPpJ6GKzk3L8inRLC4YuU8DH8E0g8SlYfqeLR5WfFzk2eP9OROq0Tvg0u2vu9n0MbIm7FAu8w4I77UgpE-RHz0qLvQ6tnUJSArTv_MTJ_boJqe23er6vr2bGs6krm82J4zDS_KIp5cLfESOKZyh9SEmtipY0rjqIfz0ST-q_V51l7jdv5vrqhscjkDnMvynXU2r9nKtt7zPzsw5DNTXGj1-Sf6XnqRY0ngKISKxx9KTzjfkzNEBwgMPf8fpKsYEXzRLnLPvdHf2c-YOu2S1drr3GnO-j6d_EkE9I0AzBhKstDeWC3ma6IP9Wkrwg1Uvs7gs8pJzCmM20j7FZlOI4IIbkOFFTYIvLb3zK6twwPGme5jFaf_trxED-0KzvjCkWukAwFHO",
+        "id": "rs_0c12edaa72e06cf3016b03d059f87487d0aea49a852267f842",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "剛開始照顧時，遇到拒絕洗澡很挫折；先別急著勉強她。\n\n- **先停一下、晚點再試**：她越不安時，先讓她休息，避免拉扯或爭辯。\n- **給簡單選擇**：例如現在洗或晚點洗，或先洗身體、今天先不洗頭。\n- **讓過程舒服些**：浴室保暖、備好毛巾，並留意她是否怕冷、怕水或覺得沒隱私。\n\n可以說：「我們先不急，妳想現在擦擦身體，還是晚一點再洗？」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0c12edaa72e06cf3016b03d05a08bc87d0a9b637282123a63d",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 261,
+      "output_tokens_details": {
+        "reasoning_tokens": 98
+      },
+      "total_tokens": 505
+    }
+  }
+}

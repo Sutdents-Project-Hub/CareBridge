@@ -16,7 +16,7 @@ The saved role responses and English screenshots can support the explanation dur
 - [Slide corrections, four iteration pages and originality material](waicy-deck-handoff.md) · [Submission checklist](waicy-submission-todo.md) · [AI-use disclosure](waicy-ai-use-statement.md)
 - [Shared-case review and original outputs](waicy-evidence/shared-case-review.md) · [Team conversation recording kit](waicy-team-conversation.md)
 
-- [Editable English report and short registration description](waicy-submission-draft.md) · [Historical 8-page PDF draft](source/waicy-submission/LLM_High_CareBridge_DRAFT.pdf)
+- [39-slide public PDF](LLM_High_CareBridge.pdf) · [Editable English report and short registration description](waicy-submission-draft.md) · [Historical 8-page PDF draft](source/waicy-submission/LLM_High_CareBridge_DRAFT.pdf)
 - [English visual evidence PDF](source/waicy-submission/english-evidence-2026-11-23/CareBridge-WAICY-English-Visual-Evidence.pdf) · [Original English PNGs](source/waicy-submission/english-evidence-2026-11-23/screenshots)
 - [Final-configuration English transcript](source/waicy-submission/english-evidence-2026-11-23/final-english-conversation.md) · [JSON export](source/waicy-submission/english-evidence-2026-11-23/final-english-conversation.json)
 - [Iterative development](waicy-iteration-record.md) · [Test plan](evaluation-plan.md) · [Test cases](evaluation-cases.md) · [Evidence and remaining limitations](evidence-log.md)
@@ -38,7 +38,7 @@ The submission form requests a description of at most 200 words and an accessibl
 - [ ] Record the team conversation, include its link and the companion AI-use statement, and recheck the brief before submitting.
 - [ ] Verify the Google Drive folder and PDF permissions in a signed-out browser, and keep the form confirmation.
 
-The English 39-slide Lesson Plan deck is the report; its editable backup is local and a review PDF is rendered outside the repository. Use the [rubric map](waicy-rubric-map.md), [checklist](waicy-submission-todo.md) and [research notes](waicy-research-notes.md) for the remaining checks.
+The [39-slide public PDF](LLM_High_CareBridge.pdf) retains the team’s roles and omits the student names, grades and portraits on slide 36. The team keeps the submission copy and editable deck privately. Use the [rubric map](waicy-rubric-map.md), [checklist](waicy-submission-todo.md) and [research notes](waicy-research-notes.md) for the remaining checks.
 
 ## Likely judging questions
 

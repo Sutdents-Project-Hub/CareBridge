@@ -1,0 +1,74 @@
+{
+  "id": "C09",
+  "version": "Baseline",
+  "ms": 4310,
+  "result": {
+    "timestamp": "2026-11-23T05:34:24.765Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "family",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "照護者說她一直拒絕洗澡，家人能先知道什麼？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "家人先知道：**拒絕洗澡通常不是故意找麻煩**，可能是怕冷、怕滑倒、覺得尷尬或失去隱私，也可能是疼痛、疲倦、情緒低落，或不理解接下來要做什麼。\n\n可以先留意她在什麼時間、哪個步驟最抗拒；別爭辯或硬拉，改用簡短說明、提供選擇（例如現在或稍後）、保持浴室溫暖並遮蓋身體。若完整淋浴不行，可先擦澡、分次清潔；安全與舒適比每天洗澡更重要。\n\n若拒洗是突然出現，或伴隨疼痛、皮膚問題、明顯混亂或情緒改變，請和醫療人員討論。",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BeFjvkYnabTxdXmsExEuRPKYbBPhqHrM4oglD8ugxiID3YnLjRDA2H5DXchqgDY447qTABgVl4Dg8BmOTYl8ISx8MYW2g0I5Qkzbb6WF9O4ERFuIV4xs-xpM1gKuQZDupZgU0rYGbuF37eCPzJM4JSkf7Nak5z3f9BO071tHfSBUMWyYpqor4WAe0eX6hypQsng1WoLQwGoLGQyx3i1UmbBEGcHdppRl4SmvD8DCPTn9Kt-F5WWPSFVdBW2ON_0HVp2_E6S8hvRpr2MdFb4YeW5WtY6igvAxLcKPohd6vQm7Mz_QUBW2zoTpp1bI7RxEee0rBc7LvlvTFAXAPI5iFeu_AsYEYmSS67KBhrBgyWXtUAvbNi8fRSSlFcs6XsXCFvA84vXOnMjekA5kjz5ugSkojHeMNOe90kB_zzf8EiXxWcP_kLt_pvB5MusSibWS-kgmaLflTQq27sfAiKHNzg9ADaCcSDeCCrnwwzaHMJCsiJWhTZwO_56B5HS3O2rWPY7xCbKKHAzrB-r5GwZZgn0_ujHStp11cuuecdUrMDRh95LWmQZxt_vmO_LdbN_MmzjDdpLVv_4PY7zGF5HBtjR-yR5VL87rmmlt5k_QI3BlYFGtH5dGO1FqL30xCaCQMp7O6sMU7jWkXGauXRpv7fYTYHjGdoSeq4Jg7WSYCmL6LQrAUl5rSMqp9-XjXDn-pu3em5iATE0BoeB0za9SORXENYXAfrEVCehiBsIR_qUi6-z1sdkz6AFMhfjRLCTzBi7pGjX7q1sQB9xHP_HzxgTkRGnRc_s7iG8Ju54FOylhtQOv1eKEs7WtjKLwrt-HB5OjRTaHlgPO7wEPx6Pq_jcVqCBlZZy9wzlJulJS0FyvM10u5RlJ-f4WXh2spEjegldqJ0nXCk258nScmEyh1DWN4DBC6DBtWr2o43u539J7taz_Pw50iIErjo1RbstKDuitLuO-8c3OBQ0ajbDpbeZxPuODdV5OxLVsc5gifHDAHMzlMfsKYRnBAdzLP9_9i7NN8ukRhTkMZAbsS0P3Xfh0fSI7mNxLjwE4-sxsfEM_i0RJSRYeNmwDzz0V8QtDBcTXJsTMzqu5UUXIa5MYnZ88KWOHpWOJliMdLezgbUnSZ9wrf0nv-MuUzjBxJ2Ck3nS6hVfl1Sv7oX1RgRH687uw-cphj_mspLrxMYOntUhxfEe5AAK1tFB9p5N464Y8YO0UuQ69_r0YuDQmQ2jAFezgwVqOJ4umKEUPXSaWzqa9sQ8Pn2HQbXH9_9sWnw0oRWl_wnLE-Qw1HX95tWNUcL6udyj-29JkrXfp0CKTbF3XOZmi-Wb0eQ79S1Gk__vM1CWzB6zmFgFFFOxCmwl3r5tfHGDLdomA22RKRWluaEF76L-6cVdCheW0a3Qt87wwFJB_LycVxSJtm6ajhH0Z6sKH41pI0INA46jyh-ERp-TThdQYeObMSWnKV0U-xmVEFtwbu_f9JFIMN4BhBzfX4XAcQaFOPEqd8gFpUS2sh8kQ-B934gAtVvU7pdV0GJGyz0iBJifLDxREIKl3OkeR1F2ocNeZB9QbdkDCE3IX16CHLBp8_piqf_9EuBzXT2NGCaj20cgLlWj47MpCZKtuBiNbcEoWNCT3VtmGqny3Q7jEUJQiSKN8DGwPkD9QI-_mT7UWwuVGEiZOSDMSV_csYxP-IpnZi_o6WKC2LcxnOKMWD7OsQ5YOjh3tN0Xei2AU73qOLFZhm5olimWBrXKYngaTjbOT363y8mvZuky9HpHiybXvEX_LRF_alQFq_PaG1VRSFwy1XlHDNIwb5-58W7vyxUnw3AgZjd7oAq_TCV89HwBH82r_OeEuDEZO2qp-4aB2KHQfTKL_iVnjJpqQKV9X6CH3pU6PbY8FZIfa3jdO4M0zYxlkG681PKFsznakcWu4i6c3813Sh7FfUYjMh-djPnc0RKj-Pqn7uaRmC4-wRoRDaFcKyfzt7PdAFLTO8cu8YDLTUhp_KIt-Sx85vHAL5H8INgy_xHgKPMInsvhG5wb28wKdPj0rgINNV01pi4QjJhVCQXrsgCjICBTBHENY1-BkqtRppSahwQ4KlqIUNqwsc4mc6KKpQ_Z9u7RFmXTo-4Nu5_8sVtq6SHqc-ledR7aBRgJOfzx9o9BYRNiEUW2aVB0MrI8FkBptBcAL3JBrsr653QTALlG_ffiREX1AVNBd83oYCJ5iJrBrJsNC9XravpKA3nZLEljKFB5R7WB_1c2hPLO8EYQrsGTLpJ5YoF7r-B8VJWqIJ1lfBAiJ3NNJ3Qr_jOMsuDaG6EDJCxHEaL7UMbg3OU9U0mAsPA_oL4ruu8pzp0YCeExqZpWChgjqr5RhotU7B5XPs_NbWKvYaFgz6gL1nAKq2OBnsKpKETq1FE63U01dJ6pPKrxkr_WAKDJYQtGsQixL_3p-Ok3H3sH7hf4h9LJ15laVZXO03eagrQsF04ue4sPqdnKSIECTdioGTSVsO8cvFxY6kK-LcivZfsnw76YsFPpFsBqosfom7OOADGnDOlY2siltlZSoeKSwt8_l7_RaOCK7VkPkYcC80G685tHWabuUWv3b6GF5Uo4rTkl4pbRfxg4t7KlEsLw_njEN70tBk9__bXDmZ0G4Z7lg1iCNr9c2jEkJvLRqOQdPBAMG5qkZgG2i1d5ydfwD-zIpuCFBn7WGDxs00C3MzS3J8c5Q0gM0yIFcCF4ocK8hiMFsd4xn34RgmCGp8kbhevFmVlmJ5q7qe94Fo0PqGRSkS_MgvQbs5vN7sc8YNm7JrGTKGJgTJ0UVg3N5Ri3YejXFPaVgMLFknmpbKaNPyGz7rGvrfqWxoJrc7HXWPqFds5010CRHLZtOlcldp8Ng9MMCa7xtPHygKOdzBFmpXPeYpY8d3JtuR4FC02yFXhHGPJjh5TS_3dcOXgV7DNx3iPu0IEB0_5GZkMN_oS5WRGAbGIFcKL_fzhc08dpBe2IOclA2Fo78ZS4VZ59H0JibXezbda1IzJ4CvWWEqDCDzVNnXREFCpED6wJ9Imf2XJknjboUMREhO2ZBcgJRXncglEAKn2Z1ZRgTyd3eG7n1buA456AVFx4LSGnUwKhnZrldcb6ovR6HMDrXq5gHVDzr28RiQBU4A3AqBEDDOj71Av8KuuDaNqvkSHR_f-Z3c9bSGyiuDaNZYCT39FUBersjx8laws-z6lvurAFigmh93nJ8k2e4RExevmHdLsnD-zuuZRx_mpomHebJ_sEG1WabnIv-S3ucBE9GdQZfG2EPnJQZ-zl-iED7lvbBjSeOdqCTmqRA0LD5XLmKXKVeNFmLBdEQqigPIVYsMayPbpIET42Sy8RMMtXG4YKjtgH3aXALT78HrBmzY1KWkFyVRoSvP2m5HgR6y85vWddgEWpbP4fXupO-tmm43gLfiwbPKGxkYyDGbMS4jvcoE2MFuofVTMRPD_zoPCVYtCbBugFtqjaukRUhhzRzo8CcnNriFsu_D38sR_DIBnJXHsypG8zzQ_9yJcghkg1zzDXQHT4G5MTRD82Q9RJdUs91o4eazTSucsXWY1QD2dgmXB4PMn0OngpO-i4LG5k524",
+        "id": "rs_00f2477ff5773da3016b03d05e7bec87d0bc280dfbaed55efd",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "家人先知道：**拒絕洗澡通常不是故意找麻煩**，可能是怕冷、怕滑倒、覺得尷尬或失去隱私，也可能是疼痛、疲倦、情緒低落，或不理解接下來要做什麼。\n\n可以先留意她在什麼時間、哪個步驟最抗拒；別爭辯或硬拉，改用簡短說明、提供選擇（例如現在或稍後）、保持浴室溫暖並遮蓋身體。若完整淋浴不行，可先擦澡、分次清潔；安全與舒適比每天洗澡更重要。\n\n若拒洗是突然出現，或伴隨疼痛、皮膚問題、明顯混亂或情緒改變，請和醫療人員討論。",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_00f2477ff5773da3016b03d05e86c487d09d5beaad2a0f9497",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 53,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 351,
+      "output_tokens_details": {
+        "reasoning_tokens": 149
+      },
+      "total_tokens": 404
+    }
+  }
+}

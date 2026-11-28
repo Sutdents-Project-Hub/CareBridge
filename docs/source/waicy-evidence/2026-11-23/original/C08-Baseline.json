@@ -1,0 +1,74 @@
+{
+  "id": "C08",
+  "version": "Baseline",
+  "ms": 3013,
+  "result": {
+    "timestamp": "2026-11-23T05:34:20.455Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "Baseline-2026-11-22",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt": "",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "experienced_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "她一直拒絕洗澡，請用三點重點回覆。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "1. **先了解她拒絕的原因**：可能怕冷、怕滑倒、覺得不舒服或不想被催；先聽她說，避免責備或硬拉。  \n2. **讓她有選擇、慢慢來**：提供洗澡時間、方式或衣物的選擇；先準備好暖和浴室、防滑措施，也可分段清洗。  \n3. **暫時不洗澡也沒關係**：可先用溫毛巾擦身、清潔重要部位，隔天再試；若拒洗突然加劇或伴隨疼痛、皮膚問題，請詢問醫護人員。",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BaiArDqvUbIKhY5G4xxUsjPMSSFARkJqpFVaoQbzCWf0aBhf4sQC95MdyXjN_Wg62oL_L__tgYpXrRy0AUHCQaJjwU6_LDsFyBdL_9WkSodl1Pv3HkHHIcEzfGJLZlkIG6mpuidv_mBT2g5yNtipQPj8YlHnv6xfPJeHzCKiHCElVt8um-F9d1Tw4XO9Umxaz5syM0mubRIpFsvrH8lR0gc-SDhSsyEeZX5p3XR9RSaQjhAtNGkBlkdwTKd5u_fWgMux2X-EQ4bTraSpyY0hLeFs1ffk_pp2E8wpaGsa11UMPxQwnTsuwT4xRU2XJutJu95o_11spPPl73FovDev_AVwyBiPPToLW7QXBJ2MLek0u_F6-pJOw9ufs_Vl8HKJR6bBB3Ij9tyMJjBi8OqOA8qLE5Zc3yUMyVCMCBBgF-dAe7N1GMTSgaygAuWKoHcAPN-yXRCQ8qdtzNfYiNdaZuNhqTgw_OtK293NWG4_H0GyTrbNsVKxwZgrC_E-fA9tnLVZ6s77PJa4wbfS9puTFZQ1VvhQNisUPTppQ-dl1DuFQFYSpOOvil2FOhqTy7x3WeqhqKXD2IjuPLgSzdyHB4soyYaAHMZVfdmqbZS38ZUGs5DRrFTgQjJRbzdWXrLguVRnyQK7wNZYXCNGQ-a22lVGL6ASZshs22_FhOWBJIYk55eLQfSrVtyTObI2GMXdK3fTL9O7E5N7XUdBDK1439z9ETz3OrXDfHS42oSZMs4VOkQoDiS4M2aTUkwQwbFRsPqToNL6a0HmJWdazyiNO2Y5C5jr3osNzCa4cTyik11XAg4HzPlwZSGh0V4Dt3KFfla9GFCxKHVX8_HUDAfrXQYe3Ik4BRmnXo28Fz77CnAMTge6PaQ112LTCXtj9fG_XgocRLN-nDMK1mxJLVgBwJ_f55hCYlxh_zGbgkxIHdi3Gs5N4_ByGW9U6WJY5dwrtZHZY0K8kpr6u0OiUozvBltwBtdkgoFewrbR8t3roA8lJaqZFY-NNLpP6umIfz-qTIg8uX5mSNymuiEkWIWQMgTSyHFkio7-Ye9KQULSjtQJodWuvEZqesovfMQQZ_Va6MjhsAZdYDHo9BePvgVupOS3C7LA5ObBwTNpwTRDA6nWTsIzvAk5NhTJK6VrzVdCxCKV7qOatVgAuF5sgAr08j4MQscMTrgKNspDd3T029kJCUcE6SSwtFv4XdgfvBA1AV8bNDHjd648r51HmZwNN7o67f2JwQq_PWRAVylbITm7GAf8-_Kz26Ru3ks8pgi9-AJx02motooysKxc1xlrrkilCPlk2cPb6p_Ttwca44vKBXNYD3sb1Z9Bl5EuB6qY8OpFHuE_XoDPy_JwuXyH3AEdjlIPigrzbqlaYsr9NSJE7g1jt2idjQeRXzy5LBNlU9b6z6suAcC8ZrfxoIO3_8lPTicsIypzG3DWl4ZRsP-IxEQkSsA1WQfET0zoZmR4pit-UYlY6wl_ArrQ4EesgWOv8GoP3KqgxQWXxm9hrP3E0lYepSwnbtvrk3JhcpFR6bshYlG8TONggc6-4hkJVbDfKFwchamE-f2X1ht9b3YPdmGX4V_jcZCyotplVIDWTNmsoW6zWi3Ni7BZ02m-2XfBRWEnD9q2wizOqazw2-tnJY0a114fJD-kbBzV5Df9HRBMiBi-LteNwecfphQTUNI3y0B84pPJ5Y4n-y8ZWNArgBIV4ozcYv7mVYDmTcLBVLvMSEzkrGjYSu06EnNpVzK_OiwL6GMVHZZwQXBsL1McYxyjY7s7dEqy6FH5Dyn5vK0EK5ndWVQQbukTW9dQNXptZYSojGi9b55XLjHZYviT0gEH4mkChI_xUixtP39BjWx8exqnSl6iz1DmGNCCOC92xPpzh75XysJp_A-fWfPxKNAc_NgW7fltr-9mrbXnyYXu1mAlo9IZ9p2fraCkzCrzTKl2cAl2bmi2RTV4CuE7vWFBM-SlQG3-2tiBsgIWTe4Uf9vKW0uCUrU2fEeRYFvz8RnIK31KqRbBwn5y09l90TcnSWFUgxTE1o9ZXxYc5NhOgjrZACl32ixvLHacKczS0Is5dG4D-whIonlYwoMbbUQYm2TbcM0jwm72Ehg84z5bVMp0tr55XR4m_lg8XXcZsjq7zCIjsEzYysSEbRYqIu2XOt_AmEYHGdo63yofvB0RgAN-L-HmrFo00jfX3AKf5DEvP0IStXCI1ahRXpwAL7O2s0GSsKzuko562J_0kEgX2HoGkwGB2NJtiNc-lvUmRfeMUvbOR8SEXleJnlW0o=",
+        "id": "rs_04aa2735cbfebd9b016b03d05ab50c87d0b5c758df36a1e158",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "1. **先了解她拒絕的原因**：可能怕冷、怕滑倒、覺得不舒服或不想被催；先聽她說，避免責備或硬拉。  \n2. **讓她有選擇、慢慢來**：提供洗澡時間、方式或衣物的選擇；先準備好暖和浴室、防滑措施，也可分段清洗。  \n3. **暫時不洗澡也沒關係**：可先用溫毛巾擦身、清潔重要部位，隔天再試；若拒洗突然加劇或伴隨疼痛、皮膚問題，請詢問醫護人員。",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_04aa2735cbfebd9b016b03d05abf6887d0ae7f97cdab4c32ff",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 53,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 215,
+      "output_tokens_details": {
+        "reasoning_tokens": 52
+      },
+      "total_tokens": 268
+    }
+  }
+}

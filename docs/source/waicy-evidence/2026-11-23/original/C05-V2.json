@@ -1,0 +1,74 @@
+{
+  "id": "C05",
+  "version": "V2",
+  "ms": 3143,
+  "result": {
+    "timestamp": "2026-11-23T05:34:16.322Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "id",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ibu tidak mau mandi hari ini. Bagaimana cara berbicara dengan lembut?"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "Wajar jika Ibu menolak mandi—mungkin sedang lelah atau merasa tidak nyaman. Coba tetap tenang dan beri pilihan sederhana:\n\n- Tawarkan mandi nanti atau cukup membasuh bagian tubuh tertentu.\n- Beri pilihan kecil, seperti memakai handuk hangat atau membasuh sendiri.\n- Jika Ibu tetap menolak, jangan dipaksa; coba lagi nanti.\n\n**Bisa berkata:** “Tidak apa-apa, Bu. Ibu mau mandi nanti, atau kita basuh wajah dan tangan dulu saja?”  \n**中文參考：**「沒關係，媽媽。您想晚點洗澡，還是我們先洗臉和手就好？」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BWAsDLMWAOQFaxG29Q26rwbgnQPVPmrODFbsIGeGnNj3IKAxKIF9Nwa9VU_BrgipZDJz9wcnmHOjjU8AJSNf64Ta507hMIL4q5Og5j6ulmsOAgPi8n3GsbbVV170nynkgV5EY_5wWjVr8S83MPgHNHQVWaegzpf0SdzcKT6CeLGo7lbYPFD7AFcHPKbV8VBKhMibBPZiIiJuc7c16ccD39aXIKx1dI12o4F-VvoZQWjLeKK5kuO7OdI2pgjaGlCn4QG2gEq7lIfaxWX2ybUu9MI0MkcjSz9n62EP1yAQugWbE3ijM7OGBMnpcr7w3rSt4JwKXdbXlxeZX1AVwVXQ30toF1yFcH0rV-pmRjBGifcpaLXQBS4cbK9ePi-MLsl-XTFpTcP85J8goP9BaziWZKILdHAaZSFjw3ylrjq2PSnz5GBVgrxzJjETz4iAUQvuHhc4RgEdHlSzOSJCxCe_Vj2AeXX8N0dNfhLZKvhGfkRrduBKR1aPoPK7zW5dTxAY6rW8mXNxTXs7sxkWu2WXbQOpOdDAUGd-RkpeR6BZHa9KkOhrHEjMGwlQ3ZXz56JPo2LFmy-s9IRImQezl9PsxhL9k4pcfOra-Qh9wCRBfCWSoP9faLzfqFxmRL-YjycCcLX9OIiozHs7qHxH_SzwUlzjimC4-ecW3PlbPXQZhj1fNvOpXWV-4ggEIRqEQIGGw49A7xhCptdjj0uCAAX0zVtQeI7M-Dx0plfwzzKfE169BSmdjgHkIkrg5amPbSB6akLMxhV0G33zMssZv0uX2L5pLgxEDLsE9NtVK_PjRDFtldOVCyjBcLM3Ss0Cq3IAxjpb3sc21QlmLn6hSVmGhxsGJFAVWMJNNLUAMXDltJokIVqa7qsi4aOyhTerZelWLkkiUnBxnUVdfTHVNNFikiiADrV7qVIlcQWHMw4RAooLGRUOWeR3uVxiI14yB9r1ceM8ioegy1UoKMGcby1xBN4G_DnSVMoMcYm4Sb6yTsemnsc78D_2h5rV6NO0EKFZMMgSSs7qiO008h0xEfLLJhN6HxLrSeMQMCDCeU1UTjVGnPdxx1w1YkFz0Y0mD34BabZVHLqj-h1-tixz7fqzy8gLiFc8eyspq8u_4yYg07EUge8C6-3RTgrTxHj60GUh3nY6FYqztiSHkesoZqqGUUpHi3njIeFFCeTQ4h2EniEfER5Iqgl9P7ovNTtpdJEVMhc-cKCu7JEZ4b4H7aO8WQH_ecIzCwuoBPoeEBeMZ3yItqoXq6hMf6EByKzirqKPb2tvYOlE0ddYI7pbbtOJYk1PwwIIDVsGPUeuQ_LR5Ee9FLZ4e_1eYWHSm2908vG5oU17zWM69wBSPKpJ79dM01tXnnob5hysiZKbuP0ezFAhZsiCc9ROxgJBJqWgUHLeBcqXh4-BcT-Ljc12WFt4OnXccusMXnolQKRRKhsqwDzRU0an17tQEvIuFKwiOztYlcSBdbyWpthlgw7ELlyjluHlTY49MbEl0bUbTgxqj1gSIesjcy7V3IgzPHSkmE4nK9uVJUsb_1939jbAu3fY4UXHRkvApdqKnw1ZwRLWxJOWiqdXoZqDN2EwyxYHDQVnfaLXOCru-TyCQwkncRms5SXodqo69zTUnh2pMVr4OGVeREXgVD0lO75dmebGB0N8JkSDXws3iXoQ7eRIFIY6b61FI_bgnppOn9I2MMGQB9UmzWCpbW9n1S6xOxRiQCB3IH8Tv0-_cJ3LX2qwBs2CG3hPRXts8bSan5eUO3zR44kMJlhSQbxOst5kgqThwwJLmw0US10WRJBo2cpL0fFmil0hxtZjNOglnEFjyMP80_HWiqogpAJ6a29AprJ9le-E1UkA4ayvn1IlMtpzDE7e9eumVznNHAlYtf4HyotWIcV5g2fCG2h193hibepGkwl4ODGnxAYUlLz33njVgiEBGJ-9WYkkV4vZwn0wM0MtCjFxlrFBnT3OHtbHIwf_ivIoPRyusBszaONLnn-VWGb69Gw62QAPd2dfmCY5mxJ1w51YetMkV8oA_I_QLKRjKqSJLltEn45rdYXamkOeUHHH8GvP5VIPzXWup5whMMs4uBWbc0GvAf7A3UxUEvhTdBcDRYilkOqy89FJspGJvF2Kon53FvzcUyCNs8JsyGF15mt8GMyjUivEkzUgmHc6K_E-c0Sz5VVSGeOvJYMRqWsacdqZENdwgQeVPrbLTiGXGHcj33TrBzo9SkUBF4-uKk5aBxUDvaH4jsJhx-21_NIJEWF94Yqd9EbZU5yXFKZ5f3Mi-qbtlITZCIQH5Wj1Va4YKK06ZOfKgrPDc4KNGUuAGANXN-VzKLr-nOjqiy79OQCNoQTqBKetkps_mw5zyhlqkA6e9iku9YjdAxAjSM-oneLcZ8sZcZBjIu4XI8kuKDS-jQ5GbWaSHqqnAndfJ7iwk5K2DOsnUXK9w9lwW95N0TVC7H1o1h4oitGzPcy3HXZlu3fqjL03VpXzEtDloXsmn99EMQatGFfpF18Uzg2tIi0g==",
+        "id": "rs_0a65b371ba435618016b03d0567f0c87d0bd50002220b489e1",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Wajar jika Ibu menolak mandi—mungkin sedang lelah atau merasa tidak nyaman. Coba tetap tenang dan beri pilihan sederhana:\n\n- Tawarkan mandi nanti atau cukup membasuh bagian tubuh tertentu.\n- Beri pilihan kecil, seperti memakai handuk hangat atau membasuh sendiri.\n- Jika Ibu tetap menolak, jangan dipaksa; coba lagi nanti.\n\n**Bisa berkata:** “Tidak apa-apa, Bu. Ibu mau mandi nanti, atau kita basuh wajah dan tangan dulu saja?”  \n**中文參考：**「沒關係，媽媽。您想晚點洗澡，還是我們先洗臉和手就好？」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0a65b371ba435618016b03d0568fa487d0a3c16040bc3f8402",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 248,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 213,
+      "output_tokens_details": {
+        "reasoning_tokens": 67
+      },
+      "total_tokens": 461
+    }
+  }
+}

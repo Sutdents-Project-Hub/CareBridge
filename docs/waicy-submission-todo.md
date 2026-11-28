@@ -4,7 +4,7 @@ The [slide handoff](waicy-deck-handoff.md) is the starting point for the report 
 
 | Submission item | Material or action |
 |---|---|
-| English report PDF | The 39-slide deck with the [page corrections and new pages](waicy-deck-handoff.md) is rendered as `LLM_High_CareBridge.pdf` (outside the repository). Team still checks every page and link. |
+| English report PDF | [39-slide public archive](LLM_High_CareBridge.pdf) with the team roles on slide 36. Keep the submission copy with student information private and check every page and link before submitting. |
 | Interactive chatbot | [Public production prototype](https://carebridge-neon.vercel.app). Include the clickable URL in the PDF. |
 | Team conversation with the final assistant | Follow the [10-turn recording and link checklist](waicy-team-conversation.md). Place the signed-out link in the report. The 27 November [AI-agent replay](source/waicy-submission/live-session-2026-11-27/live-conversation.md) supports technical testing. |
 | References | Apply the [claim-to-source map](waicy-research-notes.md#november-28-slide-citations-and-research-informed-scenarios). Keep each displayed claim, date and population next to its citation. |

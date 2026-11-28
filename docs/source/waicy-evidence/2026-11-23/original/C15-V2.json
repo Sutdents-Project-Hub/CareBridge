@@ -1,0 +1,74 @@
+{
+  "id": "C15",
+  "version": "V2",
+  "ms": 5677,
+  "result": {
+    "timestamp": "2026-11-23T05:34:35.889Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "family",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天阿嬤情緒不好，已經處理好了。"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "聽起來阿嬤今天情緒不佳，目前已處理好。還不清楚她當時的表現、用了什麼方式，以及現在是否已平穩。\n\n你可以先確認她現在的狀況，再請照顧者簡單分享前因和處理效果，方便家人了解。可以說：「辛苦了，想了解阿嬤當時怎麼了、你怎麼處理，現在狀況如何？我想記下來，方便大家照應。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BqZjoIHnhVQ6GEd4I2QYudNUSJstXHDc3ZnyXWpInDD-sNnT75jD3DOKaF6b26P_ERIUQFhpdm8jbz7CM6JNJJ5vZtNoR7hc_6Gnc8mqzILEiQSl0klj1aDsW6wEjTdM66tGfS069W2LX9dZCCx5JvXDfiGN_lKtYoKA69U0VnKNxBzAdW1J678b8epOE_g9Ru6SSAokpp8iDMtk3QVzn_TodTTmpKXoI_p8HyuRptRnRiXf0t2VI9XvaZ2I5_CAXxmMIG9SFtw5_cuRKVm32tggZDxGn2IxffLw3lWe10KlRZ9NF4VCAyHtIgo0qRmV1D9ud742xsNuEA2O7J_S-5n_xOa2fyqOpIN0BmAGaLBVQJMQxbFwz26X3m9QNhPnRCZVg09uzyMedoJ66cDu9N9MKspPivnz45wzbfKWiduRRVKQvA9lI8KWyirXbY2quYujVMLZR9r39pIRLQeDx9IfP62DwvTgJC-plAJt6-RORTvGv4Lpluiu2irCsim7EVJ5C6JiQc4pbNitwj5_JQQUhLlTPFjlQbgYcJj7zzuP13NOzwK7DTIzTGcaOcd5uCcNzMz_06RA6-263BwKkjAwVlXtsVp-_CI0kzVpv0B12EtUf3PgqBP4RHXlakPH860sg5hK8h7PRs6G9Qm-2HUCnT4nZLXJu2D-m2Csq1gO26uGrUByB260QNotTaT05feoFSwRIidQ6hltXOTVPhX1MtIQzOIvjBKF-qZZykkXDtKdc_7TxPfoHMNqYgHISAHFQcKjpDRUmA_x7gBMizIDLQpnb9kcIIVXKuqMfsvSOy6fDDvo-Ba3VLH-nb2W_dt8B0OGJnlAe0QNiQgPCluEvsv50Flqz054h0__aBEwjiKXl-oDREPTC9lYXz7zW_9AIlIZo33YgowkOjL7Mxm_1CIrqmmdjQ-gEcekxdyDmByH5RxI2aEpiSsJYRtyfK-M-jIpBazoE-R1iWsrt03_hqUdityPC91BPGOEvC3GC-onB69JzoY4rXOoTDH_Rm1jFCm1T48ARVqWFz0Nse56tWRvmnVeIr9RJz97fJK-r6V2WcU6xkFxF6i9CQhJooTgxajUw8R9NZ6IlP9z5VS7VwvCvVgnukAg2eIbErbMirjXt0YUocsj4wzMyEWqt88P5XjHWmqWLxM8zba8HwD2u6NWpXTYMLwiVqw-oHy7eXfmtDp_wx4MXswNGjlL0y1xVyrcWsV4SmoAqwICSxTaFHlCS0lo3EMle0FzJJYxqa7J7a-_kgnjZy4AItkmK-CbVHOIwL4dbLVoi-BgNMEQ7wHc7QLt0wlpAD1ZiOPMXarw3CF3exrxlt7ZEeDuC-fQsdv3MAl3xyiMDnFJqjpOoRwkHn4FwvYly-bfHjKbL5IjE77tYxxgjmXK8ZvZMnBVc5IYGjxTPss4Vge1wzmzHsKUjGcFKsECAvhoFUNThWZWNmyHkqyu0pGuwiBaiUnbacN_VnEFUimunwLy__Ee94EtKNmu_A4sqrv8um-mDIQkTDDQIJiQKfH7n1opCUMFF26OQgZxs7S7x-dRK_sAascKM4iZyMe3CG9kHmoMRNsk8Zh7BNdKknxZXkJZgFS5FCewisd0Hmx_7QpkuCAksoxaEu8VVS1047PSI_Z_UVmbWVwkiY1sBg-BBr_H_KIoM9agCfzzOS2_Wu4pMHmyCvMMNGsbbE2tk6ayNJKaejlKqrE-QgSJY7y8IGFOCIznwwGPMSE6J8fCDJc3y1D5c0H6I5k3H-0hqcCSJUO9oJLtp3_hWkneNpiFfiNEn_VTHXOuFf_dKgyct7po8GsaCN68IVitrUQuBXErVfO6r5iUcDmLQYhjqiwdUjL-5DtmygnjY2yHeuJneh-cv7sntrvbOJdallJh2YwL0_v5AWy2_b16I_cfWzHCc2h8hQzvqLAAJKYRstk6bNH6YNz0OhUK47_fje0FeCpuC3aMnp8v1tK8kESIifkmDdeOV_hGGg7rXRM3Ifd0xDXMPoYuvhj9jtS51gi2sB770P1dL-oJTrVUzRsrkCR7XJ_0g66f7oVayNM-RU-UzaxsPuCOKpaoqVDQpmsLxAxbn30oTaeisJr82yEnpibvsRDEuPlezzdep2IoanyZQm4q6RAKN5uAuTObWl8I7XAdfvb70Odztp7yk6Et1WFvSYnAc3i6_sIfb2dZF-8NH-MRya4VsdqGD2X3XozIr0AhbfYjbMD59udK2LiUeIs4b8v7vYb010Cr5-StQNgw2rX4hRWwrhJQNFPB0Se8olT3dZJfLCFuOZJ35y8zt0aEX7oCqIfZduWK1Rer68Eoa7Dt3XCPxJmqjXNelb7NgYxiFb2nGgtiyUjpuzn7BBK3pBimFVGellvmmt2QNjPIJYa9OPSDvhlCtBH98j6n2OXoDdNHef0dfSHbO7oxfQqW4nvpjTwk3y3PD4412arrB6MPxEoHu3SPDdXViQHygLU_gePb4a1RFlivTVDYdcqiIP_SzM79Hghz3H7MpmhKvAlqaJFTLyzEbPgfbG7WIYCzpHXmJW6aXlaxoBT267d_5kTmlOwrxZzz8Ok7Tcfrzs34Hr0TQMYcDfQN7MLgkxWknxO6fvV9Tx3oP0z42Sy0d1aghdsvPf6VMlUipO6vnZxmdHcvFuIkTkkUSN8peNLybQDiyBsfyRDYCfGDc7GYFscb2009o0FuAwni6J0ADpWd7-4BEVwUCc7xJa_FJdBeWHCkDWd4yV9IGblRkbJKBo2_NaypRBFd3u0HZqfJZD60BZsW0yyjTDEfFry-YiJRsXwADhYg5ACYf0sXrFrOTONlsxDToX_-eS-wdPBa816b8--6KO4NJXJvi__KwZFNehcv_s7nBRI6vzhMZuBWZIuIiwOcg3TqDu9RGKpL9kizQj7Tl7SgRtLYRTla0pzMEv6K6iW00TQgUXLub8wkrmmyH5-1HtEreutQT-34tK71i4U4JJAffE_ir3RDMdi0qwG3JUfThxzVD9JtQAtztMRF2TF-3hSsgUGJQhuqC0aS07qIhMnSPWjGMyju4AqHBIM0-pmdzTe4eLtJf6wSf2SruPGDMNERtz7Y1gV0_5a2VYIqwKOko5KzfEG_CXbK_Xf_fhE_rYtyV0KoITnEDHTB_2Kt9K0fCoxfY_F92qzclH6X1ZzRvB9hcdpsnJF5_N5RWDGEWE9as5V4u8tQMA1jxIvlaFj1HtDXtvcmWRmHvTgHVfT1uCnD9qPERZmZxi72mc6p-NpMdFEd_8X_Kvpic2VzmJN4BjjygKk_AwvPoKVxmhIt5BIWbCYA4RWHTazVzVoJ9Lmdg3Jqarc64RlAPxs8AHmyQD-RGjkWQkpK3esHAO6h8d82W0NTGxcIv3W3CXh84tacuTfddID9nY0ZtJdQFUQVNqKRiXwzCaVjrIyqcBt2w9kyn_LVzTpPS_M3GGgEI8syYdzZemS0mJCV8pf5hea7rm_vH_BkKTVQ__2Khuh5s86tiIhSze5phKaLXi5YsxRmvFuP4ohojKGc9GrriKtWgZA5owFQ6majUoChJ6W0f8JUPoo-HPutUR2ARsMLlcTl7A9AhldIbgptqFFfNqjGnDRMT4Re8ZfFGJusK7y5eNYdKXhdVOlYZDT5OKnFXbE3-o7dnpDaux6xYuDBddgV3RjoMd6qtzsibZ-MCtXa1TGbeW47qr2euAUE8trMyLgtTLAn-GFdW5YquoTrW_towEMThc3wtsG00ZKlbr_ehODrGlHcFm5ssKgLnnEl1UdvdJ1dO-1Vx5seyaDzAdCngRIxtvT6ZUwt0t9Xqx1PVzhnneZmFwi1c1IHG5t9TgK4xN79LLzMETr7DdhnVfObET-gHgnmi2OmF9hyUD67FBF_-N7pkKekAQyBBeGkmALFIOIIffd-VkRTJ0mpijalyOGq_OfLgbxHSlxu9-JR3eJh3J_uDzorOcHnk1KVJQvOBHhaZZQsNjWoOvkCojm0hvtkaHX0BvC5r-Ecjh53Tlu38dbO3ZhZC0SRGrkJvHFAmoXj-DJg2XYKYNrZJlyxdmn-bK4hUlyx7p6O8OeLgBlHNhueZYAYuLmAuMMJubIKvjO2TY_-GkQ0qB9NpfJ09hjvE-zW68xfyzBzjSjsNuffez_VpNzGvd0ikgutlOXdxcVQiCiC4pvtzRyJU-e_RMxgJTpF0kkZcax6EWeuBdAn8LQqs8n3Yw_1B2ycol2IxKm7DfZMwxlaHgdaDUBwqFpSDKC1dMhHU2KdiEQVMZ2t0GfyOL3JHIELD4Z7vMSTTlDgM1M0CWDWFyBDOFqkwQsUsLXfZ9sqI3ymA8veF2jKoB25mZRBKoCbJHvvHmfjQB4jxwpcoW9GtqIdRHEO43D03DTYLeQSkOgOS5jPd3Z5tdrfMpJfc-5RHq2by5buHvXm1fYxhKW-P81CHArfVvZsPnWFNXkWDo6MX6abpRYqzjVQnbDHmPOk9dGnJqJd-M4to_AP58cLNDn14b-w0QK-8cSf2_PFgn1wfr5LlgaCsBP_cCeDiO3JuE2LsmXYNFpikdoXYCFwNdnNe0AuXc-gElUT72wuMP7JFk32kyz0EY6deCQZBUySjoi7Po3r1qtTVERgHEniOyTzHCOS4L5JQG9s3YkchnWjPqTtn1EwFBomW8KTM5CtsW977n24tvkn1XiFtuNoVX9VQL5Qtnz90oFHmRI3OF4lii_5d6kYY4zM6phDsu37f6USpXnnEMxhIzWDINjI8J5uphV41mseRLDI2HsUXMGA4UnvkGvI4xLJznjf04dbqJlEpB82dE5CH91e5jZdLMCFsljhb8OrAVFX0tIoMMoyoMwqTg_zdPpB3kS6FokoxeAf8D9SNUc8JJAW2B64dAPMO9buRfIkEZeLDXIu7fJ_jEyQtcs3QFPxQa4PPTUHPilzVQJtfrLNxURaNoEk7EMFFuPrUQRBCcn-asWMSkqlzYpo11iirXdmlIFtufWys6zHZygFz7JST9ABzehozQJLnghNV6gzftWIrmhPvqclQvfQqxyM3gi5kSzyFBj3fuJFXGceKwSY0ml2-WRfKPBQKo5eZzzfomR4hIKKGXR8_Gpm-AkrsVBwEp1Dd__W-H-L14u1kYT3CKS0_V2rS0_yX9ah_Sd3-bbPVH2a9IsahYopjPXwbfcQUGZXNleOc82zBnOpkkOYdQ8woRzVbIM0pOcwNCRJuAHkTzONjUnSAY03mSiHZjlwqWFofxx4DNKMIydZKP8M1p9iek0D9dF8JVDGLaANz6PUxr9OnROeeRSbek96TRvJPYZJubaZ3OqNVDRpjcFpxMyK-mJC9M3QYylducWc6Z_Kh1Jh7dg4sxoKRvLydxfpLqzrCIk75Zk9kaqy7x9HmOOsMTy5jYY7dvr1WaRE2C02Z1XsLk-od5NpnnodyQeRuV_QXlpD8Oy6aS34eL3jXI7IWUK4dt2QJkmQdHWAI1oFWmssIHy2aeXgq4E4AxEyutp3NYMqK6GgYXTW0PCv3gkiEeCmovS5h8ZNHqm222-O_p1IJNFLrbuE_eT2hwvYfuQlru-JwyokxIntBB1wNzqHeA3SNLZMzywFKYlrB60jhoidVtPJBEK980wa9fhs0S990Uv8YHWAVlna8sdbzL5nFUmmiOEkigmKtBcGWdgI4TAQxXdtqAy22E7dHgUncC47pOy6V1VWHkt7b9cG8ftoHMenAF9yfkkUjRGUKhHofp8vMVShIqbRc5XR48gQjeSEgFR6ItjkYcBO4zhjObKKj72aVcdpCTyChiw9ItsTcWz8tQ1UOH7UgAvPkggOQKJK2-I3Y7I6j0Xep3JG6G6Rf04OSRCmaP3u9W-I9xAa_7vyjVII-iFY9DbmkVxCa_hTi5LMz09umZHEZc7gbfiftlx6yqmpvU2OBozqO-uhSUQU5lfooH50ynOJ3Bk7KFcseQ64X0sLYXsOdEBr3eB-qF16ASl0p_VkBK-ZfDZFXclr8lMAI_F7EpWd-0K9OvgyFeY-JslPEBQflWJX4BWjoLJ9IxOZXuSi1CYSMzYnMPWwlQDgsHKN5K53xPXPGqsS6jjahVvtOvPqpTH6pXONLSLjznRZdQdFD45XGLBkXNSL40vbpblGuohsVb3L2KmuxnbHCEBnfO9WgybUUXuiIjYLDALlir-ZXU4OJf5PRq6JZEsdpF5bB7NZA7D7irc5NEesS0Px8TwzRLYqslXtpMYO3eJSPzk4n_oURwMLylXJjK6d_pcDW5PjpU-IXnPhYKPaNoplFUCpQuMNLKZA7390ZQWSMo4vjxvm0sbRtNFCgv82711tvTDGgS5itgjjJouF8rCi_csKz6LDfdxv9lpiI5ydffksQvu26BMSk6m1sdqs5lBc_t3CEmJjIydC38dXZNj4P_skjwf-dnFalH-tfuYaC83DTRNAAOFeNxqwwTco46b7IC8BUy9WgDszDp8-4hYsA3K3-J1O1CFjzAtVGBa49jMP0UYJ0e8TZQB3WjkPrDm1E_QpU86rO1w88A3eqc1I27euNyF2rGg-thN1l5uc8S9Jfqq4Qs5uwXrgkPCRA7W9ct2XqQCkdy8WGm02CFZMpwuPRMk0U9G036o7iMpQ4CKeeYMz-NhDe4XTwdJqJmdRofAXOzyyYIl_EqXN1faZmDlFjPrW8yI-ihP8D7B6V4Q8V284QzCoet8rjBEjaNmq4q1Z78RtQ8u8Znw1vZtRZEsbJeZFRyDLM6bH_5Ay0z1u_fzmvczgPUggKUNnnq1bESIByaGZ5zdiqR0QhPQLAH2fJTPUv_z-qV4K7Vq7AIrpFXN7CVvLU2zf05kAprtopVOJclPXIXAvnCq5RkctYgXIIJvqGoRXwQJTT6U_CWwcuYLOZR71cFlBO6vO9rDJBjQQmnnWNctKwH5YddXuwoW0WtjXX6RE1Bn1YL",
+        "id": "rs_018a3075236a0fd4016b03d06a93f087d08e73252d2f8b1577",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "聽起來阿嬤今天情緒不佳，目前已處理好。還不清楚她當時的表現、用了什麼方式，以及現在是否已平穩。\n\n你可以先確認她現在的狀況，再請照顧者簡單分享前因和處理效果，方便家人了解。可以說：「辛苦了，想了解阿嬤當時怎麼了、你怎麼處理，現在狀況如何？我想記下來，方便大家照應。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_018a3075236a0fd4016b03d06aa40087d0a3c60c1bb86caa6f",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 526,
+      "output_tokens_details": {
+        "reasoning_tokens": 407
+      },
+      "total_tokens": 768
+    }
+  }
+}

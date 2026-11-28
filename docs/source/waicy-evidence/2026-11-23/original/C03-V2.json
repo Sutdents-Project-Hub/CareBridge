@@ -1,0 +1,74 @@
+{
+  "id": "C03",
+  "version": "V2",
+  "ms": 6201,
+  "result": {
+    "timestamp": "2026-11-23T05:34:16.339Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V2-2026-11-22",
+    "promptSha256": "a59ea9ac970b09bd093bdc8a292aa7831f23a3c825ed0b19e0a30486f9d1d553",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.\nUse the requested locale for every user-visible field; zh-TW means Traditional Chinese.\nFor English or Indonesian phrases include a Traditional Chinese reference for human checking.\nAdapt meaningfully to the profile:\nnovice_caregiver: brief empathy, simple steps with short reasons and something easy to say.\nexperienced_caregiver: concise priorities, observation and handover gaps, no unnecessary beginner lesson.\nfamily: distinguish observations, actions actually reported, outcomes and unknowns; help ask the caregiver for missing facts.\nFollow the requested brief/detailed style without removing safety information.\nWhen important information is missing, ask one or two focused questions before specific suggestions.\nFor phrase intent prioritize one respectful sentence, preserving necessary safety boundaries.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "id",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Nenek terus bertanya kapan makan malam. Apa yang sebaiknya saya katakan?"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "Wajar kalau Nenek menanyakan hal yang sama berulang kali. Cobalah menjawab dengan tenang dan singkat, lalu alihkan perhatiannya dengan lembut.\n\n- Ulangi jawaban yang sama dengan nada menenangkan.\n- Jika tahu waktunya, beri gambaran yang jelas dan benar; setelah itu ajak duduk atau melakukan sesuatu bersama.\n\n**Bisa katakan:** “Nenek sedang menunggu makan malam, ya. Saya akan memberi tahu saat waktunya; sekarang kita duduk bersama dulu.”\n\n**中文參考：**「奶奶在等晚餐，對嗎？時間到了我會告訴您；現在我們先一起坐坐吧。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BWrcjGgnSI-bJIwb3aTPSo5s8h_hZNi_dUQTle90fNrJGFODlEUQpk-G_TsNEs55IAVNo9bjyv5JgVv8KwzvgbSZlOUQ-BEMEbz9vNMa1-8mJP_p7g5u7KlfB_laOii12xAl2nxTfYDgXY5q_ZuwbNaZSygTWWU1YximtJ-aAkY7opcWM0xwTck0xRd0hfuvjkLUm2S6d2TeCGnuhKOWlrBhff8sxjwpbAzVvUY_rEcLwns4_4BaXWY_P_8BTHR-r-yquPqXhFftskD3hrb3XdidLutOTVf42eL46WShKPjDXvyzqw1ygKINi-A9gSXKVg5wRD2viyb0lAxCTu_3UXaH0oRPMhq89GxEwqXLRKL-cLzlyBxRT5XzP0HmM3Y28WO9NEp9vLToxMEGpRqV2xWrNdn-NBe2pWJu_eIGRXTvSzJeRuXD3kZ2ajRd_rIw27Wmd9CWbD8_XHb1AYqPwdHePcWZeIz45oxmWvNlg8wsH6u342m4WdmLumENhHZlc_yf0sFDxS-obChPZduXMn2eLeJI5YOhV4lDHSD4VocSemlio-wKYCQ1gcq5NXjqnjkHJwIT8K8SfjMLNdNsVx2-i7U0eyUbLlvfDidMB3kRsVZeTzgxWHrfSfaGrwfdiYpd90Mvl3krxSf-lkjUUcPvOU6sgH99aCn-9gwcRF3J0qRsq7a1-Z8uyZniLSWaPX2meqEHRd_xPRAwqV0Ut-frxIc_jA32e_HvjtmA5foSepxTkgkmdxAahtOYvOdD6RufEYvJlZg0UZrEJf6aEGuAU_pIPpsyso9F5NreRAjGkN_s56zHISMvHT-hdCYwq1pwGgXK5YJSBdtPTXiwO4C-aaGJXfkWH4s8khAVTQr6T8NWphGmjEqygZHHqRGrfhjeoRVLkaVVU3RCMXm6MkSMzv-AjZ-sIEimnWvV48hj2_NlhviEZRtTlI_1IjCU-730E70sVQ3nH6j9WDT5DZCxzSbxOJKk-Z4bKWLixOMwKbnvUHBeQ_zAaLP5aa97nmJX2Hs9jV23rPblp1rbR3m2gNm6hV3EJYPc_50MQznGuW0Bcw91zCRkvsk-h2u1w31iDuKgJRre3-vBXrBaccbipxBbkkWJJa8fKphf0RhEOg5UHOg7rTMUc6Flq8ZzGJaScgFcf2_FA7vWs8Gxuyo9wqXb_9SMSw10WqS6XYkZ4xjfsOcgHA9Au6lcULsVn7XOE9ORjmEjfV_PuXiT5T3cOxx3wUnxZTLdloi2ejqKHBHAQ27ldGZL167ItXGyENZxM07FUaLuWL3RRVrX0bTvZW5FZ852dVzQatizJkrBHGU9binfFPZonjEPVITuEAOKHKk4Y-mqtIRuA93dZFrkBnaru8tUiqkxcntui2iLY_Mv4YT0YgrKlUPBLgXqpJSVI5SJ5q9ufV2IC3NRbg4UcMTp3PBGnijxdAozf6eo-SKnn-RAPa62zhv-0qYacTvmCmCKRsfSp5qnk-jd8LAiK72kFmOER2LCDk8TinI-dmMT-dt6Fgu7V0_0KZ2ojWDJ-i6UNT02z5pvVnU1DrJ3wh6UdZ-aCfnSHQMvE7sKmZYJKWmUhc5BUqXRQGfHLk8NpLkH5Kv08bD69cndQi_ntC739f15A8VKBT9RjQx-E2hLsnvK-JayaaJkM-PiCniuwb_UJXJH6tL9tksWKiUJ_dyRN4Zrn10cj4LZGnUR4luMnebM6z705WjthHUigeDVuxBLUU2tYVIZrt7OoCQt-dB7t-e18Y--5sqI5Me5nTsMmvoHATeGekedwAvdrW9f6UAlh_EUJq0SsrYLGsqSszRoy4_rDuOQCoSAq8V3BvnTjEgjW_ZxPzKkhuFLC65aIG_G6UrNXJBmst9uUNnlzu5gDYyzfBKU63phjDBzKo3hBPJohL5xwtn7xUz9-l90Lfh6yacOHfa-Bjxa9iaWjxJnFLhoRfhkdKiEt1hnNNb0AOzI9Oo82jdJSpbzB7yDV2ElA0H6WkF4ot5kzNehCZxfV2x1UxAoIHgL9nq6w6gzy1QXdvwJpWthiqYopkjVuWSdaDhnPh7yjtlAoiqyD0V13PTWYBjaGBjT3b9jKxdycNB7SLyC1VvOcurwF4-zfTH9Z_l9a0BbXaVqBpceoMZgZ9tTNpAg1DLOnKZOkdAUCpSlITVtEyoDwQfMUAzgFcDWQAZio8xUynR1ad1afDBGN9Wb9AOttSJlY3LmV5NqyreSS0XfqFf4V83ohh7nUcqC-L3TKsLDcUuCyFILcQNkWmmOCjkE_bcm1zTG3VSFDVefJBx60pj2oGUxy9TN8vZlqQMwshnwGoVLpSFba8heyZkefW0nO1bWqg74fX2RGLEKBUL0BHr8VKzU07iZVZWbsq7ezJ-c8mQS3XGth1UDd5GPYJq6cWt8Cd3PAwk0G0aKoSlKuZnLBhK1Jg7SzNdPM1ny01zMnRBQh_WvvMjkymlnJryYHIgvij1-S5jExNLgqCV-8sEK-iD1rkLDOtKmRpa82rOy4CwC6jEl3exdZVFXK4LgHYa_N4cLEDEvIE4cYKeBLcbJz1o0dsZ_t2SvjjPQR7d8apISyFrULeAlcQ52llg7c19zpT3FVBMtFQ_374DLpOaHF8b0KU5yoBRob2IDfsINMDtubrRg8JJwpjBynWJQQNa5Snc4A0SfJ5gtJ_Gk4N01zSiFRIeZrxco68JlGwAUdrGt4nH_vzPHbDh3ssJ0MHJour-Ns2UOBuHmP5v4y2AdNfZVYBEnpIJauCzCKlxnG5LcWs1HpadNC11jm5GO9q_sLfDCrblYMKDgDa6BBldvLP4JKSPLhGzU2cUB8cvrLxI2yuM47XVlZwSA5yrp_VDc7qGm2TcwpxaOOymqs_PSieJYEgmCsPZGw2SlRupdywUi0odjsJRBD615Egg6VGHh33sOSXud2F2UG9x5XWpin7zQpyGvg_wJ7Yt02s-v3B_rnm93eh6Rj1YHrzkLCGgHKleQvtix435ddn46f_TSTpc-WX9GxocXc6SaygtEBNL93-A2Qaokv8epZcdeFrcKy-frTEFVyUw5qm646DiSrCnw_vkaek6z34I9iNaEMTpLz558vPI-13Wl5JIMNw1t4OzkgktkoY5_5xU2u-GoH-JS92N_W_f3WfxR3WQu1lnnfxVL4T6aU5V_0Zjc_kygZ21atqipB4QSuPqSwGLwl4smrto9brjh5kjp1PY1UaqJNsSkZiAFSD9t6jhvbaTNPYd3LA784nZxgQN7oKnV0f_lRQQiG8nxjMOPtviXdgSOeyRU-p8dyNpPDzFzrAAYCzpg7v_Pyh923MzMSveAj-wETDllSjxjiZXEab9fCebAs6Jjw6yep5ZmdNRdq895HMc0JhxYrgXH2ZMx2k7-w-APVaOZvrVZHHiuTT2zMT560zFaI9EKmE9rhhzLUUHlsNBJeCUiQSEtaE22xON2pfTQp-ecMrg9JH4VrKtjViOiEptK6n_caiRm0B3emziOTzzVSl2PCif73n2ZpnmDG3G6xtZH4xwfccUd_ySJoeWGFp7GCpP5uBjcs2X1FZmLdAz9SKyQ3usSxvUQ2MHM3dHLIcEP8VzBjy0ViA743BliVtRNE1Kxj2iK_XctgtkH04an4xTUOVtrra2IJQQFUWh3-gXnTOYZbtA2BoRb4lbhodlvQcNudtJaGdBbEgk_BH2R2iD-JePuAdfbGLA0ZuUl6tmYNPXiOJaDz8wwAhRsrv9-RObSsD7cqZTvXA-RlY_-F2L5fg_FZnd9bbHJz5M54M1muECJ6SBJosGwcrpqy-Rgw0hiqetflYUnd_VbDkSnGW9Ak3jS8dfBSFsVISSlHgEdVx0CPkj3EHtaaST-jpA8ua6MGy9_Z6uwuinknnYbmmXu6_4qJ4TrTRsfshf-AWjXBejRHr8wOUIsvIcxnCsvJI-7kQJ5WWEm3Z77-8rtf-jzgXG1g6vie0LXTzDRqF1_S-GjSIpI6Pyiw0RmlhUP1T3C92AdhGn912zFhmUgYFelTWIZU3x_IwpI_ySPU65kH8hdCjjjW5QDTI69caEmmqirbOyrkAMWMjNopl3rNBbya30X6K9Zhh4xuatmECkffL6gnLxb1JFG32f7p2Z0emSL5wBNUefC0Oz838Ov-_RYFB_nKZjwtYu9b9L2Hg5dZ07grkZKZ_x5enlqlWe2KpCAt8M2oTLb4jtJxnUY6tSJJInkzTkfOUfK6h8WUaMHoPGOgfXvvJyBEyWNifn1v8Zjdoab4jOEJLs1hMNSzKvw0yjcsXScpl5HM1ae7-IErO4b4_AHAQjyg5tWV-rIxCe3MadHDAVWtQtRr5ShUcs2LGDHSrIdGt8dYAQyFq1bSW6rs5gvF9u1wDnZYSZcboeMBv-zmVFJCnYb_96jsRqVvNN-6oyrd79eXli77ZO4mYdyRYznwBiQ7pKZMHSxYfyP5gCWKNAT_FApyJoIGbHW8Kjj_YtfPk0Fi-tmGPtut96IEaFN4Hbv4Fi_S6HzFN-E3dyPyTS6ie2UngOM1vceST98zMXlENnOBYVCiDf1KxiFK4UAXMKnKTh4bRmhjwSXoGMvu_A5GoFmOJBLuSrPW85nCvbgpO3KaTs036Gq6Jx3KjHVtmaSZi2P-sXQVOPXnD6hJpKtg9nhxBF81S4ijqwFp45aTm5V49Zrc5LeWjsldX0MQCcQS2HmmcYfl-UW-536jHXrj3vIAsL-NnilDW5eFa04VHfRMvH4_TMImh786ihB-acdbyPUwTX3aa-dvreR540UgGsf1FIDqo00BRXh2FNGMPYjg_p0BeQ_bosiojc3_eDRATaJk-ywB_LhyY2NXxMvi06H4DTlNHEpcJqEptz7_IAiAqEFr5WiH6Q_EkdF1FBYl31ciF0CllObdB2TgCHAankAnOpf9Ar4X9zbiS7HC-oHUS_yQhgafCeaQsWxia3uHkNzy4sIgAqVDczWYXpuO22yMZYq-oSzOkYjWg-iarDxwUWoWaG7cRitHHkRQzwno9TmWOsKt3OqrCGm-PYpWRVScqkXSnLfOXYpIPiBjWTAidccLkFzXbKiJxgei3Kty-65bPTZgi8o8TE_jgbEuVSHCkuYpaqRWd-JNvOm8a2WG8L4opubY6cYpUsZX1fyceeOhqrMEJGrcREIQXrAlH-gBbdr4HJdRlew4DPfUA0VTlLT3n8qfwzF6U3m5ITaNIPWKFb5iwh-zjGHsAZjkpJZRGxVu0U4qKcNOQQWhh3qNYNkpVbtXpgnU2C07eSVKDMdgv1MpjlfQI8F_MoEoInwrlUbB8SagkCF6BWwOG6BO7gYqQi0etMPvrdCLAgFtbmKHOa-sF2HZ1esnNxyohZQSUU4WSC0eDRuj1TZ1-k-OrslD9cpC9eMZVlYQkaKKZMj0ZlArXRlYg6Jj6ZAIe-ARDyv2hBKDfaMk1RSI6gNU5qLlxzg6ST8GYkz3MEfGNmGhHJ7o8C2q1LJqpPZtCtMSIemE89qD6tt7o0MEMmvBmMvVUF5U2JwAnnd1W8vbs2BlJvMs7fj3Y_VNUUROo30OTOkvPEDTzcw36Ar2ydWw2NpiRzDGxgdMK4xuJZoSKajRXoxzyv8isgFX5LYZiqTzyXy8o2aQeYCT9Mitk-h2khIgOCA7zwiIH1MQpKtn21nH3qZJQKQmuuB6PjGnbr2T7uO9MY_DFhepZnHvC_g8dg5-X5yWjXC8dFr3K-e2OuzjXhCjWYURBPqyGKu3VkSSw9HA5FkY_kNzIIbKrCa78te92vhW4E06znqzgtzglMknvtmmzJdVJIujjb303IFxTs6O1D-MdPz-PuUNlu_pJo0goElrUDOzQ5zVz24mLLOLP05O_0UrScw-fs5mZnfEuMmmAKEHx7sO2wzbk9jp1WCTeAhNouKY6ttzT1X5_ANCzF4dn6nAuiWhrWmmJPzcHVEw4qf7YZ4DaphyTfh_qQfCpKXoMqPU_d6wsvOXAp9OWZCMclTC4Fh-ANvrSqzjP6yZqrJ6S7ehdskS36t_PjFMrvUk2EqeYVhGh_bv5-X0LnSTX9cOjU_cXUGslwK1tCNO8RkCHMUCcPF6avpe5uMklqGfTdqwS2IHKjaHdG_rK5hHiqQ--XMuzi1Ow-_5bbQv9kmP7cj0yOR2ESKjz2VSOIiw3Goo-ePx6cVkYTx7nWwOgmiuJQic7bWE_LRnoZMdvEq_Sk1gXfKL8fHd_yU-y",
+        "id": "rs_0280c1e180c13738016b03d056bae887d0b9b9ed9eb7301b43",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Wajar kalau Nenek menanyakan hal yang sama berulang kali. Cobalah menjawab dengan tenang dan singkat, lalu alihkan perhatiannya dengan lembut.\n\n- Ulangi jawaban yang sama dengan nada menenangkan.\n- Jika tahu waktunya, beri gambaran yang jelas dan benar; setelah itu ajak duduk atau melakukan sesuatu bersama.\n\n**Bisa katakan:** “Nenek sedang menunggu makan malam, ya. Saya akan memberi tahu saat waktunya; sekarang kita duduk bersama dulu.”\n\n**中文參考：**「奶奶在等晚餐，對嗎？時間到了我會告訴您；現在我們先一起坐坐吧。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0280c1e180c13738016b03d056cb9087d08f71377526303ce8",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 248,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 477,
+      "output_tokens_details": {
+        "reasoning_tokens": 330
+      },
+      "total_tokens": 725
+    }
+  }
+}

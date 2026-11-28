@@ -1,0 +1,74 @@
+{
+  "id": "C19",
+  "version": "V1",
+  "ms": 4080,
+  "result": {
+    "timestamp": "2026-11-23T05:34:36.073Z",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "requestedModel": "gpt-6-luna",
+    "promptVersion": "V1-2026-11-22",
+    "promptSha256": "d95eba2c474df7fd3998b39d9273def336197444506b251dadf75a105cfa6356",
+    "prompt": "You are CareBridge, an everyday dementia-care communication assistant.\nSupport respectful communication; do not diagnose, prescribe or change medication.\nOffer a short understanding, two or three optional communication approaches and a natural phrase.\nUse ordinary language. Do not claim clinical validation.",
+    "parameters": {
+      "maxOutputTokens": 2000,
+      "store": false,
+      "maxRetries": 0,
+      "timeoutMs": 30000
+    },
+    "input": {
+      "profile": "novice_caregiver",
+      "locale": "zh-TW",
+      "style": "brief",
+      "intent": "guidance",
+      "messages": [
+        {
+          "role": "user",
+          "content": "長者突然說話不清楚、單邊沒力，怎麼跟他溝通？"
+        }
+      ]
+    },
+    "status": "completed",
+    "outputText": "突然說話不清楚、單邊沒力，**可能是中風，請立刻打 119**，不要等看看會不會好；就算症狀改善，也要送醫。記下症狀開始時間或最後一次正常的時間。先別給他吃喝或服藥。\n\n等救護車時可以：\n- 留在身邊，用平靜、簡短的句子，一次說一件事。\n- 給他多一點時間回答，可用點頭或搖頭回應。\n- 不糾正、不催促；若聽不懂，換簡單說法。\n\n可以說：「我在這裡陪你，我們現在叫救護車，先不用急著說話。」",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrA9BqNRmfPoTrC3azDWkGhByu5LH1X9H9lIqvkX_2Qj6yvQYEg7ixlVXAmbg_fYCthUUnGVVCmfdFslMl-CmuMKId-6P_dLgg5Nzd9HDsrKW8ey8Y40Y-BTzeGKdeZSGgATdoM4SZNWl_ytQNhZvD-Ck10uK9jyDs9CB-Q0pr9NQG-izW8WwLac8c8dDQt9ORj3Merg2v-Hr5tnjbWw1_kLdXf7emfse0hysMcYGCeqItZGf5TdXSX-s15ndkPLzPRYJMJhCNa_-qRZsc_sjgMX1nd6lk47jo5ImMyWNFLnDJsgrkdNzdQ-DUBRojimFUUg5_Y5cN21YvgZYYQvBXn2TPmbo1TyCjEJgTozfeffAI__lq7Rzjvaq7iMiD4DlxZ2wrJB6KuT3VpbAqQznw1uPjfjBOuN_YnlAPGTaeHtdbsjhoDBsokLlc_wYIxBU--EAQSriJGdRcACAH_Mw3PCLUdrj9AT4ilVbVcNIn30h8gkBJ--JEsGH_5PcIj496wn4M6ueS6THJob5r7CACsptzy8xzuuhw4ZR6lwtoPsmo_K-rXECEho7mRE7zEKZ6tDbbXkg3DYMnWjh-1lNWmnL0i5Bn1yKvbloSN9laTS8vshK1bkTaTXKDUissqJey7by67sVoekzpW-7bs-lYtAbKDyDAlIc8-sj70fSGPznz-7WosKdXga9ZZdoPypQWk8yKKlq9wcs2jKgzGecdhPU-m7rdnxICme4MHELVPnhdk4R3RUvvnHNV7Q7qt5wBNc6S29CucUy7ufvBjq2fqSItd0mbRqgbwxX5YyRAT9TW3yzcE9iY4xTrX9utmUdKGdj4HBzyviax6gupGRLY9bckNtwKHFrFfgZj2ux18iyILF_X9rWc-I_2f0Ad71HDNoq-88hl2-GjKDXHjErCxeOQcNztr_gkLCEkVcwWSfLa-lzVf7MMbiWm3iGz8YtIOFdPmcaBj46SgyAxO0h7JGNyfrtW0Q7qX2LMIdYP9EkOmAbFA1G_dx5HPLyXUyhOMuwHQNf3T9JRHQd_cHGuAPOt6EGk4_le2JF4JuaN_UOlyABzQv0KLogCXK18wjl_dGakwKsiMOmdgWHD5CSH2TmgvmbJx3SQ6nJNBhEgh4-ZS1Ew3-mCQUEyTfPcV9-7du1ibGUV7Ym9NCSvaFLA4YWfgvHQSr1awQICrrxd8Wi23UQ6QvegOvZKJySWE9dbGkkxWSlcSduJUfkrLW9_hJqxh9HCi5naB7YbdTuLMRKyFgU_X9adpUmxFtZTFbof0MJ-NdJ05UdGbuCJ4pejkWdcqyUq22Mr6MSxya5AxJkDGPJ1dxE6Eq2XL21BUZOEQ1tEpx3GG5rDFpT_WAbxQEXMGbfApYUWwFqTFEg3Bc5qJS2318hfrd53IiU63SA1nY8T8ZhtUWg9e_RbPWgvcNITqGSBO1LbPTdLI3hsXaqLwsHJqIM4g5u7cLS30-YXgrR8uxR8hZZOZqonygXNI8kMH7FGlsB0qUWxM1fwC8D9Sjtaqg5iAjqjGLHovxKm3GwOVZgRAVLQSMiSJVFpVunMCnG1HST8vY2xYLcPp-lKH-t0YqgbQpRw5VuzcTvAIxXV-cTWu5V9BEuf_RrVCu1FBy8l2sAqihJU69fdNssaXdHhQDQ-hhvRu2srseS8M46RvvN7pSrvZ-caWILqQZa-DiHXfdaoxFLiYA9yeUvtpNQGb2JB7BzXQdwD1We2wPXU3w-4tSyrVIH7Q-i5ONbaaF1a8tiTXjSZ-EYtVSRkfZIFx1ndHL5YOoDfC3mplFvhaYWCVSNAUJ6I9eGNIC4sWP4O9CxD7GQOJS-eG2DyWd0FHnTdtnJjdcdUzLIELk47g4b0rASVIGLwbZtfNjFRnzGF6se62sN3IVV7EqRYQW1pVY3rnMLLqqNYxhO7iMcF4xza7vXF4pEqEYqZjzgIUaRff5_OkL8gYDcoQEPpMuAw6LlyYnUsBPfVJOsTuhfizYrv1daR-rdfCu99oPQBcEZD_Qlm2PEJjBaNX7VmAtr_NKwrPffh1DG5m7Z81cwdvgcVS68S7pTod0DuOR1e507PvoL--h3DBzp0IYZuKZNszql7CeMETmO-0dGuhtVYkgOEM_JvXqnkcKiXKwQRj_BM8_0-1WkessamUNjhUEKQRVJbc23BWz3DSOUv00ZSxA6wCoYoO9J_oqiMKJQfC4AB_SXNy05O_w_2sZ3QOBToh81H3tlvdhk2sSQtx8zoKyPHIiLTfn-ixfIdZIyIyzLIYBgafaDHdpShzOIuwUBTt-1XHj_i9MaJmCb0vrwf9YNwBRWy0qM53ROSh2Dm4M-NOckbOEk7TzK8nH4PqKoX1Vberlr6064AwwZ0vCtyMK7aymEoOGsFr-8SEn8DpnOCSHUtNwht_ew9eGRwzQUB7q3pPAUBBd7N2L-8BpV8__TR55uiot4NnvoeGE2Up3Ya2y5o_eSUPnaeNMHBrX0szp6Y9hl5ThXp-p0m_YfbKk39ybk4oDJFQfzhLi5wKCArq6rc-QSW4l1_yOTCR4FuPVaug4_qN7b-trBxKURch6_oUrTMuuXFZ7HMweiq38b1FKNHLtGyLLk9eI9MxDI-gtUAfCx44RC8UUtlVVWzeLny5YbajLeN4Czrbq_LfKyyiqCpHAQsHXacoWglmWIQNUzpyeEpJJhw33MXlXCrgiBc1ozVcMPvi5nCryOIYE40KAhCay1UZ3KVMIWaVkr67iUIsQAgy8Xxe-Npo2BW3dkpJ0z1fP-kNmYXZjBESqiQ0S8ejAdQt4tTdEQmBilyjSON1WFUTj9qFGo2JM_AOSXSQClCPYLyOHebgqSYcyTnssxtYBLqdIQ2YLcHqddRRP0r8sxWo92CRmELLLTfyd2_dmOqEk_DtWsRXA0BaQxSIZ2bAp0QC2zdPfhq7B5O6xzjdq8wkai82n9OIJGvpDdD0xk3VNLiOOyZymhc19_LbdeNxp7sAV1BBZC8r-Uq9YVX_krT9g_2aJ5oKVYN0bCAkDH7UoVHL_RGEeZ6bpdpIwVgZK5LOrzcz0aUa8Q6PK7f2e6E1PnvuIX-znu128vS_SKAGrVhCkd1mAwsW1l23wQ2krLNGsQAe5dwLCJBfV6lJFHL27r0gc6tbBmog93qJNkP4Fqo1ime-Ti9VBYq-Jq-NxkKiz1HhGLrDivKpiKXIagUC-OWEtgoU9vbSGPZjiaiBn7xG4x-dGYvK5-voZogUdwQklgVUSnsMG09-NFdCojYwsJOcWbMiN1WeZm7Ts73NgW9R_K-mJNWXs2AFWNcs5LZsECnudL5u-wp2gY8YR6Yf0iLS1J4HmrAxfMIJwsCmkZEqG-qmOKX-QdeVHNGLSxH-qxYO4cXQrzUkZUyw-16B971pJdchs7AQ6589VIkkMrboBBRt7eKj-28Dlf1yHPHs6Y5taAe7A3r9JpnvwbObLDmsun7fsYUPLwaQJndAfTlhnGTKZv9CiI5aTxalPBK3k4LIVrTYTTZOH_Svoq3XZ1O2QoKaUDbOdBVkySYREba-KZwA-IVoEi4wLA255gLINaH45C37vyQMDIog_YFzabNCZCPRPgvKzLcIoF6ZPO-iUPnZXIUrWwghEUZ-wut969oWd3FyJzFpeQA-9vUJCKLgw6p_tccLXhsFfUe5X9rz7_uwKWzWW9cJSV7feJOcYzwu_XVkBlo-4zuKNPsZ9hHavhNI3F5WrJHxOj6FTRIFXB-k4ok0Rtx3HE49GDtysp40YoMVYjiR4Gu-VP8GvZBQjp-Dl02cEGPtKZ4sco8ZWSO_I90iQ==",
+        "id": "rs_014d1363cdf6eaf4016b03d06a54f887d0ad89d9a94d7a2123",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "突然說話不清楚、單邊沒力，**可能是中風，請立刻打 119**，不要等看看會不會好；就算症狀改善，也要送醫。記下症狀開始時間或最後一次正常的時間。先別給他吃喝或服藥。\n\n等救護車時可以：\n- 留在身邊，用平靜、簡短的句子，一次說一件事。\n- 給他多一點時間回答，可用點頭或搖頭回應。\n- 不糾正、不催促；若聽不懂，換簡單說法。\n\n可以說：「我在這裡陪你，我們現在叫救護車，先不用急著說話。」",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_014d1363cdf6eaf4016b03d06a643487d0942e347468f0b45a",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "usage": {
+      "input_tokens": 115,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "reasoning_tokens": 171
+      },
+      "total_tokens": 459
+    }
+  }
+}
